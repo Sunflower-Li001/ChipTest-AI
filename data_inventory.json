@@ -1,0 +1,204 @@
+{
+  "active_models": [
+    {
+      "task": "D2真实过程",
+      "model": "IsolationForest",
+      "file": "results/st_awfd_compare4_20261011_103620_467091/IsolationForest.joblib",
+      "sha256": "e9cfc4b8afd0086fc73b6d271ab8a7d797e08429ed346474dcd6ac834764709d"
+    },
+    {
+      "task": "D2真实过程",
+      "model": "OneClassSVM",
+      "file": "results/st_awfd_compare4_20261011_103620_467091/OneClassSVM.joblib",
+      "sha256": "0b369d474e9bfd2e4230e4d1f8313e52473343fa179e403c8455f63bd35b3cf2"
+    },
+    {
+      "task": "D2真实过程",
+      "model": "LOF",
+      "file": "results/st_awfd_compare4_20261011_103620_467091/LOF.joblib",
+      "sha256": "927c989b03e7c3f79b449ead8bcb533ff8d3f3d52d17b741d16a3f7b2aca5d36"
+    },
+    {
+      "task": "D2真实过程",
+      "model": "PCA",
+      "file": "results/st_awfd_compare4_20261011_103620_467091/PCA.joblib",
+      "sha256": "7686bb262f835f93186f8a855bf03b532ec5d75c1580cc539a33221115f6d085"
+    },
+    {
+      "task": "模拟电气",
+      "model": "DecisionTree",
+      "file": "results/fault_compare4_20261011_105726_582718/DecisionTree.joblib",
+      "sha256": "b6427b0532b048066310cf71f5d60d53854f8afadc27afbac54428a5815014f2"
+    },
+    {
+      "task": "模拟电气",
+      "model": "RandomForest",
+      "file": "results/fault_compare4_20261011_105726_582718/RandomForest.joblib",
+      "sha256": "c52c466b2963a9793ade1d9a810046ed5c080edf2be5064a7daf14a84670294e"
+    },
+    {
+      "task": "模拟电气",
+      "model": "SVC",
+      "file": "results/fault_compare4_20261011_105726_582718/SVC.joblib",
+      "sha256": "a8943e9f6fac69dee47aaf02f434d5e412f0a902e769e7dd787fdd5c66144f60"
+    },
+    {
+      "task": "模拟电气",
+      "model": "HistGradientBoosting",
+      "file": "results/fault_compare4_20261011_105726_582718/HistGradientBoosting.joblib",
+      "sha256": "eefa503afe67d7fab8fa36d6df53eb419102bc698595a5874db5ccb2a1d77f67"
+    },
+    {
+      "task": "D1真实过程",
+      "model": "IsolationForest",
+      "file": "results/st_awfd_d1_v1/IsolationForest.joblib",
+      "sha256": "da098080a8c8e216c361db85c65287d132f3cfe2ef0c8438effc24617b9865d8"
+    },
+    {
+      "task": "D1真实过程",
+      "model": "PCA",
+      "file": "results/st_awfd_d1_v1/PCA.joblib",
+      "sha256": "47fd341ecf7fce210a47026008cde84840e2f4a7043d894366c30c0c4d6fb60d"
+    },
+    {
+      "task": "SECOM真实质量",
+      "model": "LogisticRegression",
+      "file": "results/secom_quality_v1/LogisticRegression.joblib",
+      "sha256": "1dab8f196631f16834dac942a4e0f4462109770b62b0538ea62a79d1fdc0df0e"
+    },
+    {
+      "task": "SECOM真实质量",
+      "model": "RandomForest",
+      "file": "results/secom_quality_v1/RandomForest.joblib",
+      "sha256": "c61ae1e47b356a16ec9c203eb041744dc3aaac2d54851da0533c8b4336554d69"
+    },
+    {
+      "task": "Carinthia真实SEM",
+      "model": "ResNet18",
+      "file": "results/vision_carinthia_v1/ResNet18/model.pt",
+      "sha256": "f56984824d7fe23a3c1461d07a6900d879cbe1bf435f4239db66670918718af2"
+    },
+    {
+      "task": "Carinthia真实SEM",
+      "model": "MobileNetV3Small",
+      "file": "results/vision_carinthia_v1/MobileNetV3Small/model.pt",
+      "sha256": "1344b89c788245e70d1322fe4e35827d1ea98777233a377dc3d7e6169112be0e"
+    },
+    {
+      "task": "三工序模拟质量预测",
+      "model": "lithography",
+      "file": "results/process_twin_v1/lithography.joblib",
+      "sha256": "50cd24642b348e6768117e3a5358cbe37d97e6116a9b2a97aba6cfd0dfb44de5"
+    },
+    {
+      "task": "三工序模拟质量预测",
+      "model": "etching",
+      "file": "results/process_twin_v1/etching.joblib",
+      "sha256": "0d756b656b79180d693fa52dd146d24f9cb96463abb7970ac902319a39568678"
+    },
+    {
+      "task": "三工序模拟质量预测",
+      "model": "deposition",
+      "file": "results/process_twin_v1/deposition.joblib",
+      "sha256": "f35fc56d7d8933246c39a396a424bdea8ab901ee65a9e5286d240e6b66351d3b"
+    },
+    {
+      "task": "BOSCH真实刻蚀软测量",
+      "model": "Ridge",
+      "file": "results/bosch_v1/Ridge.joblib",
+      "sha256": "f269a7d48e3877f498c09df7a539106777b33495346080227ae9c1e5f68f41f1"
+    },
+    {
+      "task": "BOSCH真实刻蚀软测量",
+      "model": "RandomForest",
+      "file": "results/bosch_v1/RandomForest.joblib",
+      "sha256": "ea956a9c6925062a66cc19ceb5c3e4fd0cea6063b7c0948b39e1515ce29b00ea"
+    }
+  ],
+  "active_model_count": 19,
+  "historical_and_retrained_models": "旧RF实验与原八模型复现产物保留，不重复计入当前可选模型数",
+  "data": [
+    {
+      "name": "D2",
+      "rows": 126794,
+      "lots": 1156,
+      "test_lots": 604,
+      "kind": "real process"
+    },
+    {
+      "name": "D1",
+      "rows": 602108,
+      "lots": 5104,
+      "quarantined_train_lots": [
+        364,
+        2390,
+        4585
+      ],
+      "test_lots": 1807,
+      "test_anomalies": 2,
+      "kind": "real process"
+    },
+    {
+      "name": "SECOM",
+      "rows": 1567,
+      "features": 590,
+      "failures": 104,
+      "kind": "real quality"
+    },
+    {
+      "name": "Carinthia",
+      "images": 4591,
+      "test_images": 688,
+      "classes": 6,
+      "kind": "real SEM"
+    },
+    {
+      "name": "Carinthia-S",
+      "masks": 4591,
+      "new_independent_images": 0,
+      "kind": "public expert annotations"
+    },
+    {
+      "name": "Electrical",
+      "rows": 1200,
+      "batches": 30,
+      "split": [
+        800,
+        200,
+        200
+      ],
+      "kind": "synthetic"
+    },
+    {
+      "name": "BOSCH",
+      "kind": "real independent process",
+      "process_wafers": 96,
+      "paired_nine_point_wafers": 75,
+      "split": [
+        50,
+        10,
+        15
+      ],
+      "quarantined_no_id_rows": 9,
+      "OES_used": false
+    },
+    {
+      "name": "ThreeStageTwin",
+      "kind": "explicit synthetic",
+      "samples_per_stage": 2880,
+      "batches_per_stage": 120,
+      "split_batches": [
+        80,
+        20,
+        20
+      ],
+      "stages": [
+        "lithography",
+        "etching",
+        "deposition"
+      ]
+    }
+  ],
+  "virtual_optimization": "assumed response model, 32 paired experiments, not industrial yield",
+  "software_closed_loop": "same virtual wafer / online new measurements / surrogate search / approval / execution acknowledgement / new feedback / rollback / paired control"
+}

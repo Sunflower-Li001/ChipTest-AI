@@ -1,0 +1,13 @@
+.st-key-ct_process_review{background:#0a1c24;border:1px solid #254047;border-radius:10px;padding:18px}
+.ct-process-heading{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:0 0 14px;color:#dce9e9}
+.ct-process-heading h2{font-size:22px!important;margin:0!important;padding:0!important}.ct-process-heading>span{font-size:11px;color:#dbba78;border:1px solid #75613e;padding:4px 8px;border-radius:5px}
+.ct-process-heading small{color:#98b2bb;font-size:12px}.ct-process-heading>b{margin-left:auto;font-size:15px;color:#8ce0c5;font-weight:500}
+.ct-process-card{background:#0e252d;border:1px solid #34545c;border-top:2px solid var(--process-accent);border-radius:8px;overflow:hidden}
+.ct-process-card header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 18px 0}
+.ct-process-card header h3{font-size:19px!important;color:#e2efec;padding:0!important;margin:0!important}.ct-process-card header>span{font-size:11px;color:var(--process-accent);border:1px solid #395a5b;padding:4px 8px;border-radius:5px}
+.ct-process-card img{width:100%;height:auto;display:block;margin:8px 0}
+.ct-process-values{display:flex;gap:30px;margin:0 18px;padding:12px 0;border-top:1px solid #2c454c}.ct-process-values>div{flex:1;min-width:0}.ct-process-values>div+div{border-left:1px solid #365258;padding-left:24px}
+.ct-process-values small{display:block;color:#a0bac0;font-size:12px}.ct-process-values strong{display:block;color:var(--process-accent);font:500 29px/1.6 ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums}.ct-process-values em{font:400 13px sans-serif;font-style:normal}
+.ct-process-card footer{color:#7f9ba5;font-size:11px;line-height:1.8;padding:0 18px 14px}
+.ct-process-change{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px 24px;padding:14px;margin:12px 0;background:#102e2e;border:1px solid #2d5c53;border-radius:8px}.ct-process-change strong{color:#6ee0bd;font-size:19px;font-weight:500}.ct-process-change span{color:#aac6c8;font-size:13px}.ct-process-change.worse strong{color:#e4b25d}
+@media(max-width:800px){.st-key-ct_process_review{padding:12px}.st-key-ct_process_review [data-testid="stHorizontalBlock"]{flex-wrap:wrap}.st-key-ct_process_review [data-testid="stColumn"]{flex:1 1 100%!important;min-width:0!important}.ct-process-heading>b{width:100%;margin-left:0}.ct-process-values strong{font-size:25px}}

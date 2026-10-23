@@ -1,0 +1,140 @@
+{
+  "model_name": "MobileNetV3Small",
+  "train_count": 3215,
+  "validation_count": 688,
+  "test_count": 688,
+  "accuracy": 0.9956395348837209,
+  "balanced_accuracy": 0.8291800487559494,
+  "macro_f1": 0.8211529998533079,
+  "validation_macro_f1": 1.0,
+  "classifier_C": 1.0,
+  "candidates": [
+    {
+      "C": 0.01,
+      "validation_macro_f1": 0.8232520961795701
+    },
+    {
+      "C": 0.1,
+      "validation_macro_f1": 0.8331947908007757
+    },
+    {
+      "C": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "C": 10.0,
+      "validation_macro_f1": 0.7757232957209986
+    }
+  ],
+  "classification_report": {
+    "1": {
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "f1-score": 0.9411764705882353,
+      "support": 8.0
+    },
+    "2": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "3": {
+      "precision": 0.9966777408637874,
+      "recall": 0.9983361064891847,
+      "f1-score": 0.9975062344139651,
+      "support": 601.0
+    },
+    "4": {
+      "precision": 1.0,
+      "recall": 0.9767441860465116,
+      "f1-score": 0.9882352941176471,
+      "support": 43.0
+    },
+    "5": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "6": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 34.0
+    },
+    "accuracy": 0.9956395348837209,
+    "macro avg": {
+      "precision": 0.8142611049587792,
+      "recall": 0.8291800487559494,
+      "f1-score": 0.8211529998533079,
+      "support": 688.0
+    },
+    "weighted avg": {
+      "precision": 0.9943523740846618,
+      "recall": 0.9956395348837209,
+      "f1-score": 0.9949488027537176,
+      "support": 688.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      8,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      600,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      42,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      34
+    ]
+  ],
+  "training_method": "ImageNet pretrained backbone frozen; train-only StandardScaler and balanced multinomial logistic head; C selected on validation macro-F1",
+  "versions": {
+    "torch": "2.8.0+cpu",
+    "torchvision": "0.23.0+cpu",
+    "scikit-learn": "1.9.1",
+    "Pillow": "12.3.0"
+  },
+  "elapsed_seconds": 35.62,
+  "model_hash": "1344b89c788245e70d1322fe4e35827d1ea98777233a377dc3d7e6169112be0e",
+  "median_model_inference_ms_cpu": 11.92035000008218
+}

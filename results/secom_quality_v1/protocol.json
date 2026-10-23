@@ -1,0 +1,49 @@
+{
+  "split": "chronological 60/20/20, timestamp ties do not cross boundaries; no timestamp/id/label as model input",
+  "selection": "predefined models; threshold maximizing validation balanced accuracy; test never used for selection",
+  "raw_sha256": {
+    "secom.data": "20f0e7ee434f7dcbae0eea9ffff009a2b57f42d6b0dc9a5bd4f00782c0a3374c",
+    "secom_labels.data": "126884cf453705c9e61a903fe906f0665a3b45ce3639e621edc5c93c89627e03"
+  },
+  "script_sha256": "730f823ae5a06bb353b511949db416ea53a126292e28cffc7a483aabf0ab95f3",
+  "source": {
+    "url": "https://archive.ics.uci.edu/dataset/179/secom",
+    "doi": "10.24432/C54305",
+    "license": "CC-BY-4.0",
+    "authors": [
+      "Michael McCann",
+      "Adrian Johnston"
+    ],
+    "archive_sha256_local": "eea568baf3c2229096d7d294cf0b096b5502bd96d92c0b80a65b84714059be8e",
+    "checksum_note": "本机下载完整性标识，不冒充发布者提供的校验值。",
+    "identity": "真实制造测量与产线 pass/fail 标签；不提供七项电气指标或四类故障标签。"
+  },
+  "counts": {
+    "train": {
+      "total": 940,
+      "fail": 76,
+      "pass": 864,
+      "start": "2008-07-19T11:55:00",
+      "end": "2008-09-20T05:34:00"
+    },
+    "validation": {
+      "total": 313,
+      "fail": 11,
+      "pass": 302,
+      "start": "2008-09-20T06:08:00",
+      "end": "2008-10-02T19:25:00"
+    },
+    "test": {
+      "total": 314,
+      "fail": 17,
+      "pass": 297,
+      "start": "2008-10-02T20:54:00",
+      "end": "2008-10-17T06:07:00"
+    }
+  },
+  "features_original": 590,
+  "features_retained_train_only": 468,
+  "missing_cells": 41951,
+  "exact_duplicate_rows": 0,
+  "note": "Official description says 591 features; raw file actually has 590 measurement columns. No invented extra variable."
+}

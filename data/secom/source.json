@@ -1,0 +1,12 @@
+{
+  "url": "https://archive.ics.uci.edu/dataset/179/secom",
+  "doi": "10.24432/C54305",
+  "license": "CC-BY-4.0",
+  "authors": [
+    "Michael McCann",
+    "Adrian Johnston"
+  ],
+  "archive_sha256_local": "eea568baf3c2229096d7d294cf0b096b5502bd96d92c0b80a65b84714059be8e",
+  "checksum_note": "本机下载完整性标识，不冒充发布者提供的校验值。",
+  "identity": "真实制造测量与产线 pass/fail 标签；不提供七项电气指标或四类故障标签。"
+}

@@ -1,0 +1,81 @@
+{
+  "source": "https://zenodo.org/records/17122442",
+  "doi": "10.5281/zenodo.17122442",
+  "license": {
+    "id": "cc-by-4.0"
+  },
+  "identity": "真实BOSCH刻蚀过程与测量，独立任务；不是生成的三工序配对数据",
+  "downloaded": [
+    {
+      "file": "Lot_status.xlsx",
+      "url": "https://zenodo.org/api/records/17122442/files/Lot_status.xlsx/content",
+      "bytes": 11954,
+      "sha256": "f7d85345ac51a20944fe52d7b846bc387bc52c79169d4c4b419361ccbc317b05",
+      "publisher_md5_verified": true
+    },
+    {
+      "file": "Wafer_layout.pdf",
+      "url": "https://zenodo.org/api/records/17122442/files/Wafer_layout.pdf/content",
+      "bytes": 25434,
+      "sha256": "2bcb98e9779f47a3c623d30c1337ba18c59dbd358de7d971890b44bc84af515e",
+      "publisher_md5_verified": true
+    },
+    {
+      "file": "Si_Oxide_etch_9_points.csv",
+      "url": "https://zenodo.org/api/records/17122442/files/Si_Oxide_etch_9_points.csv/content",
+      "bytes": 46954,
+      "sha256": "4a84f34221b399a2c9fec5c23901e9f0e6c1ee66272d856d52251c954d592423",
+      "publisher_md5_verified": true
+    },
+    {
+      "file": "Dictionary_process.nc",
+      "url": "https://zenodo.org/api/records/17122442/files/Dictionary_process.nc/content",
+      "bytes": 88084,
+      "sha256": "51c9bebfad14f0a0558bf8e5831579b6a3308a2ff5b330ae5b8f8f32bc4b4302",
+      "publisher_md5_verified": true
+    },
+    {
+      "file": "Readme.pdf",
+      "url": "https://zenodo.org/api/records/17122442/files/Readme.pdf/content",
+      "bytes": 359703,
+      "sha256": "7c2690954532617d8681c6c48d65ffb960d8e745c16b0dd12b76c64b1b167336",
+      "publisher_md5_verified": true
+    },
+    {
+      "file": "Si_Oxide_etch_89_points.csv",
+      "url": "https://zenodo.org/api/records/17122442/files/Si_Oxide_etch_89_points.csv/content",
+      "bytes": 647752,
+      "sha256": "95def8cab01f5046cdce9b6186614431e716a644fc0bd33d6e098d3768c62ad4",
+      "publisher_md5_verified": true
+    },
+    {
+      "file": "Process_data.nc",
+      "url": "https://zenodo.org/api/records/17122442/files/Process_data.nc/content",
+      "bytes": 8819467,
+      "sha256": "fd304fbc08a9641f182f71f11064b8fe00a01c24a100ae8211536ad0cd404f49",
+      "publisher_md5_verified": true
+    }
+  ],
+  "not_downloaded": "每日OES大文件和OES字典未用于当前过程/终测任务，不声称已收录全部光谱。",
+  "other_source_evidence": [
+    {
+      "file": "lithosim_author_page.html",
+      "url": "https://dw-hongquan.github.io/LithoSim/",
+      "bytes": 5753,
+      "sha256": "e6288062a3ba3607485be7ab2889b621be418343ad18cf687de683b3b2cbcbfe",
+      "publisher_md5_verified": false
+    },
+    {
+      "file": "ald_erc_article.html",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5241579/",
+      "error": "403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5241579/"
+    },
+    {
+      "file": "ald_schema_record.json",
+      "url": "https://zenodo.org/api/records/16413856",
+      "bytes": 12732,
+      "sha256": "e270282c2af90c773c1b7fd86763280f737fe9306ce76201c04341311f5172b1",
+      "publisher_md5_verified": false
+    }
+  ]
+}

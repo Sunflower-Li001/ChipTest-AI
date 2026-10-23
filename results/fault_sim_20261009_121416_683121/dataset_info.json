@@ -1,0 +1,16 @@
+{
+  "data_source": "synthetic",
+  "seed": 42,
+  "note": "人为设定的模拟故障机制和数值范围，不代表真实芯片规格或工业准确率。",
+  "split": "按生产批次分为20个训练批次、5个验证批次、5个测试批次。",
+  "validation_used_for_tuning": false,
+  "features": [
+    "output_voltage",
+    "active_current_ma",
+    "leakage_current_ua",
+    "clock_frequency_mhz",
+    "propagation_delay_ns",
+    "power_mw",
+    "temperature_c"
+  ]
+}

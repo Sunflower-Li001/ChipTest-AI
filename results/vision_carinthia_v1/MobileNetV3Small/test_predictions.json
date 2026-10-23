@@ -1,0 +1,4818 @@
+[
+  {
+    "file_name": "c5f116c34bd54299ac3b3d341cfaab51.jpg",
+    "true_class": 1,
+    "predicted_class": 1,
+    "score": 1.0,
+    "path": "data/carinthia/extracted/data/images/c5f116c34bd54299ac3b3d341cfaab51.jpg"
+  },
+  {
+    "file_name": "066175ba993a43bf84007494066c3565.jpg",
+    "true_class": 1,
+    "predicted_class": 1,
+    "score": 0.9999414682388306,
+    "path": "data/carinthia/extracted/data/images/066175ba993a43bf84007494066c3565.jpg"
+  },
+  {
+    "file_name": "bfba5a30d1e74d5e841a0a619ab4ba43.jpg",
+    "true_class": 1,
+    "predicted_class": 1,
+    "score": 1.0,
+    "path": "data/carinthia/extracted/data/images/bfba5a30d1e74d5e841a0a619ab4ba43.jpg"
+  },
+  {
+    "file_name": "b9af1dc66f1242e59aac685436078def.jpg",
+    "true_class": 1,
+    "predicted_class": 1,
+    "score": 0.9999992847442627,
+    "path": "data/carinthia/extracted/data/images/b9af1dc66f1242e59aac685436078def.jpg"
+  },
+  {
+    "file_name": "65dec6457eb447ce9f34d51834cf7e94.jpg",
+    "true_class": 1,
+    "predicted_class": 1,
+    "score": 0.9976544976234436,
+    "path": "data/carinthia/extracted/data/images/65dec6457eb447ce9f34d51834cf7e94.jpg"
+  },
+  {
+    "file_name": "6e73f1c79c9b48688541c6a01dc2ab13.jpg",
+    "true_class": 1,
+    "predicted_class": 1,
+    "score": 0.5357938408851624,
+    "path": "data/carinthia/extracted/data/images/6e73f1c79c9b48688541c6a01dc2ab13.jpg"
+  },
+  {
+    "file_name": "0149a2fcc66647119759fddb9ec44061.jpg",
+    "true_class": 1,
+    "predicted_class": 1,
+    "score": 0.9999575614929199,
+    "path": "data/carinthia/extracted/data/images/0149a2fcc66647119759fddb9ec44061.jpg"
+  },
+  {
+    "file_name": "c067c3081f9f47b6b40b1f6a0fcf0041.jpg",
+    "true_class": 1,
+    "predicted_class": 1,
+    "score": 1.0,
+    "path": "data/carinthia/extracted/data/images/c067c3081f9f47b6b40b1f6a0fcf0041.jpg"
+  },
+  {
+    "file_name": "f42c3d4127cd4fa192f625f89b49165e.jpg",
+    "true_class": 2,
+    "predicted_class": 2,
+    "score": 0.9999908208847046,
+    "path": "data/carinthia/extracted/data/images/f42c3d4127cd4fa192f625f89b49165e.jpg"
+  },
+  {
+    "file_name": "97b29c44bc6b44858057ebd282d26d98.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9981135129928589,
+    "path": "data/carinthia/extracted/data/images/97b29c44bc6b44858057ebd282d26d98.jpg"
+  },
+  {
+    "file_name": "22bebbdf24da4e8f908f67a147105592.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999779462814331,
+    "path": "data/carinthia/extracted/data/images/22bebbdf24da4e8f908f67a147105592.jpg"
+  },
+  {
+    "file_name": "dd8d6ee0a1e740ea9bf341a65861d09b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998301267623901,
+    "path": "data/carinthia/extracted/data/images/dd8d6ee0a1e740ea9bf341a65861d09b.jpg"
+  },
+  {
+    "file_name": "42890ac6be4649609afa61f8893cddc5.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998237490653992,
+    "path": "data/carinthia/extracted/data/images/42890ac6be4649609afa61f8893cddc5.jpg"
+  },
+  {
+    "file_name": "e81c33c2dd3247a4bb31c5d825ebf2a8.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998260140419006,
+    "path": "data/carinthia/extracted/data/images/e81c33c2dd3247a4bb31c5d825ebf2a8.jpg"
+  },
+  {
+    "file_name": "4cc304e91437400e9e42ce28e83fe694.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9993306398391724,
+    "path": "data/carinthia/extracted/data/images/4cc304e91437400e9e42ce28e83fe694.jpg"
+  },
+  {
+    "file_name": "f044f55e6a95498fb7024af0fda35ee8.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996455907821655,
+    "path": "data/carinthia/extracted/data/images/f044f55e6a95498fb7024af0fda35ee8.jpg"
+  },
+  {
+    "file_name": "593da6d2d5a346aabfdfc24c92915010.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996730089187622,
+    "path": "data/carinthia/extracted/data/images/593da6d2d5a346aabfdfc24c92915010.jpg"
+  },
+  {
+    "file_name": "7ec3ff3744a54442ad92e5fc6dc27cd2.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997749924659729,
+    "path": "data/carinthia/extracted/data/images/7ec3ff3744a54442ad92e5fc6dc27cd2.jpg"
+  },
+  {
+    "file_name": "b786f1815daf438cb481c3e80c899a26.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999988317489624,
+    "path": "data/carinthia/extracted/data/images/b786f1815daf438cb481c3e80c899a26.jpg"
+  },
+  {
+    "file_name": "a0c3113be9ef4e5eae1d2e7b33f2a91c.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995792508125305,
+    "path": "data/carinthia/extracted/data/images/a0c3113be9ef4e5eae1d2e7b33f2a91c.jpg"
+  },
+  {
+    "file_name": "024f3583ec7d4a9b8dd7dcc59fd04b41.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.99934321641922,
+    "path": "data/carinthia/extracted/data/images/024f3583ec7d4a9b8dd7dcc59fd04b41.jpg"
+  },
+  {
+    "file_name": "35f2f24d57954296afb5e8589649e8a9.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998219609260559,
+    "path": "data/carinthia/extracted/data/images/35f2f24d57954296afb5e8589649e8a9.jpg"
+  },
+  {
+    "file_name": "3c17447c82bc4cda863787bf7fd11bdb.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998732805252075,
+    "path": "data/carinthia/extracted/data/images/3c17447c82bc4cda863787bf7fd11bdb.jpg"
+  },
+  {
+    "file_name": "72f5dbb473cf453b84f71792b71a5c6a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996182918548584,
+    "path": "data/carinthia/extracted/data/images/72f5dbb473cf453b84f71792b71a5c6a.jpg"
+  },
+  {
+    "file_name": "a82c054b301744b984965f1cc3006347.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9992638230323792,
+    "path": "data/carinthia/extracted/data/images/a82c054b301744b984965f1cc3006347.jpg"
+  },
+  {
+    "file_name": "724515009f734a34a95b03f934b976a0.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999575614929199,
+    "path": "data/carinthia/extracted/data/images/724515009f734a34a95b03f934b976a0.jpg"
+  },
+  {
+    "file_name": "09f6e32bcb364aa7b05667ad72a55449.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997621178627014,
+    "path": "data/carinthia/extracted/data/images/09f6e32bcb364aa7b05667ad72a55449.jpg"
+  },
+  {
+    "file_name": "b3126bc9fedd4f5a93b039144c30e5ef.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9986380934715271,
+    "path": "data/carinthia/extracted/data/images/b3126bc9fedd4f5a93b039144c30e5ef.jpg"
+  },
+  {
+    "file_name": "5587e1725f2f456a9072e6ab00c67409.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998804330825806,
+    "path": "data/carinthia/extracted/data/images/5587e1725f2f456a9072e6ab00c67409.jpg"
+  },
+  {
+    "file_name": "3f1fe75e17934562aa3a63ee5867c3f9.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999668598175049,
+    "path": "data/carinthia/extracted/data/images/3f1fe75e17934562aa3a63ee5867c3f9.jpg"
+  },
+  {
+    "file_name": "b6ae4fd7d14340ccba09f85557ebf61a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998397827148438,
+    "path": "data/carinthia/extracted/data/images/b6ae4fd7d14340ccba09f85557ebf61a.jpg"
+  },
+  {
+    "file_name": "c1a481f219fb4cc49b15ce3a4bbaf24b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997901320457458,
+    "path": "data/carinthia/extracted/data/images/c1a481f219fb4cc49b15ce3a4bbaf24b.jpg"
+  },
+  {
+    "file_name": "8ae37cfd88684435be434b9b1a83b63a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998785257339478,
+    "path": "data/carinthia/extracted/data/images/8ae37cfd88684435be434b9b1a83b63a.jpg"
+  },
+  {
+    "file_name": "71a73fd56d7b4a0dafc5d280433b2311.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996675252914429,
+    "path": "data/carinthia/extracted/data/images/71a73fd56d7b4a0dafc5d280433b2311.jpg"
+  },
+  {
+    "file_name": "57117c99d6c7440ba2a3ccb91ff1d386.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998959302902222,
+    "path": "data/carinthia/extracted/data/images/57117c99d6c7440ba2a3ccb91ff1d386.jpg"
+  },
+  {
+    "file_name": "35e2bf0bed184ea9a695f92d45b15cfc.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998853206634521,
+    "path": "data/carinthia/extracted/data/images/35e2bf0bed184ea9a695f92d45b15cfc.jpg"
+  },
+  {
+    "file_name": "624bdcb37f0d442ebe8e167d5751c683.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9904032945632935,
+    "path": "data/carinthia/extracted/data/images/624bdcb37f0d442ebe8e167d5751c683.jpg"
+  },
+  {
+    "file_name": "96caf7d27678496291ac9f6123161ca4.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998821020126343,
+    "path": "data/carinthia/extracted/data/images/96caf7d27678496291ac9f6123161ca4.jpg"
+  },
+  {
+    "file_name": "36c2acede5034547a34a5a7c2116e99d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999243021011353,
+    "path": "data/carinthia/extracted/data/images/36c2acede5034547a34a5a7c2116e99d.jpg"
+  },
+  {
+    "file_name": "ce097becb26847d9b01b45deb056a34e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9991005659103394,
+    "path": "data/carinthia/extracted/data/images/ce097becb26847d9b01b45deb056a34e.jpg"
+  },
+  {
+    "file_name": "5695cc935c8846d1aa5e1a471d761271.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999959468841553,
+    "path": "data/carinthia/extracted/data/images/5695cc935c8846d1aa5e1a471d761271.jpg"
+  },
+  {
+    "file_name": "635c68a84bb64d2d94dbf8455a0fea60.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995599389076233,
+    "path": "data/carinthia/extracted/data/images/635c68a84bb64d2d94dbf8455a0fea60.jpg"
+  },
+  {
+    "file_name": "ee4e89f67e68441ca7dd38f8f55af61c.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998582601547241,
+    "path": "data/carinthia/extracted/data/images/ee4e89f67e68441ca7dd38f8f55af61c.jpg"
+  },
+  {
+    "file_name": "072845282fe948ed8e92811694bc5ebd.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998931884765625,
+    "path": "data/carinthia/extracted/data/images/072845282fe948ed8e92811694bc5ebd.jpg"
+  },
+  {
+    "file_name": "dbd4d5db28f2450bbb319b0e7f48854a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999922513961792,
+    "path": "data/carinthia/extracted/data/images/dbd4d5db28f2450bbb319b0e7f48854a.jpg"
+  },
+  {
+    "file_name": "31c5265b8ce1429ea8a9e04b41425774.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999145269393921,
+    "path": "data/carinthia/extracted/data/images/31c5265b8ce1429ea8a9e04b41425774.jpg"
+  },
+  {
+    "file_name": "5a818adfd0154d68bda623253cc8317d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9987618923187256,
+    "path": "data/carinthia/extracted/data/images/5a818adfd0154d68bda623253cc8317d.jpg"
+  },
+  {
+    "file_name": "f74e449141a9416dadd6b0ce4b604985.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998815059661865,
+    "path": "data/carinthia/extracted/data/images/f74e449141a9416dadd6b0ce4b604985.jpg"
+  },
+  {
+    "file_name": "9900cbc09ac4452db606ac8e6235bd3c.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998651742935181,
+    "path": "data/carinthia/extracted/data/images/9900cbc09ac4452db606ac8e6235bd3c.jpg"
+  },
+  {
+    "file_name": "7693fe10b259466f8c71f8815887e903.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9700620770454407,
+    "path": "data/carinthia/extracted/data/images/7693fe10b259466f8c71f8815887e903.jpg"
+  },
+  {
+    "file_name": "ed6b4b9e1a8a43b5821f35524af80ebf.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997298121452332,
+    "path": "data/carinthia/extracted/data/images/ed6b4b9e1a8a43b5821f35524af80ebf.jpg"
+  },
+  {
+    "file_name": "7416421d65204dbd90afcdbfd3d6fedf.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9985320568084717,
+    "path": "data/carinthia/extracted/data/images/7416421d65204dbd90afcdbfd3d6fedf.jpg"
+  },
+  {
+    "file_name": "80bcc7f12e56440ca75340890a192fae.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9890608787536621,
+    "path": "data/carinthia/extracted/data/images/80bcc7f12e56440ca75340890a192fae.jpg"
+  },
+  {
+    "file_name": "cb78792551b74cb08694f3a6d87d7c05.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999168872833252,
+    "path": "data/carinthia/extracted/data/images/cb78792551b74cb08694f3a6d87d7c05.jpg"
+  },
+  {
+    "file_name": "1a66081c92a2495b9782b882f6f991ee.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994204044342041,
+    "path": "data/carinthia/extracted/data/images/1a66081c92a2495b9782b882f6f991ee.jpg"
+  },
+  {
+    "file_name": "5d27d030e1024dfd8f38065244283069.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997134804725647,
+    "path": "data/carinthia/extracted/data/images/5d27d030e1024dfd8f38065244283069.jpg"
+  },
+  {
+    "file_name": "75388d61644f41a88c574be62a4c2c2a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9991549253463745,
+    "path": "data/carinthia/extracted/data/images/75388d61644f41a88c574be62a4c2c2a.jpg"
+  },
+  {
+    "file_name": "0fb2769dace04b14a8aaf9973bbe0da2.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998968839645386,
+    "path": "data/carinthia/extracted/data/images/0fb2769dace04b14a8aaf9973bbe0da2.jpg"
+  },
+  {
+    "file_name": "a6db6d95a29641e888f9a18e01722ada.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999790191650391,
+    "path": "data/carinthia/extracted/data/images/a6db6d95a29641e888f9a18e01722ada.jpg"
+  },
+  {
+    "file_name": "8cd6cdd6d56b411eba8a66c37c659914.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.99989914894104,
+    "path": "data/carinthia/extracted/data/images/8cd6cdd6d56b411eba8a66c37c659914.jpg"
+  },
+  {
+    "file_name": "2bfea735766744898d4b6fa3f2132b08.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998465776443481,
+    "path": "data/carinthia/extracted/data/images/2bfea735766744898d4b6fa3f2132b08.jpg"
+  },
+  {
+    "file_name": "51648bf36c8d496a9e53b7f95c69e7a8.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999605119228363,
+    "path": "data/carinthia/extracted/data/images/51648bf36c8d496a9e53b7f95c69e7a8.jpg"
+  },
+  {
+    "file_name": "c3d7e9fca8674b58b3b213d3d1dd5840.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999771118164062,
+    "path": "data/carinthia/extracted/data/images/c3d7e9fca8674b58b3b213d3d1dd5840.jpg"
+  },
+  {
+    "file_name": "9a1892fe56a34ee097d7f9c8ee4ea32f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9991760849952698,
+    "path": "data/carinthia/extracted/data/images/9a1892fe56a34ee097d7f9c8ee4ea32f.jpg"
+  },
+  {
+    "file_name": "e6ccf3a6b4e84124a868d1b0f1de5398.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9986554384231567,
+    "path": "data/carinthia/extracted/data/images/e6ccf3a6b4e84124a868d1b0f1de5398.jpg"
+  },
+  {
+    "file_name": "fe48f88585e441d090a87a86a9799259.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9981027245521545,
+    "path": "data/carinthia/extracted/data/images/fe48f88585e441d090a87a86a9799259.jpg"
+  },
+  {
+    "file_name": "0de5312325234574a9ff258b02b65839.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9992886781692505,
+    "path": "data/carinthia/extracted/data/images/0de5312325234574a9ff258b02b65839.jpg"
+  },
+  {
+    "file_name": "83536fbc166e4d74852424da530263cf.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999582767486572,
+    "path": "data/carinthia/extracted/data/images/83536fbc166e4d74852424da530263cf.jpg"
+  },
+  {
+    "file_name": "8319924e9f604a7f88459ee3ca1a97c9.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999313354492188,
+    "path": "data/carinthia/extracted/data/images/8319924e9f604a7f88459ee3ca1a97c9.jpg"
+  },
+  {
+    "file_name": "234b171344ab4577b6f7d792f1621fee.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997221827507019,
+    "path": "data/carinthia/extracted/data/images/234b171344ab4577b6f7d792f1621fee.jpg"
+  },
+  {
+    "file_name": "babcc9a079d24968bf647d156a5fcef7.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999421834945679,
+    "path": "data/carinthia/extracted/data/images/babcc9a079d24968bf647d156a5fcef7.jpg"
+  },
+  {
+    "file_name": "2d46817d33dd4b389ff167604ef1e548.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999925971031189,
+    "path": "data/carinthia/extracted/data/images/2d46817d33dd4b389ff167604ef1e548.jpg"
+  },
+  {
+    "file_name": "0461a2b370c94036adb46d455a445e10.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999891519546509,
+    "path": "data/carinthia/extracted/data/images/0461a2b370c94036adb46d455a445e10.jpg"
+  },
+  {
+    "file_name": "eadbf118bc284bdcaf562b9ec3ff80e3.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9992448091506958,
+    "path": "data/carinthia/extracted/data/images/eadbf118bc284bdcaf562b9ec3ff80e3.jpg"
+  },
+  {
+    "file_name": "4e33b58fdbe44b83824879a4f5ab4ecc.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999393224716187,
+    "path": "data/carinthia/extracted/data/images/4e33b58fdbe44b83824879a4f5ab4ecc.jpg"
+  },
+  {
+    "file_name": "40f5f1a622e04291ada4719105062f37.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9960357546806335,
+    "path": "data/carinthia/extracted/data/images/40f5f1a622e04291ada4719105062f37.jpg"
+  },
+  {
+    "file_name": "367114b474624ad391437ac594f9f7a1.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9985419511795044,
+    "path": "data/carinthia/extracted/data/images/367114b474624ad391437ac594f9f7a1.jpg"
+  },
+  {
+    "file_name": "e8842e51099745dd92fd684142791317.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998239874839783,
+    "path": "data/carinthia/extracted/data/images/e8842e51099745dd92fd684142791317.jpg"
+  },
+  {
+    "file_name": "dc3d961932e44b25a16a59496c7c9e30.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9993001222610474,
+    "path": "data/carinthia/extracted/data/images/dc3d961932e44b25a16a59496c7c9e30.jpg"
+  },
+  {
+    "file_name": "7d322eecb2754db2a36a0e6fae638e67.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9930047392845154,
+    "path": "data/carinthia/extracted/data/images/7d322eecb2754db2a36a0e6fae638e67.jpg"
+  },
+  {
+    "file_name": "eec52ae7a1a24a47b7a92d2f19b05781.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995711445808411,
+    "path": "data/carinthia/extracted/data/images/eec52ae7a1a24a47b7a92d2f19b05781.jpg"
+  },
+  {
+    "file_name": "3016e6a731b24982b964748c26129a0a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997372031211853,
+    "path": "data/carinthia/extracted/data/images/3016e6a731b24982b964748c26129a0a.jpg"
+  },
+  {
+    "file_name": "e956c6853e844c42a535415d9c1ca59b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994163513183594,
+    "path": "data/carinthia/extracted/data/images/e956c6853e844c42a535415d9c1ca59b.jpg"
+  },
+  {
+    "file_name": "7ca754a3aed84c1282853aabb0d01502.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999397873878479,
+    "path": "data/carinthia/extracted/data/images/7ca754a3aed84c1282853aabb0d01502.jpg"
+  },
+  {
+    "file_name": "3c66f62f07b341359dd7dfc575ad3377.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996383190155029,
+    "path": "data/carinthia/extracted/data/images/3c66f62f07b341359dd7dfc575ad3377.jpg"
+  },
+  {
+    "file_name": "c86b58afb3de47d9a543369e5cc0fa34.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994926452636719,
+    "path": "data/carinthia/extracted/data/images/c86b58afb3de47d9a543369e5cc0fa34.jpg"
+  },
+  {
+    "file_name": "714c15f04438460594cda99897b2c718.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998177886009216,
+    "path": "data/carinthia/extracted/data/images/714c15f04438460594cda99897b2c718.jpg"
+  },
+  {
+    "file_name": "da8fe9529cb347ba88ff782bbdfe6d2a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999707937240601,
+    "path": "data/carinthia/extracted/data/images/da8fe9529cb347ba88ff782bbdfe6d2a.jpg"
+  },
+  {
+    "file_name": "8a621c01629a4ae19235d3e14890ab6b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999915361404419,
+    "path": "data/carinthia/extracted/data/images/8a621c01629a4ae19235d3e14890ab6b.jpg"
+  },
+  {
+    "file_name": "46426e8554ed4d408efcbe25998d26c2.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995149374008179,
+    "path": "data/carinthia/extracted/data/images/46426e8554ed4d408efcbe25998d26c2.jpg"
+  },
+  {
+    "file_name": "432795773e6a47cb996b9edc40f83b9c.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999245405197144,
+    "path": "data/carinthia/extracted/data/images/432795773e6a47cb996b9edc40f83b9c.jpg"
+  },
+  {
+    "file_name": "cee8f39e36af40138893a41bc53b45a3.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999643564224243,
+    "path": "data/carinthia/extracted/data/images/cee8f39e36af40138893a41bc53b45a3.jpg"
+  },
+  {
+    "file_name": "4fc19a60b4604e07a606d96fbbdf03c3.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.992202877998352,
+    "path": "data/carinthia/extracted/data/images/4fc19a60b4604e07a606d96fbbdf03c3.jpg"
+  },
+  {
+    "file_name": "1f291f97dc884e81b2e23c835dd138cb.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999936580657959,
+    "path": "data/carinthia/extracted/data/images/1f291f97dc884e81b2e23c835dd138cb.jpg"
+  },
+  {
+    "file_name": "89b45f9220914d889b4befeb9ab454c1.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999709129333496,
+    "path": "data/carinthia/extracted/data/images/89b45f9220914d889b4befeb9ab454c1.jpg"
+  },
+  {
+    "file_name": "6867f8cbfb9c4964bbbdab96690070c4.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997343420982361,
+    "path": "data/carinthia/extracted/data/images/6867f8cbfb9c4964bbbdab96690070c4.jpg"
+  },
+  {
+    "file_name": "d2a99ff017fc40ffad3bbb26f6df7b78.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999421238899231,
+    "path": "data/carinthia/extracted/data/images/d2a99ff017fc40ffad3bbb26f6df7b78.jpg"
+  },
+  {
+    "file_name": "18534ff61b4d470787e35d7ee370aeee.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9970523118972778,
+    "path": "data/carinthia/extracted/data/images/18534ff61b4d470787e35d7ee370aeee.jpg"
+  },
+  {
+    "file_name": "1fda035167fa4211a80e9f4a4e5f74b7.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999823272228241,
+    "path": "data/carinthia/extracted/data/images/1fda035167fa4211a80e9f4a4e5f74b7.jpg"
+  },
+  {
+    "file_name": "84115c975dcc47a39b512b96c7038a64.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995726943016052,
+    "path": "data/carinthia/extracted/data/images/84115c975dcc47a39b512b96c7038a64.jpg"
+  },
+  {
+    "file_name": "dfcbebe2c8824e0a8cbae185ab4aa98f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999316930770874,
+    "path": "data/carinthia/extracted/data/images/dfcbebe2c8824e0a8cbae185ab4aa98f.jpg"
+  },
+  {
+    "file_name": "d4871c6d43e24a7390dc71d4abdee3d2.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999661445617676,
+    "path": "data/carinthia/extracted/data/images/d4871c6d43e24a7390dc71d4abdee3d2.jpg"
+  },
+  {
+    "file_name": "c9c4b29badcb42869c5896ea96871e4c.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999868869781494,
+    "path": "data/carinthia/extracted/data/images/c9c4b29badcb42869c5896ea96871e4c.jpg"
+  },
+  {
+    "file_name": "b79f1c09464c4685ba85140c12146318.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997090697288513,
+    "path": "data/carinthia/extracted/data/images/b79f1c09464c4685ba85140c12146318.jpg"
+  },
+  {
+    "file_name": "2a5f9f18a1db4a0b85898cc4ce93221a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995856881141663,
+    "path": "data/carinthia/extracted/data/images/2a5f9f18a1db4a0b85898cc4ce93221a.jpg"
+  },
+  {
+    "file_name": "6de24853abb64cf7bb422d83ef36375e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998519420623779,
+    "path": "data/carinthia/extracted/data/images/6de24853abb64cf7bb422d83ef36375e.jpg"
+  },
+  {
+    "file_name": "4fc3ffa3370e4fca873cc91147ffc0ff.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999319314956665,
+    "path": "data/carinthia/extracted/data/images/4fc3ffa3370e4fca873cc91147ffc0ff.jpg"
+  },
+  {
+    "file_name": "4555a286b1f34b119ca95662028b2c37.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997549653053284,
+    "path": "data/carinthia/extracted/data/images/4555a286b1f34b119ca95662028b2c37.jpg"
+  },
+  {
+    "file_name": "4469a7bcda5549349f23743eb2821901.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9989547729492188,
+    "path": "data/carinthia/extracted/data/images/4469a7bcda5549349f23743eb2821901.jpg"
+  },
+  {
+    "file_name": "468e19c25d4f48568d35642cdfb01c73.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998376369476318,
+    "path": "data/carinthia/extracted/data/images/468e19c25d4f48568d35642cdfb01c73.jpg"
+  },
+  {
+    "file_name": "501a0f20ca62454cb7f141da1a84bb23.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.7998329401016235,
+    "path": "data/carinthia/extracted/data/images/501a0f20ca62454cb7f141da1a84bb23.jpg"
+  },
+  {
+    "file_name": "b12e27b6081c412d9dc86730d50c87a3.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999315738677979,
+    "path": "data/carinthia/extracted/data/images/b12e27b6081c412d9dc86730d50c87a3.jpg"
+  },
+  {
+    "file_name": "84a4c5d228654f08ab0ac1d902970fb3.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999266862869263,
+    "path": "data/carinthia/extracted/data/images/84a4c5d228654f08ab0ac1d902970fb3.jpg"
+  },
+  {
+    "file_name": "c2bcca4e0916407c83d1ce0ee091c9ce.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997846484184265,
+    "path": "data/carinthia/extracted/data/images/c2bcca4e0916407c83d1ce0ee091c9ce.jpg"
+  },
+  {
+    "file_name": "5ac1ee45a6d2433fac4fd7af2697a211.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9990276098251343,
+    "path": "data/carinthia/extracted/data/images/5ac1ee45a6d2433fac4fd7af2697a211.jpg"
+  },
+  {
+    "file_name": "ebd862e405a44c4da38f2e7a54d99f4e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999047517776489,
+    "path": "data/carinthia/extracted/data/images/ebd862e405a44c4da38f2e7a54d99f4e.jpg"
+  },
+  {
+    "file_name": "c38b5923d8a34881939236262c2fb9ce.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998047947883606,
+    "path": "data/carinthia/extracted/data/images/c38b5923d8a34881939236262c2fb9ce.jpg"
+  },
+  {
+    "file_name": "9697fb1812a0427b81e44ceced009774.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997648596763611,
+    "path": "data/carinthia/extracted/data/images/9697fb1812a0427b81e44ceced009774.jpg"
+  },
+  {
+    "file_name": "fd1ee23e3dbf4d82aa9fe4d6807b89e5.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9993873834609985,
+    "path": "data/carinthia/extracted/data/images/fd1ee23e3dbf4d82aa9fe4d6807b89e5.jpg"
+  },
+  {
+    "file_name": "48df1f54e6e14b23b2f32e5f2ceb411e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998193383216858,
+    "path": "data/carinthia/extracted/data/images/48df1f54e6e14b23b2f32e5f2ceb411e.jpg"
+  },
+  {
+    "file_name": "3aef449ec410474194da31926c7c303c.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999140739440918,
+    "path": "data/carinthia/extracted/data/images/3aef449ec410474194da31926c7c303c.jpg"
+  },
+  {
+    "file_name": "d44a9a1b3c7d40aaa2091006820e7ff2.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999981164932251,
+    "path": "data/carinthia/extracted/data/images/d44a9a1b3c7d40aaa2091006820e7ff2.jpg"
+  },
+  {
+    "file_name": "d16b9b6b53b447019d678274568bfaa1.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994718432426453,
+    "path": "data/carinthia/extracted/data/images/d16b9b6b53b447019d678274568bfaa1.jpg"
+  },
+  {
+    "file_name": "668048b325524d2b9aaaa42e76eb6992.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9866676330566406,
+    "path": "data/carinthia/extracted/data/images/668048b325524d2b9aaaa42e76eb6992.jpg"
+  },
+  {
+    "file_name": "6aa50a5c1a71494aad103a90b71b8df0.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9991222023963928,
+    "path": "data/carinthia/extracted/data/images/6aa50a5c1a71494aad103a90b71b8df0.jpg"
+  },
+  {
+    "file_name": "a40cedc8a5ab4132ad7183603eb34fda.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999914169311523,
+    "path": "data/carinthia/extracted/data/images/a40cedc8a5ab4132ad7183603eb34fda.jpg"
+  },
+  {
+    "file_name": "97fda71698c54e2da97f8d4f72646204.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995574355125427,
+    "path": "data/carinthia/extracted/data/images/97fda71698c54e2da97f8d4f72646204.jpg"
+  },
+  {
+    "file_name": "d8cb4232dca0449ea27700da369f0944.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995285272598267,
+    "path": "data/carinthia/extracted/data/images/d8cb4232dca0449ea27700da369f0944.jpg"
+  },
+  {
+    "file_name": "d139d35fc24e4a47a37df14203daf357.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9992547631263733,
+    "path": "data/carinthia/extracted/data/images/d139d35fc24e4a47a37df14203daf357.jpg"
+  },
+  {
+    "file_name": "247430ce587645728ca858e68549012b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994381070137024,
+    "path": "data/carinthia/extracted/data/images/247430ce587645728ca858e68549012b.jpg"
+  },
+  {
+    "file_name": "53ad0106972842528245ea933cc1f791.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9984299540519714,
+    "path": "data/carinthia/extracted/data/images/53ad0106972842528245ea933cc1f791.jpg"
+  },
+  {
+    "file_name": "33796a18c9a34b43a93604755fc40dd1.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999549388885498,
+    "path": "data/carinthia/extracted/data/images/33796a18c9a34b43a93604755fc40dd1.jpg"
+  },
+  {
+    "file_name": "efba5df59bf644f18a8c3190f7434c7f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999303817749023,
+    "path": "data/carinthia/extracted/data/images/efba5df59bf644f18a8c3190f7434c7f.jpg"
+  },
+  {
+    "file_name": "77a2fb22836a4ba0b32a545a094d3fc5.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998594522476196,
+    "path": "data/carinthia/extracted/data/images/77a2fb22836a4ba0b32a545a094d3fc5.jpg"
+  },
+  {
+    "file_name": "1b3cdac257c44c849c1c64c5d60f5dde.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9230817556381226,
+    "path": "data/carinthia/extracted/data/images/1b3cdac257c44c849c1c64c5d60f5dde.jpg"
+  },
+  {
+    "file_name": "8d2de0794e094445bc29b2e6e31b2aa5.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999701976776123,
+    "path": "data/carinthia/extracted/data/images/8d2de0794e094445bc29b2e6e31b2aa5.jpg"
+  },
+  {
+    "file_name": "933a771b6eca4fb7a5c4ad059f2daea1.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997839331626892,
+    "path": "data/carinthia/extracted/data/images/933a771b6eca4fb7a5c4ad059f2daea1.jpg"
+  },
+  {
+    "file_name": "4eebd5fac79648c796adbaeae1362c4f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998447895050049,
+    "path": "data/carinthia/extracted/data/images/4eebd5fac79648c796adbaeae1362c4f.jpg"
+  },
+  {
+    "file_name": "437d817197154efb91bb1b9eaf84840e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9957391023635864,
+    "path": "data/carinthia/extracted/data/images/437d817197154efb91bb1b9eaf84840e.jpg"
+  },
+  {
+    "file_name": "c920f4450d29449ea35f01d2709711c7.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9986010193824768,
+    "path": "data/carinthia/extracted/data/images/c920f4450d29449ea35f01d2709711c7.jpg"
+  },
+  {
+    "file_name": "540b53797332425faeefdf1d1880b05b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999326229095459,
+    "path": "data/carinthia/extracted/data/images/540b53797332425faeefdf1d1880b05b.jpg"
+  },
+  {
+    "file_name": "e9d7890da7fb4ead953aaa01be988793.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998890161514282,
+    "path": "data/carinthia/extracted/data/images/e9d7890da7fb4ead953aaa01be988793.jpg"
+  },
+  {
+    "file_name": "b00b37ec7c49411c99a1000ecfef14ae.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.995292067527771,
+    "path": "data/carinthia/extracted/data/images/b00b37ec7c49411c99a1000ecfef14ae.jpg"
+  },
+  {
+    "file_name": "5f2e1be8afc44ad4b9136ab7538e6ae5.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995372295379639,
+    "path": "data/carinthia/extracted/data/images/5f2e1be8afc44ad4b9136ab7538e6ae5.jpg"
+  },
+  {
+    "file_name": "bfa91de0b790434db020d40e5849b391.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997009038925171,
+    "path": "data/carinthia/extracted/data/images/bfa91de0b790434db020d40e5849b391.jpg"
+  },
+  {
+    "file_name": "f44583ae9deb4203a3370fd40271c811.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997143149375916,
+    "path": "data/carinthia/extracted/data/images/f44583ae9deb4203a3370fd40271c811.jpg"
+  },
+  {
+    "file_name": "f3754125bcc54ee38d5333ef7ace758a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996097683906555,
+    "path": "data/carinthia/extracted/data/images/f3754125bcc54ee38d5333ef7ace758a.jpg"
+  },
+  {
+    "file_name": "c65efcf1a92041b7a56bdd95d9a1e01e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994298815727234,
+    "path": "data/carinthia/extracted/data/images/c65efcf1a92041b7a56bdd95d9a1e01e.jpg"
+  },
+  {
+    "file_name": "d4f6525711fe4febbc67f78716746075.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997398257255554,
+    "path": "data/carinthia/extracted/data/images/d4f6525711fe4febbc67f78716746075.jpg"
+  },
+  {
+    "file_name": "da9ed71711094053b3d4e06c0c4dd4bf.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994255304336548,
+    "path": "data/carinthia/extracted/data/images/da9ed71711094053b3d4e06c0c4dd4bf.jpg"
+  },
+  {
+    "file_name": "93170e2c6efb4d169b2185b26c15e3cf.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999622106552124,
+    "path": "data/carinthia/extracted/data/images/93170e2c6efb4d169b2185b26c15e3cf.jpg"
+  },
+  {
+    "file_name": "737405f0c8db4a2caff96d3d3b32b483.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998918771743774,
+    "path": "data/carinthia/extracted/data/images/737405f0c8db4a2caff96d3d3b32b483.jpg"
+  },
+  {
+    "file_name": "8f5022513c9246b4af82b96dd0d017ce.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997949004173279,
+    "path": "data/carinthia/extracted/data/images/8f5022513c9246b4af82b96dd0d017ce.jpg"
+  },
+  {
+    "file_name": "826dda4b5f85472b95bc7fbed52723b3.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994913339614868,
+    "path": "data/carinthia/extracted/data/images/826dda4b5f85472b95bc7fbed52723b3.jpg"
+  },
+  {
+    "file_name": "90c0031f45fe4849ace5e622cd0028dc.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996277093887329,
+    "path": "data/carinthia/extracted/data/images/90c0031f45fe4849ace5e622cd0028dc.jpg"
+  },
+  {
+    "file_name": "160c9413e71e4542951a4f18cbe6a074.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9981740713119507,
+    "path": "data/carinthia/extracted/data/images/160c9413e71e4542951a4f18cbe6a074.jpg"
+  },
+  {
+    "file_name": "8be0c9124a744d21b44631d7bb17e944.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9966110587120056,
+    "path": "data/carinthia/extracted/data/images/8be0c9124a744d21b44631d7bb17e944.jpg"
+  },
+  {
+    "file_name": "8ac7b2f8c85a4a74a7605992432fb2fe.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999021291732788,
+    "path": "data/carinthia/extracted/data/images/8ac7b2f8c85a4a74a7605992432fb2fe.jpg"
+  },
+  {
+    "file_name": "20f568cfcf554528a1cedb7590baf8e8.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9976938366889954,
+    "path": "data/carinthia/extracted/data/images/20f568cfcf554528a1cedb7590baf8e8.jpg"
+  },
+  {
+    "file_name": "5bf88690454d4765be3e7d69ee941124.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998999834060669,
+    "path": "data/carinthia/extracted/data/images/5bf88690454d4765be3e7d69ee941124.jpg"
+  },
+  {
+    "file_name": "14f6f1fa179d47f49dfde475ec72c317.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999722421169281,
+    "path": "data/carinthia/extracted/data/images/14f6f1fa179d47f49dfde475ec72c317.jpg"
+  },
+  {
+    "file_name": "f0c15603e735404a943a6d425ddc6ab7.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998506307601929,
+    "path": "data/carinthia/extracted/data/images/f0c15603e735404a943a6d425ddc6ab7.jpg"
+  },
+  {
+    "file_name": "77c4ba00a5fc4f53a5e9593f7b8b6e1d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9907867312431335,
+    "path": "data/carinthia/extracted/data/images/77c4ba00a5fc4f53a5e9593f7b8b6e1d.jpg"
+  },
+  {
+    "file_name": "fa47a733f7e24c6796eea9fef6463c23.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999352693557739,
+    "path": "data/carinthia/extracted/data/images/fa47a733f7e24c6796eea9fef6463c23.jpg"
+  },
+  {
+    "file_name": "a8dc1e80390e40d780432d32af8071eb.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9993109703063965,
+    "path": "data/carinthia/extracted/data/images/a8dc1e80390e40d780432d32af8071eb.jpg"
+  },
+  {
+    "file_name": "7a026e4bb9414ab89a92dd58adb5a4af.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999935507774353,
+    "path": "data/carinthia/extracted/data/images/7a026e4bb9414ab89a92dd58adb5a4af.jpg"
+  },
+  {
+    "file_name": "ba86adbfc5874d08af6c1e997f8d0426.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995995163917542,
+    "path": "data/carinthia/extracted/data/images/ba86adbfc5874d08af6c1e997f8d0426.jpg"
+  },
+  {
+    "file_name": "a3cd132837ad47fa877b22c541f2cf6c.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998688697814941,
+    "path": "data/carinthia/extracted/data/images/a3cd132837ad47fa877b22c541f2cf6c.jpg"
+  },
+  {
+    "file_name": "de398ccf5de340a5a1aef6da70f88819.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997290968894958,
+    "path": "data/carinthia/extracted/data/images/de398ccf5de340a5a1aef6da70f88819.jpg"
+  },
+  {
+    "file_name": "bba92cf3043d460eab3c2a7e8d9e2e9c.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9977648258209229,
+    "path": "data/carinthia/extracted/data/images/bba92cf3043d460eab3c2a7e8d9e2e9c.jpg"
+  },
+  {
+    "file_name": "4d827dfda4ee4b949e9d494c2a299257.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9913424253463745,
+    "path": "data/carinthia/extracted/data/images/4d827dfda4ee4b949e9d494c2a299257.jpg"
+  },
+  {
+    "file_name": "1a3abe674e53419baf64dd6f0315dd0b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995090961456299,
+    "path": "data/carinthia/extracted/data/images/1a3abe674e53419baf64dd6f0315dd0b.jpg"
+  },
+  {
+    "file_name": "c1a1524d25bc4c1ea342918a5debe701.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998806715011597,
+    "path": "data/carinthia/extracted/data/images/c1a1524d25bc4c1ea342918a5debe701.jpg"
+  },
+  {
+    "file_name": "c56a4e0a40614312b58e73ffca2b534b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999558925628662,
+    "path": "data/carinthia/extracted/data/images/c56a4e0a40614312b58e73ffca2b534b.jpg"
+  },
+  {
+    "file_name": "1db54024088a4b22a4cf28daa4d7fa63.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996814727783203,
+    "path": "data/carinthia/extracted/data/images/1db54024088a4b22a4cf28daa4d7fa63.jpg"
+  },
+  {
+    "file_name": "641b7e6549004695b4f864632ecf5262.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994262456893921,
+    "path": "data/carinthia/extracted/data/images/641b7e6549004695b4f864632ecf5262.jpg"
+  },
+  {
+    "file_name": "3e9f3370759340d8b37ba5bede1ab079.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998855590820312,
+    "path": "data/carinthia/extracted/data/images/3e9f3370759340d8b37ba5bede1ab079.jpg"
+  },
+  {
+    "file_name": "6ed05113a1084c59855b187ebe621e1d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9980241060256958,
+    "path": "data/carinthia/extracted/data/images/6ed05113a1084c59855b187ebe621e1d.jpg"
+  },
+  {
+    "file_name": "d8511f8a2fe64842bb7408e29ef9504f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9925578832626343,
+    "path": "data/carinthia/extracted/data/images/d8511f8a2fe64842bb7408e29ef9504f.jpg"
+  },
+  {
+    "file_name": "93d667e7a542442d90b3be974aca3172.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997934699058533,
+    "path": "data/carinthia/extracted/data/images/93d667e7a542442d90b3be974aca3172.jpg"
+  },
+  {
+    "file_name": "043fde5cdf53455182755351add8ed8c.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994633793830872,
+    "path": "data/carinthia/extracted/data/images/043fde5cdf53455182755351add8ed8c.jpg"
+  },
+  {
+    "file_name": "da56d2b1122d4150ba0545f29ed422d5.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994884729385376,
+    "path": "data/carinthia/extracted/data/images/da56d2b1122d4150ba0545f29ed422d5.jpg"
+  },
+  {
+    "file_name": "05117d65415b41d693959900de5cf93f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999659538269043,
+    "path": "data/carinthia/extracted/data/images/05117d65415b41d693959900de5cf93f.jpg"
+  },
+  {
+    "file_name": "f0836bfd9bde4f888fa2cc049509c8e4.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999122619628906,
+    "path": "data/carinthia/extracted/data/images/f0836bfd9bde4f888fa2cc049509c8e4.jpg"
+  },
+  {
+    "file_name": "aa0262ac9f444eb080d24bdc24c1663d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9991661310195923,
+    "path": "data/carinthia/extracted/data/images/aa0262ac9f444eb080d24bdc24c1663d.jpg"
+  },
+  {
+    "file_name": "f72dec3bf7474c4b8d02c415a7a2517b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9991907477378845,
+    "path": "data/carinthia/extracted/data/images/f72dec3bf7474c4b8d02c415a7a2517b.jpg"
+  },
+  {
+    "file_name": "d6921a4533bb4bd382d6b89ba7946f37.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9204155206680298,
+    "path": "data/carinthia/extracted/data/images/d6921a4533bb4bd382d6b89ba7946f37.jpg"
+  },
+  {
+    "file_name": "fe4151cb9ff246199bf3ec6e7b1fad88.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995753169059753,
+    "path": "data/carinthia/extracted/data/images/fe4151cb9ff246199bf3ec6e7b1fad88.jpg"
+  },
+  {
+    "file_name": "957a8c72740e4856b61d38a16114dcfb.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9980251789093018,
+    "path": "data/carinthia/extracted/data/images/957a8c72740e4856b61d38a16114dcfb.jpg"
+  },
+  {
+    "file_name": "2a5efa6c2cc940af9c725783c326720b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9890296459197998,
+    "path": "data/carinthia/extracted/data/images/2a5efa6c2cc940af9c725783c326720b.jpg"
+  },
+  {
+    "file_name": "8f39a1d31f1d470e928a40de873d82ec.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995550513267517,
+    "path": "data/carinthia/extracted/data/images/8f39a1d31f1d470e928a40de873d82ec.jpg"
+  },
+  {
+    "file_name": "63024d029c894753ae0a0061e39ba4a9.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994111061096191,
+    "path": "data/carinthia/extracted/data/images/63024d029c894753ae0a0061e39ba4a9.jpg"
+  },
+  {
+    "file_name": "2c63511bc0504185848b5d9d72e974f3.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998501539230347,
+    "path": "data/carinthia/extracted/data/images/2c63511bc0504185848b5d9d72e974f3.jpg"
+  },
+  {
+    "file_name": "50efc810a4b5461c9387b14ccf712f79.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999018907546997,
+    "path": "data/carinthia/extracted/data/images/50efc810a4b5461c9387b14ccf712f79.jpg"
+  },
+  {
+    "file_name": "bfbf6a29dd7e484b98f569929ffc169e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995193481445312,
+    "path": "data/carinthia/extracted/data/images/bfbf6a29dd7e484b98f569929ffc169e.jpg"
+  },
+  {
+    "file_name": "0ae9c630ae984932aad40b00cd2745e4.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999861478805542,
+    "path": "data/carinthia/extracted/data/images/0ae9c630ae984932aad40b00cd2745e4.jpg"
+  },
+  {
+    "file_name": "886a76cdbbd54a49b34c0689aa4ade86.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996040463447571,
+    "path": "data/carinthia/extracted/data/images/886a76cdbbd54a49b34c0689aa4ade86.jpg"
+  },
+  {
+    "file_name": "dd8f6622c59543bd8902036690bd1811.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998724460601807,
+    "path": "data/carinthia/extracted/data/images/dd8f6622c59543bd8902036690bd1811.jpg"
+  },
+  {
+    "file_name": "62294363a62e4e31a922ccd810fd9951.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9971812963485718,
+    "path": "data/carinthia/extracted/data/images/62294363a62e4e31a922ccd810fd9951.jpg"
+  },
+  {
+    "file_name": "bf6577253b11410ca71d0363cb6e4078.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9993994235992432,
+    "path": "data/carinthia/extracted/data/images/bf6577253b11410ca71d0363cb6e4078.jpg"
+  },
+  {
+    "file_name": "5a1294eda6ba488b83c25413d9fa271b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999908447265625,
+    "path": "data/carinthia/extracted/data/images/5a1294eda6ba488b83c25413d9fa271b.jpg"
+  },
+  {
+    "file_name": "79b58ad5f68f4f969d886f6a13b1e506.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9991037249565125,
+    "path": "data/carinthia/extracted/data/images/79b58ad5f68f4f969d886f6a13b1e506.jpg"
+  },
+  {
+    "file_name": "c27b6c1e6c9c4a5b8954010accd6e62a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999737739562988,
+    "path": "data/carinthia/extracted/data/images/c27b6c1e6c9c4a5b8954010accd6e62a.jpg"
+  },
+  {
+    "file_name": "91c7f0f2fc9440f9aa3d219874714c53.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996359348297119,
+    "path": "data/carinthia/extracted/data/images/91c7f0f2fc9440f9aa3d219874714c53.jpg"
+  },
+  {
+    "file_name": "6e96ff2300bd4897b0c52125aa53f03f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999879002571106,
+    "path": "data/carinthia/extracted/data/images/6e96ff2300bd4897b0c52125aa53f03f.jpg"
+  },
+  {
+    "file_name": "53555e6dfce949d09835589ad368c979.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998887777328491,
+    "path": "data/carinthia/extracted/data/images/53555e6dfce949d09835589ad368c979.jpg"
+  },
+  {
+    "file_name": "e285d8ca09ab4b8fa052a9db36e791e6.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999696016311646,
+    "path": "data/carinthia/extracted/data/images/e285d8ca09ab4b8fa052a9db36e791e6.jpg"
+  },
+  {
+    "file_name": "74a8ce14158b47d3862f096f64d28e14.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999432563781738,
+    "path": "data/carinthia/extracted/data/images/74a8ce14158b47d3862f096f64d28e14.jpg"
+  },
+  {
+    "file_name": "e538d757b22342ee8521e42a9902b1ef.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998101592063904,
+    "path": "data/carinthia/extracted/data/images/e538d757b22342ee8521e42a9902b1ef.jpg"
+  },
+  {
+    "file_name": "1662a85ba4734f479b3a5f9e064ddc57.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997478127479553,
+    "path": "data/carinthia/extracted/data/images/1662a85ba4734f479b3a5f9e064ddc57.jpg"
+  },
+  {
+    "file_name": "3329233a22564ea2892c69d7c56f325d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999980092048645,
+    "path": "data/carinthia/extracted/data/images/3329233a22564ea2892c69d7c56f325d.jpg"
+  },
+  {
+    "file_name": "a651d8a74ad24db9b7dbc1928681246d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9965916872024536,
+    "path": "data/carinthia/extracted/data/images/a651d8a74ad24db9b7dbc1928681246d.jpg"
+  },
+  {
+    "file_name": "a87a31c79df34ba7831b9f782f181cf1.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9975003600120544,
+    "path": "data/carinthia/extracted/data/images/a87a31c79df34ba7831b9f782f181cf1.jpg"
+  },
+  {
+    "file_name": "ce48dfec226c4f5c96b6be42454b5417.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9992021918296814,
+    "path": "data/carinthia/extracted/data/images/ce48dfec226c4f5c96b6be42454b5417.jpg"
+  },
+  {
+    "file_name": "66e71d04d89644bfa472f0b8aad4e281.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998785257339478,
+    "path": "data/carinthia/extracted/data/images/66e71d04d89644bfa472f0b8aad4e281.jpg"
+  },
+  {
+    "file_name": "77a656f2c5b04616bf99100de5f3a795.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9990450739860535,
+    "path": "data/carinthia/extracted/data/images/77a656f2c5b04616bf99100de5f3a795.jpg"
+  },
+  {
+    "file_name": "9a0402d870ee4850bb3188936d7f7747.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999270439147949,
+    "path": "data/carinthia/extracted/data/images/9a0402d870ee4850bb3188936d7f7747.jpg"
+  },
+  {
+    "file_name": "90903680e93c4ac5810cf136732f4cd7.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999165534973145,
+    "path": "data/carinthia/extracted/data/images/90903680e93c4ac5810cf136732f4cd7.jpg"
+  },
+  {
+    "file_name": "f097bb42a2d6485ca68e815ecf2b420b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9990037083625793,
+    "path": "data/carinthia/extracted/data/images/f097bb42a2d6485ca68e815ecf2b420b.jpg"
+  },
+  {
+    "file_name": "19d9beb4383f499cb949d36c1ced9eeb.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999878406524658,
+    "path": "data/carinthia/extracted/data/images/19d9beb4383f499cb949d36c1ced9eeb.jpg"
+  },
+  {
+    "file_name": "458b6eef8e734b1c9d140022c59d781b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994680285453796,
+    "path": "data/carinthia/extracted/data/images/458b6eef8e734b1c9d140022c59d781b.jpg"
+  },
+  {
+    "file_name": "108d3b53bdae48c4a735470060c01d99.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998611211776733,
+    "path": "data/carinthia/extracted/data/images/108d3b53bdae48c4a735470060c01d99.jpg"
+  },
+  {
+    "file_name": "5e7439aa86f74510b597ceadfba5aca3.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996497631072998,
+    "path": "data/carinthia/extracted/data/images/5e7439aa86f74510b597ceadfba5aca3.jpg"
+  },
+  {
+    "file_name": "751e75b3dba545389afa1d23efe301b2.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.99996018409729,
+    "path": "data/carinthia/extracted/data/images/751e75b3dba545389afa1d23efe301b2.jpg"
+  },
+  {
+    "file_name": "770f7f662f394be7879cf3bfc0b695b7.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9963414072990417,
+    "path": "data/carinthia/extracted/data/images/770f7f662f394be7879cf3bfc0b695b7.jpg"
+  },
+  {
+    "file_name": "bf698c8f371245489c9c8626b16433eb.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999390721321106,
+    "path": "data/carinthia/extracted/data/images/bf698c8f371245489c9c8626b16433eb.jpg"
+  },
+  {
+    "file_name": "637a1f4aa6254418abe29415c78eba8e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998577833175659,
+    "path": "data/carinthia/extracted/data/images/637a1f4aa6254418abe29415c78eba8e.jpg"
+  },
+  {
+    "file_name": "dfe7d08011b0451ea5fb9b0d57cf7353.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9878028035163879,
+    "path": "data/carinthia/extracted/data/images/dfe7d08011b0451ea5fb9b0d57cf7353.jpg"
+  },
+  {
+    "file_name": "93f886e4dee4414382e96c1b8ab2b71b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998599290847778,
+    "path": "data/carinthia/extracted/data/images/93f886e4dee4414382e96c1b8ab2b71b.jpg"
+  },
+  {
+    "file_name": "6c524d57f9b3463e8d39f8a65f9846f8.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9976902008056641,
+    "path": "data/carinthia/extracted/data/images/6c524d57f9b3463e8d39f8a65f9846f8.jpg"
+  },
+  {
+    "file_name": "168428d43e7c49d8a91a763dd90cdfe6.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999830961227417,
+    "path": "data/carinthia/extracted/data/images/168428d43e7c49d8a91a763dd90cdfe6.jpg"
+  },
+  {
+    "file_name": "811423b6e991404dbed43371b0d67163.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997830986976624,
+    "path": "data/carinthia/extracted/data/images/811423b6e991404dbed43371b0d67163.jpg"
+  },
+  {
+    "file_name": "8371fa9f7e5a461e9a7b0fb731d332e2.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997852444648743,
+    "path": "data/carinthia/extracted/data/images/8371fa9f7e5a461e9a7b0fb731d332e2.jpg"
+  },
+  {
+    "file_name": "fd320e746e2743fc9cf032eca49d59b3.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999881982803345,
+    "path": "data/carinthia/extracted/data/images/fd320e746e2743fc9cf032eca49d59b3.jpg"
+  },
+  {
+    "file_name": "e55b32a4850a4b608e939bf4ba02bd3d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999415874481201,
+    "path": "data/carinthia/extracted/data/images/e55b32a4850a4b608e939bf4ba02bd3d.jpg"
+  },
+  {
+    "file_name": "c44e78abef654480beddbb64beb2b684.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994946718215942,
+    "path": "data/carinthia/extracted/data/images/c44e78abef654480beddbb64beb2b684.jpg"
+  },
+  {
+    "file_name": "630af64250644c03bb4729b5197fe804.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9961732029914856,
+    "path": "data/carinthia/extracted/data/images/630af64250644c03bb4729b5197fe804.jpg"
+  },
+  {
+    "file_name": "40bb8d6fe27440a3a6d1e1157464aa30.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999258518218994,
+    "path": "data/carinthia/extracted/data/images/40bb8d6fe27440a3a6d1e1157464aa30.jpg"
+  },
+  {
+    "file_name": "167b0eaa061e4309a3926aca1a4c463f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996751546859741,
+    "path": "data/carinthia/extracted/data/images/167b0eaa061e4309a3926aca1a4c463f.jpg"
+  },
+  {
+    "file_name": "84c8553542204a07bd84efe53606d2b1.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994823932647705,
+    "path": "data/carinthia/extracted/data/images/84c8553542204a07bd84efe53606d2b1.jpg"
+  },
+  {
+    "file_name": "2207a05af6194c49b339cb8106e3e9c8.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998021721839905,
+    "path": "data/carinthia/extracted/data/images/2207a05af6194c49b339cb8106e3e9c8.jpg"
+  },
+  {
+    "file_name": "3496bce643114c908bb1ecdafda6f199.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9987367987632751,
+    "path": "data/carinthia/extracted/data/images/3496bce643114c908bb1ecdafda6f199.jpg"
+  },
+  {
+    "file_name": "93043ffa645d48f6ab7abde1d96c2992.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999783456325531,
+    "path": "data/carinthia/extracted/data/images/93043ffa645d48f6ab7abde1d96c2992.jpg"
+  },
+  {
+    "file_name": "fb1e5af13ee94c2eb69fd64f12e10e82.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999575614929199,
+    "path": "data/carinthia/extracted/data/images/fb1e5af13ee94c2eb69fd64f12e10e82.jpg"
+  },
+  {
+    "file_name": "4a568157a3b14258b5ce9180ee9c4c25.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9989074468612671,
+    "path": "data/carinthia/extracted/data/images/4a568157a3b14258b5ce9180ee9c4c25.jpg"
+  },
+  {
+    "file_name": "eb21545e8a7b4d528a9669dfa32e681e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9987131357192993,
+    "path": "data/carinthia/extracted/data/images/eb21545e8a7b4d528a9669dfa32e681e.jpg"
+  },
+  {
+    "file_name": "b0ed816c99864b0b8cbac3782a5646f5.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998980760574341,
+    "path": "data/carinthia/extracted/data/images/b0ed816c99864b0b8cbac3782a5646f5.jpg"
+  },
+  {
+    "file_name": "06d8fe6c8dea441b87522e358665d9d5.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997475743293762,
+    "path": "data/carinthia/extracted/data/images/06d8fe6c8dea441b87522e358665d9d5.jpg"
+  },
+  {
+    "file_name": "8d06b517f02f484db2e54ff3117c78a7.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999006986618042,
+    "path": "data/carinthia/extracted/data/images/8d06b517f02f484db2e54ff3117c78a7.jpg"
+  },
+  {
+    "file_name": "8705850e4495401f821e13f85330f483.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995111227035522,
+    "path": "data/carinthia/extracted/data/images/8705850e4495401f821e13f85330f483.jpg"
+  },
+  {
+    "file_name": "db952a0b8fb349bba04573f32e743fac.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998937845230103,
+    "path": "data/carinthia/extracted/data/images/db952a0b8fb349bba04573f32e743fac.jpg"
+  },
+  {
+    "file_name": "42c2144ad55748b2beee78fa8287ef4f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9967635869979858,
+    "path": "data/carinthia/extracted/data/images/42c2144ad55748b2beee78fa8287ef4f.jpg"
+  },
+  {
+    "file_name": "2220737b1a504d1088da2693304908f8.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999819815158844,
+    "path": "data/carinthia/extracted/data/images/2220737b1a504d1088da2693304908f8.jpg"
+  },
+  {
+    "file_name": "cfb6c99ef6554d7bbbc1d43cdb4002b5.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996370077133179,
+    "path": "data/carinthia/extracted/data/images/cfb6c99ef6554d7bbbc1d43cdb4002b5.jpg"
+  },
+  {
+    "file_name": "af049cf17cb94befa18cae3e842f010a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998338222503662,
+    "path": "data/carinthia/extracted/data/images/af049cf17cb94befa18cae3e842f010a.jpg"
+  },
+  {
+    "file_name": "f68575cc90394f98a888f66bf93fdf93.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999375343322754,
+    "path": "data/carinthia/extracted/data/images/f68575cc90394f98a888f66bf93fdf93.jpg"
+  },
+  {
+    "file_name": "535566b817434703b42f5c4fb3eec249.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9905387163162231,
+    "path": "data/carinthia/extracted/data/images/535566b817434703b42f5c4fb3eec249.jpg"
+  },
+  {
+    "file_name": "fff6bf9142994e9fb224b373829b021e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9993769526481628,
+    "path": "data/carinthia/extracted/data/images/fff6bf9142994e9fb224b373829b021e.jpg"
+  },
+  {
+    "file_name": "51e4c0f63a4d49dfbbfcaf2ee9927755.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997449517250061,
+    "path": "data/carinthia/extracted/data/images/51e4c0f63a4d49dfbbfcaf2ee9927755.jpg"
+  },
+  {
+    "file_name": "665e7602cee741edb19e42526dc5593b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999879598617554,
+    "path": "data/carinthia/extracted/data/images/665e7602cee741edb19e42526dc5593b.jpg"
+  },
+  {
+    "file_name": "1118744b1b8f4081b4aad302d77d02ca.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9987296462059021,
+    "path": "data/carinthia/extracted/data/images/1118744b1b8f4081b4aad302d77d02ca.jpg"
+  },
+  {
+    "file_name": "c852745fb58548c58f8d4535ca3891ac.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998966455459595,
+    "path": "data/carinthia/extracted/data/images/c852745fb58548c58f8d4535ca3891ac.jpg"
+  },
+  {
+    "file_name": "937bc9d47ea44c0fa0b1a17fb901d09c.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998225569725037,
+    "path": "data/carinthia/extracted/data/images/937bc9d47ea44c0fa0b1a17fb901d09c.jpg"
+  },
+  {
+    "file_name": "baf661a519b94e3b8adcd0f7df56f4a8.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997010231018066,
+    "path": "data/carinthia/extracted/data/images/baf661a519b94e3b8adcd0f7df56f4a8.jpg"
+  },
+  {
+    "file_name": "5379a74ba8d340f9a2308cbc6f423d50.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999328851699829,
+    "path": "data/carinthia/extracted/data/images/5379a74ba8d340f9a2308cbc6f423d50.jpg"
+  },
+  {
+    "file_name": "9f792256dadc437cad0c97c912281337.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995132684707642,
+    "path": "data/carinthia/extracted/data/images/9f792256dadc437cad0c97c912281337.jpg"
+  },
+  {
+    "file_name": "5a680dd0087c4c78a7a9dd67878921e4.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997887015342712,
+    "path": "data/carinthia/extracted/data/images/5a680dd0087c4c78a7a9dd67878921e4.jpg"
+  },
+  {
+    "file_name": "08a68b550acc4a17bc65e2cf7c7ffa79.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999957084655762,
+    "path": "data/carinthia/extracted/data/images/08a68b550acc4a17bc65e2cf7c7ffa79.jpg"
+  },
+  {
+    "file_name": "8e7050c34bcb4959a6ac990a7e16268e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.7304035425186157,
+    "path": "data/carinthia/extracted/data/images/8e7050c34bcb4959a6ac990a7e16268e.jpg"
+  },
+  {
+    "file_name": "4ea9640f9c0f47ed9d1407efc4c25cc2.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999487400054932,
+    "path": "data/carinthia/extracted/data/images/4ea9640f9c0f47ed9d1407efc4c25cc2.jpg"
+  },
+  {
+    "file_name": "1184112b4bcb415b91ed4e1a56dd8bcf.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997172951698303,
+    "path": "data/carinthia/extracted/data/images/1184112b4bcb415b91ed4e1a56dd8bcf.jpg"
+  },
+  {
+    "file_name": "b5ff09356d124dd5836ea93ba2fe86cf.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999788999557495,
+    "path": "data/carinthia/extracted/data/images/b5ff09356d124dd5836ea93ba2fe86cf.jpg"
+  },
+  {
+    "file_name": "8d9f353dc243476a97f838a62391886f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999679327011108,
+    "path": "data/carinthia/extracted/data/images/8d9f353dc243476a97f838a62391886f.jpg"
+  },
+  {
+    "file_name": "34351d07fb7449be93d221ef2e03fdec.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999812841415405,
+    "path": "data/carinthia/extracted/data/images/34351d07fb7449be93d221ef2e03fdec.jpg"
+  },
+  {
+    "file_name": "32be37df4982474c9862def030310d9c.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998006224632263,
+    "path": "data/carinthia/extracted/data/images/32be37df4982474c9862def030310d9c.jpg"
+  },
+  {
+    "file_name": "d0a1c7736c274d929ed2aadf5f9c875e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999681711196899,
+    "path": "data/carinthia/extracted/data/images/d0a1c7736c274d929ed2aadf5f9c875e.jpg"
+  },
+  {
+    "file_name": "1e924ec09a9c402b928188fec957568d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9985783100128174,
+    "path": "data/carinthia/extracted/data/images/1e924ec09a9c402b928188fec957568d.jpg"
+  },
+  {
+    "file_name": "198d18540f19418ba05e38aafc545db8.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999949932098389,
+    "path": "data/carinthia/extracted/data/images/198d18540f19418ba05e38aafc545db8.jpg"
+  },
+  {
+    "file_name": "a0e7471697ba440ca1beaf7cf5bee01f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995678067207336,
+    "path": "data/carinthia/extracted/data/images/a0e7471697ba440ca1beaf7cf5bee01f.jpg"
+  },
+  {
+    "file_name": "e4972d26b6af4c5b94b3c3ff15be8a28.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997724890708923,
+    "path": "data/carinthia/extracted/data/images/e4972d26b6af4c5b94b3c3ff15be8a28.jpg"
+  },
+  {
+    "file_name": "262552a9be19455585d8afe8f64c6816.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998334646224976,
+    "path": "data/carinthia/extracted/data/images/262552a9be19455585d8afe8f64c6816.jpg"
+  },
+  {
+    "file_name": "fceef2d1a79e43efa7796438cc82993c.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999550580978394,
+    "path": "data/carinthia/extracted/data/images/fceef2d1a79e43efa7796438cc82993c.jpg"
+  },
+  {
+    "file_name": "872d9fd77f0041e1a5b9485efcbf66b6.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996250867843628,
+    "path": "data/carinthia/extracted/data/images/872d9fd77f0041e1a5b9485efcbf66b6.jpg"
+  },
+  {
+    "file_name": "7eb7d31abaab44a083de8dcbb0f180e2.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994807839393616,
+    "path": "data/carinthia/extracted/data/images/7eb7d31abaab44a083de8dcbb0f180e2.jpg"
+  },
+  {
+    "file_name": "23dcf43339474856ad3ad2676bcfc76b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996542930603027,
+    "path": "data/carinthia/extracted/data/images/23dcf43339474856ad3ad2676bcfc76b.jpg"
+  },
+  {
+    "file_name": "6b0648824de44da4a56580865535b494.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999790370464325,
+    "path": "data/carinthia/extracted/data/images/6b0648824de44da4a56580865535b494.jpg"
+  },
+  {
+    "file_name": "59532b6cc728430f9045721917d03471.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994317889213562,
+    "path": "data/carinthia/extracted/data/images/59532b6cc728430f9045721917d03471.jpg"
+  },
+  {
+    "file_name": "9f0d70d38e264d499faafca7d2107140.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998190999031067,
+    "path": "data/carinthia/extracted/data/images/9f0d70d38e264d499faafca7d2107140.jpg"
+  },
+  {
+    "file_name": "f66a3c503dee484787eacb2ac99dcec3.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999617338180542,
+    "path": "data/carinthia/extracted/data/images/f66a3c503dee484787eacb2ac99dcec3.jpg"
+  },
+  {
+    "file_name": "ff3858bf4410435997c3d43edb36b3d7.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998437166213989,
+    "path": "data/carinthia/extracted/data/images/ff3858bf4410435997c3d43edb36b3d7.jpg"
+  },
+  {
+    "file_name": "69ec8d9d5d24499e8be5aa1a5e7a6d44.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999430179595947,
+    "path": "data/carinthia/extracted/data/images/69ec8d9d5d24499e8be5aa1a5e7a6d44.jpg"
+  },
+  {
+    "file_name": "afdd3e56b48b426faba82cb2a24c121e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999425411224365,
+    "path": "data/carinthia/extracted/data/images/afdd3e56b48b426faba82cb2a24c121e.jpg"
+  },
+  {
+    "file_name": "df946057eceb4b4fb920cf728fb06f97.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998788833618164,
+    "path": "data/carinthia/extracted/data/images/df946057eceb4b4fb920cf728fb06f97.jpg"
+  },
+  {
+    "file_name": "51f1d40b354e49d488f702019a968b3f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9960464835166931,
+    "path": "data/carinthia/extracted/data/images/51f1d40b354e49d488f702019a968b3f.jpg"
+  },
+  {
+    "file_name": "dce9e0917d054a2d8c1125e130283469.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999968409538269,
+    "path": "data/carinthia/extracted/data/images/dce9e0917d054a2d8c1125e130283469.jpg"
+  },
+  {
+    "file_name": "396ad90336f646599998f18c0fad1e3a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9892398118972778,
+    "path": "data/carinthia/extracted/data/images/396ad90336f646599998f18c0fad1e3a.jpg"
+  },
+  {
+    "file_name": "9993d4bd26904b48a57079ac912f9c60.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998775720596313,
+    "path": "data/carinthia/extracted/data/images/9993d4bd26904b48a57079ac912f9c60.jpg"
+  },
+  {
+    "file_name": "54658d8169aa4527b815bea6fa778212.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998584985733032,
+    "path": "data/carinthia/extracted/data/images/54658d8169aa4527b815bea6fa778212.jpg"
+  },
+  {
+    "file_name": "e3952c590d654a08acba6ccad4982895.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998047947883606,
+    "path": "data/carinthia/extracted/data/images/e3952c590d654a08acba6ccad4982895.jpg"
+  },
+  {
+    "file_name": "5bc01f70d0b24e499f366a6ceb8d5b7c.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997262358665466,
+    "path": "data/carinthia/extracted/data/images/5bc01f70d0b24e499f366a6ceb8d5b7c.jpg"
+  },
+  {
+    "file_name": "ca7350cb13fe45cf93f273d606789f4a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999160766601562,
+    "path": "data/carinthia/extracted/data/images/ca7350cb13fe45cf93f273d606789f4a.jpg"
+  },
+  {
+    "file_name": "7cfd3ce4c5f041e1b757f13fee403c50.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999244213104248,
+    "path": "data/carinthia/extracted/data/images/7cfd3ce4c5f041e1b757f13fee403c50.jpg"
+  },
+  {
+    "file_name": "b6c37f8c21214f399cf8d09d52e42d66.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999506950378418,
+    "path": "data/carinthia/extracted/data/images/b6c37f8c21214f399cf8d09d52e42d66.jpg"
+  },
+  {
+    "file_name": "83948c2d523c46af8a89acc203a7e386.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998736381530762,
+    "path": "data/carinthia/extracted/data/images/83948c2d523c46af8a89acc203a7e386.jpg"
+  },
+  {
+    "file_name": "4a2f0f92188341acaca07d39051e2b6b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996347427368164,
+    "path": "data/carinthia/extracted/data/images/4a2f0f92188341acaca07d39051e2b6b.jpg"
+  },
+  {
+    "file_name": "c010058b79694bf18bc84da1efb0c031.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9966429471969604,
+    "path": "data/carinthia/extracted/data/images/c010058b79694bf18bc84da1efb0c031.jpg"
+  },
+  {
+    "file_name": "70ec3327b8d648e682e2e9c027dc8764.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9966039657592773,
+    "path": "data/carinthia/extracted/data/images/70ec3327b8d648e682e2e9c027dc8764.jpg"
+  },
+  {
+    "file_name": "2f40e9ff2b4a40f486158e227f3c40e0.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999749660491943,
+    "path": "data/carinthia/extracted/data/images/2f40e9ff2b4a40f486158e227f3c40e0.jpg"
+  },
+  {
+    "file_name": "7f37f4fd977343fba03ba15f2fd0a4e7.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997954964637756,
+    "path": "data/carinthia/extracted/data/images/7f37f4fd977343fba03ba15f2fd0a4e7.jpg"
+  },
+  {
+    "file_name": "a9524cb29774446fb2fb9d2bb20ea0db.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998917579650879,
+    "path": "data/carinthia/extracted/data/images/a9524cb29774446fb2fb9d2bb20ea0db.jpg"
+  },
+  {
+    "file_name": "2117a05183264da29ab4bb118d8141b4.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999414682388306,
+    "path": "data/carinthia/extracted/data/images/2117a05183264da29ab4bb118d8141b4.jpg"
+  },
+  {
+    "file_name": "2c944ea2e1d54c7283ff87c36a9793aa.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997151494026184,
+    "path": "data/carinthia/extracted/data/images/2c944ea2e1d54c7283ff87c36a9793aa.jpg"
+  },
+  {
+    "file_name": "7d3f8a91f40c4f31b9b5fd86af9f6b41.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9993292093276978,
+    "path": "data/carinthia/extracted/data/images/7d3f8a91f40c4f31b9b5fd86af9f6b41.jpg"
+  },
+  {
+    "file_name": "7625596dab724911869e54579f4fd9d4.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9988905787467957,
+    "path": "data/carinthia/extracted/data/images/7625596dab724911869e54579f4fd9d4.jpg"
+  },
+  {
+    "file_name": "57fea4d9cb9946c1820e36a0065da2d2.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998195767402649,
+    "path": "data/carinthia/extracted/data/images/57fea4d9cb9946c1820e36a0065da2d2.jpg"
+  },
+  {
+    "file_name": "4a99e44497f6464ba7835bb98687c18b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999556541442871,
+    "path": "data/carinthia/extracted/data/images/4a99e44497f6464ba7835bb98687c18b.jpg"
+  },
+  {
+    "file_name": "5552c3911fb9492b8017141379513fdf.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999401569366455,
+    "path": "data/carinthia/extracted/data/images/5552c3911fb9492b8017141379513fdf.jpg"
+  },
+  {
+    "file_name": "859b11de36dd4737ba18e69540d387ce.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999760389328003,
+    "path": "data/carinthia/extracted/data/images/859b11de36dd4737ba18e69540d387ce.jpg"
+  },
+  {
+    "file_name": "40a8aa7a5d674ec2b6af244fbcafd6f3.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9987565279006958,
+    "path": "data/carinthia/extracted/data/images/40a8aa7a5d674ec2b6af244fbcafd6f3.jpg"
+  },
+  {
+    "file_name": "bb0c39b6e0eb415ba1ae4db44593a6c3.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995505213737488,
+    "path": "data/carinthia/extracted/data/images/bb0c39b6e0eb415ba1ae4db44593a6c3.jpg"
+  },
+  {
+    "file_name": "5388009d908c41009d2326adf7a71884.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9986475110054016,
+    "path": "data/carinthia/extracted/data/images/5388009d908c41009d2326adf7a71884.jpg"
+  },
+  {
+    "file_name": "bebb8b1879e74768b88574977b2a44db.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998754262924194,
+    "path": "data/carinthia/extracted/data/images/bebb8b1879e74768b88574977b2a44db.jpg"
+  },
+  {
+    "file_name": "8b06bf05447c4df4add3bd2587a8e112.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998273253440857,
+    "path": "data/carinthia/extracted/data/images/8b06bf05447c4df4add3bd2587a8e112.jpg"
+  },
+  {
+    "file_name": "d2044525f5404482996e90b5284bb0a6.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9993935823440552,
+    "path": "data/carinthia/extracted/data/images/d2044525f5404482996e90b5284bb0a6.jpg"
+  },
+  {
+    "file_name": "f9c869804b2546f8b3c3074f4b491589.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9956990480422974,
+    "path": "data/carinthia/extracted/data/images/f9c869804b2546f8b3c3074f4b491589.jpg"
+  },
+  {
+    "file_name": "94bac8de53f14af9b528ebd4b1d296cb.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997033476829529,
+    "path": "data/carinthia/extracted/data/images/94bac8de53f14af9b528ebd4b1d296cb.jpg"
+  },
+  {
+    "file_name": "d8f41575d6ed4f89bbf9512bf7a9531d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9987735152244568,
+    "path": "data/carinthia/extracted/data/images/d8f41575d6ed4f89bbf9512bf7a9531d.jpg"
+  },
+  {
+    "file_name": "2afd5c7889ac457e8c6cbc6b3d18f6fa.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999357461929321,
+    "path": "data/carinthia/extracted/data/images/2afd5c7889ac457e8c6cbc6b3d18f6fa.jpg"
+  },
+  {
+    "file_name": "70fd4d9970974e49877adb67197f069a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997047781944275,
+    "path": "data/carinthia/extracted/data/images/70fd4d9970974e49877adb67197f069a.jpg"
+  },
+  {
+    "file_name": "1b413b033f9a411f867331e060290a71.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9993127584457397,
+    "path": "data/carinthia/extracted/data/images/1b413b033f9a411f867331e060290a71.jpg"
+  },
+  {
+    "file_name": "88a6e2971ba545a28f73405cb9cce9de.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998316764831543,
+    "path": "data/carinthia/extracted/data/images/88a6e2971ba545a28f73405cb9cce9de.jpg"
+  },
+  {
+    "file_name": "ae0b4f5d3d4044c08088c483b2555eb6.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999895453453064,
+    "path": "data/carinthia/extracted/data/images/ae0b4f5d3d4044c08088c483b2555eb6.jpg"
+  },
+  {
+    "file_name": "2a846d800a6945d59cda4ecd0925757b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997701048851013,
+    "path": "data/carinthia/extracted/data/images/2a846d800a6945d59cda4ecd0925757b.jpg"
+  },
+  {
+    "file_name": "078c465594334345a9c080786247a773.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994729161262512,
+    "path": "data/carinthia/extracted/data/images/078c465594334345a9c080786247a773.jpg"
+  },
+  {
+    "file_name": "e3b7e8af02924cc9949e0b066b708263.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998102784156799,
+    "path": "data/carinthia/extracted/data/images/e3b7e8af02924cc9949e0b066b708263.jpg"
+  },
+  {
+    "file_name": "2500bff41ea94fbaaab8dd046459be6e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999438524246216,
+    "path": "data/carinthia/extracted/data/images/2500bff41ea94fbaaab8dd046459be6e.jpg"
+  },
+  {
+    "file_name": "975c4405258347acbae98637fd5f7cec.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996829032897949,
+    "path": "data/carinthia/extracted/data/images/975c4405258347acbae98637fd5f7cec.jpg"
+  },
+  {
+    "file_name": "b853201a88b04bbf855360ee3ff4f1be.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995664954185486,
+    "path": "data/carinthia/extracted/data/images/b853201a88b04bbf855360ee3ff4f1be.jpg"
+  },
+  {
+    "file_name": "a5ae0bc5d82f4575a84d6fccabfdf662.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999232292175293,
+    "path": "data/carinthia/extracted/data/images/a5ae0bc5d82f4575a84d6fccabfdf662.jpg"
+  },
+  {
+    "file_name": "de2140e46e0b472faa08db84b03c0835.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999879598617554,
+    "path": "data/carinthia/extracted/data/images/de2140e46e0b472faa08db84b03c0835.jpg"
+  },
+  {
+    "file_name": "9d3dd92470294fc8882fa7085f70029f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9971278309822083,
+    "path": "data/carinthia/extracted/data/images/9d3dd92470294fc8882fa7085f70029f.jpg"
+  },
+  {
+    "file_name": "669e3d2fc97b4d4d92353c0ab2470c50.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997585415840149,
+    "path": "data/carinthia/extracted/data/images/669e3d2fc97b4d4d92353c0ab2470c50.jpg"
+  },
+  {
+    "file_name": "7b42e66769c242e38a709ec90dfa3dae.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996613264083862,
+    "path": "data/carinthia/extracted/data/images/7b42e66769c242e38a709ec90dfa3dae.jpg"
+  },
+  {
+    "file_name": "6f2e6015b5f34011bdd4fcf9943a7ad5.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999724805355072,
+    "path": "data/carinthia/extracted/data/images/6f2e6015b5f34011bdd4fcf9943a7ad5.jpg"
+  },
+  {
+    "file_name": "19172bed28f54e79a83f3a8b7f703b03.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999432563781738,
+    "path": "data/carinthia/extracted/data/images/19172bed28f54e79a83f3a8b7f703b03.jpg"
+  },
+  {
+    "file_name": "f60965b4f2194390a23a6b9dd03e08b4.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998859167098999,
+    "path": "data/carinthia/extracted/data/images/f60965b4f2194390a23a6b9dd03e08b4.jpg"
+  },
+  {
+    "file_name": "b650ffe1a562409eb7f955973f261316.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999848484992981,
+    "path": "data/carinthia/extracted/data/images/b650ffe1a562409eb7f955973f261316.jpg"
+  },
+  {
+    "file_name": "0d79a2a15fb34fd39d99ec7a9a4da807.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998924732208252,
+    "path": "data/carinthia/extracted/data/images/0d79a2a15fb34fd39d99ec7a9a4da807.jpg"
+  },
+  {
+    "file_name": "341543b58bbe42999b3b3ca8b6efa644.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9993062019348145,
+    "path": "data/carinthia/extracted/data/images/341543b58bbe42999b3b3ca8b6efa644.jpg"
+  },
+  {
+    "file_name": "f510670c0a0c4761bbdc1acf9c074f91.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996528625488281,
+    "path": "data/carinthia/extracted/data/images/f510670c0a0c4761bbdc1acf9c074f91.jpg"
+  },
+  {
+    "file_name": "76d5fcf647da4fd8bfcb2e90e52f0680.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999305009841919,
+    "path": "data/carinthia/extracted/data/images/76d5fcf647da4fd8bfcb2e90e52f0680.jpg"
+  },
+  {
+    "file_name": "33b724ce33e44f8e9ab98eb7bdc6e111.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999728202819824,
+    "path": "data/carinthia/extracted/data/images/33b724ce33e44f8e9ab98eb7bdc6e111.jpg"
+  },
+  {
+    "file_name": "8be8a9c6fb3349b2ba96c2c1899c4543.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9987277388572693,
+    "path": "data/carinthia/extracted/data/images/8be8a9c6fb3349b2ba96c2c1899c4543.jpg"
+  },
+  {
+    "file_name": "eab89eacef324c859fe721386cf12a0a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9949316382408142,
+    "path": "data/carinthia/extracted/data/images/eab89eacef324c859fe721386cf12a0a.jpg"
+  },
+  {
+    "file_name": "794e2f8da8bc41bf92c8bdbf6e148f34.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.99973064661026,
+    "path": "data/carinthia/extracted/data/images/794e2f8da8bc41bf92c8bdbf6e148f34.jpg"
+  },
+  {
+    "file_name": "f3317c0669d34f488307acb087c81f2f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996345043182373,
+    "path": "data/carinthia/extracted/data/images/f3317c0669d34f488307acb087c81f2f.jpg"
+  },
+  {
+    "file_name": "d92c3a8ace464a9f92c65f5c5a5677f0.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994899034500122,
+    "path": "data/carinthia/extracted/data/images/d92c3a8ace464a9f92c65f5c5a5677f0.jpg"
+  },
+  {
+    "file_name": "9f50c5fd3e2a4e07b70ad45d951b5c43.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997606873512268,
+    "path": "data/carinthia/extracted/data/images/9f50c5fd3e2a4e07b70ad45d951b5c43.jpg"
+  },
+  {
+    "file_name": "fd884b2e467b459eb9a56ab83fe5eb12.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9968855977058411,
+    "path": "data/carinthia/extracted/data/images/fd884b2e467b459eb9a56ab83fe5eb12.jpg"
+  },
+  {
+    "file_name": "2eda394f07fe46ca981f3a75457af62a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998989105224609,
+    "path": "data/carinthia/extracted/data/images/2eda394f07fe46ca981f3a75457af62a.jpg"
+  },
+  {
+    "file_name": "4f8805f778c64e27b82b18a264da07cc.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9992507100105286,
+    "path": "data/carinthia/extracted/data/images/4f8805f778c64e27b82b18a264da07cc.jpg"
+  },
+  {
+    "file_name": "a58fe37faef84398b614a1c55d0af7f0.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9980584979057312,
+    "path": "data/carinthia/extracted/data/images/a58fe37faef84398b614a1c55d0af7f0.jpg"
+  },
+  {
+    "file_name": "24ff4a93eb0d48e190a8abb9c6df37d4.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9984754920005798,
+    "path": "data/carinthia/extracted/data/images/24ff4a93eb0d48e190a8abb9c6df37d4.jpg"
+  },
+  {
+    "file_name": "703ee51dd8ae4f37a6639da6894d9053.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9983165264129639,
+    "path": "data/carinthia/extracted/data/images/703ee51dd8ae4f37a6639da6894d9053.jpg"
+  },
+  {
+    "file_name": "5722230499834dcfada5979f1d2d8bc8.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998167157173157,
+    "path": "data/carinthia/extracted/data/images/5722230499834dcfada5979f1d2d8bc8.jpg"
+  },
+  {
+    "file_name": "5cba20b4aaf643e6a2f1082bcfa19b63.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996333122253418,
+    "path": "data/carinthia/extracted/data/images/5cba20b4aaf643e6a2f1082bcfa19b63.jpg"
+  },
+  {
+    "file_name": "e5f7d79314db4b6681e0763a616d7c3d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997089505195618,
+    "path": "data/carinthia/extracted/data/images/e5f7d79314db4b6681e0763a616d7c3d.jpg"
+  },
+  {
+    "file_name": "ad8bff4611dc4c12acc4bbea466881cb.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9992005228996277,
+    "path": "data/carinthia/extracted/data/images/ad8bff4611dc4c12acc4bbea466881cb.jpg"
+  },
+  {
+    "file_name": "b9aeb7c3c7af4c1198d9bbc8b2580137.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9981903433799744,
+    "path": "data/carinthia/extracted/data/images/b9aeb7c3c7af4c1198d9bbc8b2580137.jpg"
+  },
+  {
+    "file_name": "e3138bb6767c4129b8ed93ce017cc5d9.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995414018630981,
+    "path": "data/carinthia/extracted/data/images/e3138bb6767c4129b8ed93ce017cc5d9.jpg"
+  },
+  {
+    "file_name": "cc6bee8c235c40d7ad7028759d913bef.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996621608734131,
+    "path": "data/carinthia/extracted/data/images/cc6bee8c235c40d7ad7028759d913bef.jpg"
+  },
+  {
+    "file_name": "5f82619ede854b75accd75cae2512297.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.998977780342102,
+    "path": "data/carinthia/extracted/data/images/5f82619ede854b75accd75cae2512297.jpg"
+  },
+  {
+    "file_name": "7b63a0c0bd3241d597f26293c1e06832.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996452331542969,
+    "path": "data/carinthia/extracted/data/images/7b63a0c0bd3241d597f26293c1e06832.jpg"
+  },
+  {
+    "file_name": "c949656a4d3f4d5cb342f48dbc21970d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9536190032958984,
+    "path": "data/carinthia/extracted/data/images/c949656a4d3f4d5cb342f48dbc21970d.jpg"
+  },
+  {
+    "file_name": "afc777466b764a978568daa672b3db74.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999814033508301,
+    "path": "data/carinthia/extracted/data/images/afc777466b764a978568daa672b3db74.jpg"
+  },
+  {
+    "file_name": "fe99c8d9d856433aab6171c1cd0bf418.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998353719711304,
+    "path": "data/carinthia/extracted/data/images/fe99c8d9d856433aab6171c1cd0bf418.jpg"
+  },
+  {
+    "file_name": "db9050a0981046d0a07f6724f0cf7f6d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997867941856384,
+    "path": "data/carinthia/extracted/data/images/db9050a0981046d0a07f6724f0cf7f6d.jpg"
+  },
+  {
+    "file_name": "b6c4a6f842654eb3ba1ed03e1d81b67a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.998680055141449,
+    "path": "data/carinthia/extracted/data/images/b6c4a6f842654eb3ba1ed03e1d81b67a.jpg"
+  },
+  {
+    "file_name": "563e5ccf3dde4be3b0196882050bff28.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996576309204102,
+    "path": "data/carinthia/extracted/data/images/563e5ccf3dde4be3b0196882050bff28.jpg"
+  },
+  {
+    "file_name": "ca822af0946c4badae3669d05b242e01.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9981252551078796,
+    "path": "data/carinthia/extracted/data/images/ca822af0946c4badae3669d05b242e01.jpg"
+  },
+  {
+    "file_name": "4f65be1311bd4b06b3618dc1cc3088d6.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9232460260391235,
+    "path": "data/carinthia/extracted/data/images/4f65be1311bd4b06b3618dc1cc3088d6.jpg"
+  },
+  {
+    "file_name": "911d6a5321ff4769b6d572692b65fa37.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997146725654602,
+    "path": "data/carinthia/extracted/data/images/911d6a5321ff4769b6d572692b65fa37.jpg"
+  },
+  {
+    "file_name": "97ac8d05077847f0aad704eb25926a54.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998693466186523,
+    "path": "data/carinthia/extracted/data/images/97ac8d05077847f0aad704eb25926a54.jpg"
+  },
+  {
+    "file_name": "e5207ad51cc34deab16e9f76cb33e7ae.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998900890350342,
+    "path": "data/carinthia/extracted/data/images/e5207ad51cc34deab16e9f76cb33e7ae.jpg"
+  },
+  {
+    "file_name": "51781eeb8c0641599a4ad418450fd893.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996002316474915,
+    "path": "data/carinthia/extracted/data/images/51781eeb8c0641599a4ad418450fd893.jpg"
+  },
+  {
+    "file_name": "4e6592b6550a44cfba3858e59c6963e5.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9237711429595947,
+    "path": "data/carinthia/extracted/data/images/4e6592b6550a44cfba3858e59c6963e5.jpg"
+  },
+  {
+    "file_name": "c71ca0c0361b4b67b22ca934507deab0.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999475479125977,
+    "path": "data/carinthia/extracted/data/images/c71ca0c0361b4b67b22ca934507deab0.jpg"
+  },
+  {
+    "file_name": "6805ae51518f4e479d3971da312700ed.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996161460876465,
+    "path": "data/carinthia/extracted/data/images/6805ae51518f4e479d3971da312700ed.jpg"
+  },
+  {
+    "file_name": "3221f42007804ece89b3365608457e9d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999313354492188,
+    "path": "data/carinthia/extracted/data/images/3221f42007804ece89b3365608457e9d.jpg"
+  },
+  {
+    "file_name": "a52d49cc598b462eb381b68bb86c08ff.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9992427825927734,
+    "path": "data/carinthia/extracted/data/images/a52d49cc598b462eb381b68bb86c08ff.jpg"
+  },
+  {
+    "file_name": "e168d6b6950b421f97ea8a4c874e8312.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999929666519165,
+    "path": "data/carinthia/extracted/data/images/e168d6b6950b421f97ea8a4c874e8312.jpg"
+  },
+  {
+    "file_name": "128155c569de410794f561c9efaf2022.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999942421913147,
+    "path": "data/carinthia/extracted/data/images/128155c569de410794f561c9efaf2022.jpg"
+  },
+  {
+    "file_name": "387a947b1d6644faa94ad5a2c8680e8b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9961431622505188,
+    "path": "data/carinthia/extracted/data/images/387a947b1d6644faa94ad5a2c8680e8b.jpg"
+  },
+  {
+    "file_name": "b70120b2d9bc4e779cfd941bfe1dc173.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998890161514282,
+    "path": "data/carinthia/extracted/data/images/b70120b2d9bc4e779cfd941bfe1dc173.jpg"
+  },
+  {
+    "file_name": "c03c4ab0dfbe4e85aadd565496d7b887.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.997724711894989,
+    "path": "data/carinthia/extracted/data/images/c03c4ab0dfbe4e85aadd565496d7b887.jpg"
+  },
+  {
+    "file_name": "1f1ca115f1614b3e8dba2033965ec2eb.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998897314071655,
+    "path": "data/carinthia/extracted/data/images/1f1ca115f1614b3e8dba2033965ec2eb.jpg"
+  },
+  {
+    "file_name": "a834a359d5184734aa762c3c41e40155.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999251365661621,
+    "path": "data/carinthia/extracted/data/images/a834a359d5184734aa762c3c41e40155.jpg"
+  },
+  {
+    "file_name": "5899c2b5d936450d9ef5caaf6c028f50.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998345375061035,
+    "path": "data/carinthia/extracted/data/images/5899c2b5d936450d9ef5caaf6c028f50.jpg"
+  },
+  {
+    "file_name": "f92b53bea5554e87aef6ca9701776d48.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999160766601562,
+    "path": "data/carinthia/extracted/data/images/f92b53bea5554e87aef6ca9701776d48.jpg"
+  },
+  {
+    "file_name": "7a541917177e49bc8a44fdac39119957.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.99324631690979,
+    "path": "data/carinthia/extracted/data/images/7a541917177e49bc8a44fdac39119957.jpg"
+  },
+  {
+    "file_name": "2aba3f344c9044929db6037a4cb51399.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999501705169678,
+    "path": "data/carinthia/extracted/data/images/2aba3f344c9044929db6037a4cb51399.jpg"
+  },
+  {
+    "file_name": "d459a7f1ef30407f86ec64fa96e34ac2.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996844530105591,
+    "path": "data/carinthia/extracted/data/images/d459a7f1ef30407f86ec64fa96e34ac2.jpg"
+  },
+  {
+    "file_name": "df664b38539e46c8bb5b6c21de9a4782.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998941421508789,
+    "path": "data/carinthia/extracted/data/images/df664b38539e46c8bb5b6c21de9a4782.jpg"
+  },
+  {
+    "file_name": "eb7bc0baebd142d8bdac19469f7ca5ce.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9990839958190918,
+    "path": "data/carinthia/extracted/data/images/eb7bc0baebd142d8bdac19469f7ca5ce.jpg"
+  },
+  {
+    "file_name": "e45ff2f197d8489899689de2685e1637.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.99996018409729,
+    "path": "data/carinthia/extracted/data/images/e45ff2f197d8489899689de2685e1637.jpg"
+  },
+  {
+    "file_name": "361e44acb1aa4319a3400c01a506a03e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997846484184265,
+    "path": "data/carinthia/extracted/data/images/361e44acb1aa4319a3400c01a506a03e.jpg"
+  },
+  {
+    "file_name": "57ecc283489941e3aa00db6df3ca2e9d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9985878467559814,
+    "path": "data/carinthia/extracted/data/images/57ecc283489941e3aa00db6df3ca2e9d.jpg"
+  },
+  {
+    "file_name": "4fb50e81509b469993fe6e3d445c3d52.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997836947441101,
+    "path": "data/carinthia/extracted/data/images/4fb50e81509b469993fe6e3d445c3d52.jpg"
+  },
+  {
+    "file_name": "c94147c1bcaf41e088e943b4edac2ed1.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9968210458755493,
+    "path": "data/carinthia/extracted/data/images/c94147c1bcaf41e088e943b4edac2ed1.jpg"
+  },
+  {
+    "file_name": "e10ff1135b4d4ff385bae66932ec2e69.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996682405471802,
+    "path": "data/carinthia/extracted/data/images/e10ff1135b4d4ff385bae66932ec2e69.jpg"
+  },
+  {
+    "file_name": "c49436f304cd4d788ee4897352b7f45f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9978981018066406,
+    "path": "data/carinthia/extracted/data/images/c49436f304cd4d788ee4897352b7f45f.jpg"
+  },
+  {
+    "file_name": "723a512e999644608f2b49f28f28c97f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994934797286987,
+    "path": "data/carinthia/extracted/data/images/723a512e999644608f2b49f28f28c97f.jpg"
+  },
+  {
+    "file_name": "6e4bf67a625f47c9a02b5c5965c0d801.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999762773513794,
+    "path": "data/carinthia/extracted/data/images/6e4bf67a625f47c9a02b5c5965c0d801.jpg"
+  },
+  {
+    "file_name": "cd5b861f7a4649e0898c98e6369c8cce.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998825788497925,
+    "path": "data/carinthia/extracted/data/images/cd5b861f7a4649e0898c98e6369c8cce.jpg"
+  },
+  {
+    "file_name": "02dc873f73c44e829f1f33e87982ea57.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999219179153442,
+    "path": "data/carinthia/extracted/data/images/02dc873f73c44e829f1f33e87982ea57.jpg"
+  },
+  {
+    "file_name": "65ca5e7b0345479398d22386e72b335c.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9404059052467346,
+    "path": "data/carinthia/extracted/data/images/65ca5e7b0345479398d22386e72b335c.jpg"
+  },
+  {
+    "file_name": "ddba94f6a5524385889c028cb79013a0.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998952150344849,
+    "path": "data/carinthia/extracted/data/images/ddba94f6a5524385889c028cb79013a0.jpg"
+  },
+  {
+    "file_name": "0f595b6e36e746739ced7b12223dbdc0.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998130202293396,
+    "path": "data/carinthia/extracted/data/images/0f595b6e36e746739ced7b12223dbdc0.jpg"
+  },
+  {
+    "file_name": "a13d932eedfd4ce1876d2c24a7ab4b7a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998965263366699,
+    "path": "data/carinthia/extracted/data/images/a13d932eedfd4ce1876d2c24a7ab4b7a.jpg"
+  },
+  {
+    "file_name": "354f3522809f4eabbd9c7dc2239cce77.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999542236328125,
+    "path": "data/carinthia/extracted/data/images/354f3522809f4eabbd9c7dc2239cce77.jpg"
+  },
+  {
+    "file_name": "4dfd43924566481db8b3ae108c835279.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9985759258270264,
+    "path": "data/carinthia/extracted/data/images/4dfd43924566481db8b3ae108c835279.jpg"
+  },
+  {
+    "file_name": "dc6130bc73214cdb83bf557d59e194e7.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9992628693580627,
+    "path": "data/carinthia/extracted/data/images/dc6130bc73214cdb83bf557d59e194e7.jpg"
+  },
+  {
+    "file_name": "31b828908f2d4a92bd2ade0b0d9edaa7.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995039701461792,
+    "path": "data/carinthia/extracted/data/images/31b828908f2d4a92bd2ade0b0d9edaa7.jpg"
+  },
+  {
+    "file_name": "23642dc38d7b4afaa627f48a05c93450.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998961687088013,
+    "path": "data/carinthia/extracted/data/images/23642dc38d7b4afaa627f48a05c93450.jpg"
+  },
+  {
+    "file_name": "c1b506776a5d4b7ea866b747b4e14a91.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999212026596069,
+    "path": "data/carinthia/extracted/data/images/c1b506776a5d4b7ea866b747b4e14a91.jpg"
+  },
+  {
+    "file_name": "e7bcab92dee547f588d4bf449a4fee30.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999642372131348,
+    "path": "data/carinthia/extracted/data/images/e7bcab92dee547f588d4bf449a4fee30.jpg"
+  },
+  {
+    "file_name": "e74f7b1bc0954bdab11eab869e6bee05.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998856782913208,
+    "path": "data/carinthia/extracted/data/images/e74f7b1bc0954bdab11eab869e6bee05.jpg"
+  },
+  {
+    "file_name": "1fe18df8f7ed4ac188fd19ed36b4443b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997866749763489,
+    "path": "data/carinthia/extracted/data/images/1fe18df8f7ed4ac188fd19ed36b4443b.jpg"
+  },
+  {
+    "file_name": "3dbc37f66282495e9d72d1e4d6de9b80.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9989356398582458,
+    "path": "data/carinthia/extracted/data/images/3dbc37f66282495e9d72d1e4d6de9b80.jpg"
+  },
+  {
+    "file_name": "f0aa8c53b98d42619b5c96957d197d46.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998307228088379,
+    "path": "data/carinthia/extracted/data/images/f0aa8c53b98d42619b5c96957d197d46.jpg"
+  },
+  {
+    "file_name": "cee441dcd0544f6b87bc653961c99846.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9988812804222107,
+    "path": "data/carinthia/extracted/data/images/cee441dcd0544f6b87bc653961c99846.jpg"
+  },
+  {
+    "file_name": "11a0a133f9be4271808df2c098c6fbef.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9956223368644714,
+    "path": "data/carinthia/extracted/data/images/11a0a133f9be4271808df2c098c6fbef.jpg"
+  },
+  {
+    "file_name": "2c5cea6887944e6c974c4562ce63eda3.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996364116668701,
+    "path": "data/carinthia/extracted/data/images/2c5cea6887944e6c974c4562ce63eda3.jpg"
+  },
+  {
+    "file_name": "a1725a8edb5446ec8f4abd8fe5e9f654.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9329532384872437,
+    "path": "data/carinthia/extracted/data/images/a1725a8edb5446ec8f4abd8fe5e9f654.jpg"
+  },
+  {
+    "file_name": "2b33c20935a74c60b3c333edc483c37d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998825788497925,
+    "path": "data/carinthia/extracted/data/images/2b33c20935a74c60b3c333edc483c37d.jpg"
+  },
+  {
+    "file_name": "289fba9a4e67468891c93ae4666acb72.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999574422836304,
+    "path": "data/carinthia/extracted/data/images/289fba9a4e67468891c93ae4666acb72.jpg"
+  },
+  {
+    "file_name": "c8e83bf756c14fd9a422b5626735b004.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999512434005737,
+    "path": "data/carinthia/extracted/data/images/c8e83bf756c14fd9a422b5626735b004.jpg"
+  },
+  {
+    "file_name": "a73627ed3e9442849c75b82e0a891b8f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9877460598945618,
+    "path": "data/carinthia/extracted/data/images/a73627ed3e9442849c75b82e0a891b8f.jpg"
+  },
+  {
+    "file_name": "7cfd5348cb1844a6986f8b0afc4005a3.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998764991760254,
+    "path": "data/carinthia/extracted/data/images/7cfd5348cb1844a6986f8b0afc4005a3.jpg"
+  },
+  {
+    "file_name": "53e9e59e06ef48b1b8c145223f6e9ee1.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997463822364807,
+    "path": "data/carinthia/extracted/data/images/53e9e59e06ef48b1b8c145223f6e9ee1.jpg"
+  },
+  {
+    "file_name": "ec02b94a3a7e45398cbdfe2972456ffe.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998984336853027,
+    "path": "data/carinthia/extracted/data/images/ec02b94a3a7e45398cbdfe2972456ffe.jpg"
+  },
+  {
+    "file_name": "17beb777897b4d318c69d32fa44b457f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9992462396621704,
+    "path": "data/carinthia/extracted/data/images/17beb777897b4d318c69d32fa44b457f.jpg"
+  },
+  {
+    "file_name": "e5f8c9ac3ac14b428055f5d7f9d4ca7c.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996365308761597,
+    "path": "data/carinthia/extracted/data/images/e5f8c9ac3ac14b428055f5d7f9d4ca7c.jpg"
+  },
+  {
+    "file_name": "1d17bac75ec9433ea626f1ec1bd41316.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9956595301628113,
+    "path": "data/carinthia/extracted/data/images/1d17bac75ec9433ea626f1ec1bd41316.jpg"
+  },
+  {
+    "file_name": "2a3a2b0423fc4d598d8e30ad5c1fc48c.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998483657836914,
+    "path": "data/carinthia/extracted/data/images/2a3a2b0423fc4d598d8e30ad5c1fc48c.jpg"
+  },
+  {
+    "file_name": "e1e58beedf6d4ae29a071b9304199b0d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9958264231681824,
+    "path": "data/carinthia/extracted/data/images/e1e58beedf6d4ae29a071b9304199b0d.jpg"
+  },
+  {
+    "file_name": "8cb404eadfe442a49e480810e10fe276.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998745918273926,
+    "path": "data/carinthia/extracted/data/images/8cb404eadfe442a49e480810e10fe276.jpg"
+  },
+  {
+    "file_name": "264d32861ab14deb9b08f8378fb3bacc.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9992838501930237,
+    "path": "data/carinthia/extracted/data/images/264d32861ab14deb9b08f8378fb3bacc.jpg"
+  },
+  {
+    "file_name": "434fc8859bd941d7802c3132eb959347.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997482895851135,
+    "path": "data/carinthia/extracted/data/images/434fc8859bd941d7802c3132eb959347.jpg"
+  },
+  {
+    "file_name": "c93865c332ca48f7b4ecfc3a905f1cdd.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.99937903881073,
+    "path": "data/carinthia/extracted/data/images/c93865c332ca48f7b4ecfc3a905f1cdd.jpg"
+  },
+  {
+    "file_name": "becdd063fc5b45b2b892e4cb0543d7cb.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999747276306152,
+    "path": "data/carinthia/extracted/data/images/becdd063fc5b45b2b892e4cb0543d7cb.jpg"
+  },
+  {
+    "file_name": "f5ca2e0c5c624396b42eab88938e0307.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999264657497406,
+    "path": "data/carinthia/extracted/data/images/f5ca2e0c5c624396b42eab88938e0307.jpg"
+  },
+  {
+    "file_name": "75c32c017a09442da9a1621b461d9f14.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998515844345093,
+    "path": "data/carinthia/extracted/data/images/75c32c017a09442da9a1621b461d9f14.jpg"
+  },
+  {
+    "file_name": "7dbf6f3590754f6f86a19c9cfac26ea6.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998741149902344,
+    "path": "data/carinthia/extracted/data/images/7dbf6f3590754f6f86a19c9cfac26ea6.jpg"
+  },
+  {
+    "file_name": "ff387c726cc74d3faef6fce1874b1e7a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997962117195129,
+    "path": "data/carinthia/extracted/data/images/ff387c726cc74d3faef6fce1874b1e7a.jpg"
+  },
+  {
+    "file_name": "922b644059724f2ca32a5da56533c7cb.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999849796295166,
+    "path": "data/carinthia/extracted/data/images/922b644059724f2ca32a5da56533c7cb.jpg"
+  },
+  {
+    "file_name": "8c7610f9d55b431aae103742355b8043.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9993124008178711,
+    "path": "data/carinthia/extracted/data/images/8c7610f9d55b431aae103742355b8043.jpg"
+  },
+  {
+    "file_name": "336e0e79809d40999c673dfa24fe9648.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997316002845764,
+    "path": "data/carinthia/extracted/data/images/336e0e79809d40999c673dfa24fe9648.jpg"
+  },
+  {
+    "file_name": "413272d3198442b2b18ed867538dab65.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9980446100234985,
+    "path": "data/carinthia/extracted/data/images/413272d3198442b2b18ed867538dab65.jpg"
+  },
+  {
+    "file_name": "dfb5444cdd7344ceb47b4cd644f712ed.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998735189437866,
+    "path": "data/carinthia/extracted/data/images/dfb5444cdd7344ceb47b4cd644f712ed.jpg"
+  },
+  {
+    "file_name": "df77f39c1e4d4165b0247e39444a5448.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996248483657837,
+    "path": "data/carinthia/extracted/data/images/df77f39c1e4d4165b0247e39444a5448.jpg"
+  },
+  {
+    "file_name": "27faf8d0cddc469d919d0ed955b12af6.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999337196350098,
+    "path": "data/carinthia/extracted/data/images/27faf8d0cddc469d919d0ed955b12af6.jpg"
+  },
+  {
+    "file_name": "4031d05b293d4099a3cc9949068d867d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997496008872986,
+    "path": "data/carinthia/extracted/data/images/4031d05b293d4099a3cc9949068d867d.jpg"
+  },
+  {
+    "file_name": "b30dcdf71cc94220a9486528a311d6a4.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996151924133301,
+    "path": "data/carinthia/extracted/data/images/b30dcdf71cc94220a9486528a311d6a4.jpg"
+  },
+  {
+    "file_name": "d9ae2db8129d4f23b7f00a96b8c8f65a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999946355819702,
+    "path": "data/carinthia/extracted/data/images/d9ae2db8129d4f23b7f00a96b8c8f65a.jpg"
+  },
+  {
+    "file_name": "4171c134830e4676b40bdf203967e660.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998881816864014,
+    "path": "data/carinthia/extracted/data/images/4171c134830e4676b40bdf203967e660.jpg"
+  },
+  {
+    "file_name": "5560e6fd12cf49ecb5977f95b1c09e4f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998795986175537,
+    "path": "data/carinthia/extracted/data/images/5560e6fd12cf49ecb5977f95b1c09e4f.jpg"
+  },
+  {
+    "file_name": "5fbc754a567d481ca9198b153bb6c879.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999223947525024,
+    "path": "data/carinthia/extracted/data/images/5fbc754a567d481ca9198b153bb6c879.jpg"
+  },
+  {
+    "file_name": "20f8693054ed440aa910809fb2ed1b03.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9987447261810303,
+    "path": "data/carinthia/extracted/data/images/20f8693054ed440aa910809fb2ed1b03.jpg"
+  },
+  {
+    "file_name": "ef3a94a2231d410aa67eeb24f7765f19.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9991760849952698,
+    "path": "data/carinthia/extracted/data/images/ef3a94a2231d410aa67eeb24f7765f19.jpg"
+  },
+  {
+    "file_name": "f39b60ee9c0745128ace117c849fa5eb.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9988214373588562,
+    "path": "data/carinthia/extracted/data/images/f39b60ee9c0745128ace117c849fa5eb.jpg"
+  },
+  {
+    "file_name": "68e53fbf07254435850194357514b17d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998319149017334,
+    "path": "data/carinthia/extracted/data/images/68e53fbf07254435850194357514b17d.jpg"
+  },
+  {
+    "file_name": "74bb73eca3134c55b4260961770eeb07.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999516010284424,
+    "path": "data/carinthia/extracted/data/images/74bb73eca3134c55b4260961770eeb07.jpg"
+  },
+  {
+    "file_name": "d5ac728058754ab6a33d0eb1da287e16.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995824694633484,
+    "path": "data/carinthia/extracted/data/images/d5ac728058754ab6a33d0eb1da287e16.jpg"
+  },
+  {
+    "file_name": "4649ebbbcfd847f4a88028467065e2d7.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999750852584839,
+    "path": "data/carinthia/extracted/data/images/4649ebbbcfd847f4a88028467065e2d7.jpg"
+  },
+  {
+    "file_name": "e68101f3a81e4b08b3cace324003b033.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.994297206401825,
+    "path": "data/carinthia/extracted/data/images/e68101f3a81e4b08b3cace324003b033.jpg"
+  },
+  {
+    "file_name": "fc6aaa9a869a410db44e93f2c53b53de.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999268054962158,
+    "path": "data/carinthia/extracted/data/images/fc6aaa9a869a410db44e93f2c53b53de.jpg"
+  },
+  {
+    "file_name": "bd1f0275489049579d108271fd944156.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997645020484924,
+    "path": "data/carinthia/extracted/data/images/bd1f0275489049579d108271fd944156.jpg"
+  },
+  {
+    "file_name": "11bfad96d7f347aaa2868077411e6006.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995145797729492,
+    "path": "data/carinthia/extracted/data/images/11bfad96d7f347aaa2868077411e6006.jpg"
+  },
+  {
+    "file_name": "85e6be8258e1406e9870a5928cf52c0e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999276399612427,
+    "path": "data/carinthia/extracted/data/images/85e6be8258e1406e9870a5928cf52c0e.jpg"
+  },
+  {
+    "file_name": "76892c15920f44ce932621343d1a8225.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996230602264404,
+    "path": "data/carinthia/extracted/data/images/76892c15920f44ce932621343d1a8225.jpg"
+  },
+  {
+    "file_name": "4bec7202f68143d390ad394dbc4d6d68.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996028542518616,
+    "path": "data/carinthia/extracted/data/images/4bec7202f68143d390ad394dbc4d6d68.jpg"
+  },
+  {
+    "file_name": "4210464f773b4d1fb92a1e147a7d4a53.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999237060546875,
+    "path": "data/carinthia/extracted/data/images/4210464f773b4d1fb92a1e147a7d4a53.jpg"
+  },
+  {
+    "file_name": "034c8ff787644969a8f3076335681123.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994128942489624,
+    "path": "data/carinthia/extracted/data/images/034c8ff787644969a8f3076335681123.jpg"
+  },
+  {
+    "file_name": "96273e03f70b4466845e60b3a1b36a5d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998207688331604,
+    "path": "data/carinthia/extracted/data/images/96273e03f70b4466845e60b3a1b36a5d.jpg"
+  },
+  {
+    "file_name": "4d3f644f6a6a43b8b7014df8bbaad609.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9976159334182739,
+    "path": "data/carinthia/extracted/data/images/4d3f644f6a6a43b8b7014df8bbaad609.jpg"
+  },
+  {
+    "file_name": "b0992820e9cc4ae4bc6adb8f5476eb7b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9991064667701721,
+    "path": "data/carinthia/extracted/data/images/b0992820e9cc4ae4bc6adb8f5476eb7b.jpg"
+  },
+  {
+    "file_name": "30fdcf1b96b843f0ace2168b5972c902.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998455047607422,
+    "path": "data/carinthia/extracted/data/images/30fdcf1b96b843f0ace2168b5972c902.jpg"
+  },
+  {
+    "file_name": "ca22251479174f4f8908246392c8b712.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9988553524017334,
+    "path": "data/carinthia/extracted/data/images/ca22251479174f4f8908246392c8b712.jpg"
+  },
+  {
+    "file_name": "08afd2766abb4bdabc7ccc82ee87bfe5.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9993576407432556,
+    "path": "data/carinthia/extracted/data/images/08afd2766abb4bdabc7ccc82ee87bfe5.jpg"
+  },
+  {
+    "file_name": "896a9c06c6304c52a2a7318d341b58ce.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999171495437622,
+    "path": "data/carinthia/extracted/data/images/896a9c06c6304c52a2a7318d341b58ce.jpg"
+  },
+  {
+    "file_name": "5e1114e57e2b4485b205eeffcf8ff89f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999227523803711,
+    "path": "data/carinthia/extracted/data/images/5e1114e57e2b4485b205eeffcf8ff89f.jpg"
+  },
+  {
+    "file_name": "005f21b91b53404097f1c111e144889d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994977712631226,
+    "path": "data/carinthia/extracted/data/images/005f21b91b53404097f1c111e144889d.jpg"
+  },
+  {
+    "file_name": "b1b3c9ea15704187b3780cd290fd5f06.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9991699457168579,
+    "path": "data/carinthia/extracted/data/images/b1b3c9ea15704187b3780cd290fd5f06.jpg"
+  },
+  {
+    "file_name": "9750c465fb1b48a6818bece10fec0b53.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999653100967407,
+    "path": "data/carinthia/extracted/data/images/9750c465fb1b48a6818bece10fec0b53.jpg"
+  },
+  {
+    "file_name": "1a8467f160e04af2a1ec1da134117d9c.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9992712140083313,
+    "path": "data/carinthia/extracted/data/images/1a8467f160e04af2a1ec1da134117d9c.jpg"
+  },
+  {
+    "file_name": "eb1dbf6beebe497db2f713be42fde4f7.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999256432056427,
+    "path": "data/carinthia/extracted/data/images/eb1dbf6beebe497db2f713be42fde4f7.jpg"
+  },
+  {
+    "file_name": "e54d1d1576d24f56ba56d88034ff86a9.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9970020651817322,
+    "path": "data/carinthia/extracted/data/images/e54d1d1576d24f56ba56d88034ff86a9.jpg"
+  },
+  {
+    "file_name": "d828744d80b6467ba141d335da00cf20.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999430179595947,
+    "path": "data/carinthia/extracted/data/images/d828744d80b6467ba141d335da00cf20.jpg"
+  },
+  {
+    "file_name": "56bd57f384b54329bbb0a7725812dbf9.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998295307159424,
+    "path": "data/carinthia/extracted/data/images/56bd57f384b54329bbb0a7725812dbf9.jpg"
+  },
+  {
+    "file_name": "b2949dcd07d44f9a94cf4405b5d2902d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999568462371826,
+    "path": "data/carinthia/extracted/data/images/b2949dcd07d44f9a94cf4405b5d2902d.jpg"
+  },
+  {
+    "file_name": "288ffe31295d452a988578746875c64f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999487400054932,
+    "path": "data/carinthia/extracted/data/images/288ffe31295d452a988578746875c64f.jpg"
+  },
+  {
+    "file_name": "53b99e750991401981ea41d51942c8a1.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999546468257904,
+    "path": "data/carinthia/extracted/data/images/53b99e750991401981ea41d51942c8a1.jpg"
+  },
+  {
+    "file_name": "251f36277697404c864d55dc636bf1f5.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.992629885673523,
+    "path": "data/carinthia/extracted/data/images/251f36277697404c864d55dc636bf1f5.jpg"
+  },
+  {
+    "file_name": "b0acdf65c6be4dc19acd768a13c4e8fc.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999467134475708,
+    "path": "data/carinthia/extracted/data/images/b0acdf65c6be4dc19acd768a13c4e8fc.jpg"
+  },
+  {
+    "file_name": "7929f66e503f4cebb4a57fd69097b941.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996652603149414,
+    "path": "data/carinthia/extracted/data/images/7929f66e503f4cebb4a57fd69097b941.jpg"
+  },
+  {
+    "file_name": "9fb4d5d50edd4f928c5e79336dae0a40.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9985186457633972,
+    "path": "data/carinthia/extracted/data/images/9fb4d5d50edd4f928c5e79336dae0a40.jpg"
+  },
+  {
+    "file_name": "ecf3ab96c53c4ddab73a346813303767.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996292591094971,
+    "path": "data/carinthia/extracted/data/images/ecf3ab96c53c4ddab73a346813303767.jpg"
+  },
+  {
+    "file_name": "52c81b0558194cd1a4626386b05345b2.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9268818497657776,
+    "path": "data/carinthia/extracted/data/images/52c81b0558194cd1a4626386b05345b2.jpg"
+  },
+  {
+    "file_name": "7adea6b8f81b4d619133195b2f6dc372.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.998246431350708,
+    "path": "data/carinthia/extracted/data/images/7adea6b8f81b4d619133195b2f6dc372.jpg"
+  },
+  {
+    "file_name": "b6d30588182c437e8301a45793f42f18.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998185038566589,
+    "path": "data/carinthia/extracted/data/images/b6d30588182c437e8301a45793f42f18.jpg"
+  },
+  {
+    "file_name": "8d124870527c48b988c68a8bda35f37d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9942506551742554,
+    "path": "data/carinthia/extracted/data/images/8d124870527c48b988c68a8bda35f37d.jpg"
+  },
+  {
+    "file_name": "7249c1a38305467aa7b6855a61db1886.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994221925735474,
+    "path": "data/carinthia/extracted/data/images/7249c1a38305467aa7b6855a61db1886.jpg"
+  },
+  {
+    "file_name": "59d030ebfaf84fdbbafad4c83d9a2815.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9987803101539612,
+    "path": "data/carinthia/extracted/data/images/59d030ebfaf84fdbbafad4c83d9a2815.jpg"
+  },
+  {
+    "file_name": "8bfdfc13cce6415aa83f42535e3a4001.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9989515542984009,
+    "path": "data/carinthia/extracted/data/images/8bfdfc13cce6415aa83f42535e3a4001.jpg"
+  },
+  {
+    "file_name": "40dd81c831974dd5beb7dd52f4475058.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998019337654114,
+    "path": "data/carinthia/extracted/data/images/40dd81c831974dd5beb7dd52f4475058.jpg"
+  },
+  {
+    "file_name": "3668c13a95b144d4b7bfa4304a251684.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9988346695899963,
+    "path": "data/carinthia/extracted/data/images/3668c13a95b144d4b7bfa4304a251684.jpg"
+  },
+  {
+    "file_name": "6684b68f295341628259be9d80bc60bd.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9965279698371887,
+    "path": "data/carinthia/extracted/data/images/6684b68f295341628259be9d80bc60bd.jpg"
+  },
+  {
+    "file_name": "1863f105b78a44ad8fdbf7237660c664.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998422861099243,
+    "path": "data/carinthia/extracted/data/images/1863f105b78a44ad8fdbf7237660c664.jpg"
+  },
+  {
+    "file_name": "de4287bd19de460aa09b6e303187f939.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996589422225952,
+    "path": "data/carinthia/extracted/data/images/de4287bd19de460aa09b6e303187f939.jpg"
+  },
+  {
+    "file_name": "27122fb5bf184d308e9631ae839ed4d6.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995988011360168,
+    "path": "data/carinthia/extracted/data/images/27122fb5bf184d308e9631ae839ed4d6.jpg"
+  },
+  {
+    "file_name": "756a94bff33644e49f1bb1325d9ba8f7.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999709129333496,
+    "path": "data/carinthia/extracted/data/images/756a94bff33644e49f1bb1325d9ba8f7.jpg"
+  },
+  {
+    "file_name": "557faeaf57684fa5ad053b66ac260691.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999032020568848,
+    "path": "data/carinthia/extracted/data/images/557faeaf57684fa5ad053b66ac260691.jpg"
+  },
+  {
+    "file_name": "37e8e3e3e590499c8fac4b8cfc5ab9dd.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999371767044067,
+    "path": "data/carinthia/extracted/data/images/37e8e3e3e590499c8fac4b8cfc5ab9dd.jpg"
+  },
+  {
+    "file_name": "c96b4933f8f34577b41477f335cee57f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999469518661499,
+    "path": "data/carinthia/extracted/data/images/c96b4933f8f34577b41477f335cee57f.jpg"
+  },
+  {
+    "file_name": "cc6d6f6bb7274eb68b8ac938e41cdfd0.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998013377189636,
+    "path": "data/carinthia/extracted/data/images/cc6d6f6bb7274eb68b8ac938e41cdfd0.jpg"
+  },
+  {
+    "file_name": "d4654b75da454e018320835834684cf6.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9984849095344543,
+    "path": "data/carinthia/extracted/data/images/d4654b75da454e018320835834684cf6.jpg"
+  },
+  {
+    "file_name": "c146b95741084671b4168d0a924fdea4.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9921411275863647,
+    "path": "data/carinthia/extracted/data/images/c146b95741084671b4168d0a924fdea4.jpg"
+  },
+  {
+    "file_name": "da993a7b974c45cdb5cd64c640987e10.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996217489242554,
+    "path": "data/carinthia/extracted/data/images/da993a7b974c45cdb5cd64c640987e10.jpg"
+  },
+  {
+    "file_name": "8e6ac5837e0c4719ad5e255b853cfca0.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999816358089447,
+    "path": "data/carinthia/extracted/data/images/8e6ac5837e0c4719ad5e255b853cfca0.jpg"
+  },
+  {
+    "file_name": "a34d058bc47641a1ae9cb5f3b736d862.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999598264694214,
+    "path": "data/carinthia/extracted/data/images/a34d058bc47641a1ae9cb5f3b736d862.jpg"
+  },
+  {
+    "file_name": "897762a33d2f4727a2dc6d45cffc5276.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998936653137207,
+    "path": "data/carinthia/extracted/data/images/897762a33d2f4727a2dc6d45cffc5276.jpg"
+  },
+  {
+    "file_name": "57fe3e48fb0b48cbabeb4b39dc16620a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999412298202515,
+    "path": "data/carinthia/extracted/data/images/57fe3e48fb0b48cbabeb4b39dc16620a.jpg"
+  },
+  {
+    "file_name": "6b11175f211b46f8a8ddc0f08e022a62.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9993102550506592,
+    "path": "data/carinthia/extracted/data/images/6b11175f211b46f8a8ddc0f08e022a62.jpg"
+  },
+  {
+    "file_name": "ec8f9ada29604970955c09573f48df1a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998884201049805,
+    "path": "data/carinthia/extracted/data/images/ec8f9ada29604970955c09573f48df1a.jpg"
+  },
+  {
+    "file_name": "ebc7ffda4ed74137b23ab9aed3513650.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9990602135658264,
+    "path": "data/carinthia/extracted/data/images/ebc7ffda4ed74137b23ab9aed3513650.jpg"
+  },
+  {
+    "file_name": "edbf806816184442b44d2f65f67426c2.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997207522392273,
+    "path": "data/carinthia/extracted/data/images/edbf806816184442b44d2f65f67426c2.jpg"
+  },
+  {
+    "file_name": "054a0649c9c841c18e48720c142ec562.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9992209672927856,
+    "path": "data/carinthia/extracted/data/images/054a0649c9c841c18e48720c142ec562.jpg"
+  },
+  {
+    "file_name": "98e7c62ebb584e1199f9f8cff18b9690.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.998783528804779,
+    "path": "data/carinthia/extracted/data/images/98e7c62ebb584e1199f9f8cff18b9690.jpg"
+  },
+  {
+    "file_name": "a4dbab868817444fbb65509a37d70f06.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9993593096733093,
+    "path": "data/carinthia/extracted/data/images/a4dbab868817444fbb65509a37d70f06.jpg"
+  },
+  {
+    "file_name": "f2a12c851a9641e2b1f392cfb12acc8a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9784561395645142,
+    "path": "data/carinthia/extracted/data/images/f2a12c851a9641e2b1f392cfb12acc8a.jpg"
+  },
+  {
+    "file_name": "7ddb2784f1f24c038349e532de15844f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995889067649841,
+    "path": "data/carinthia/extracted/data/images/7ddb2784f1f24c038349e532de15844f.jpg"
+  },
+  {
+    "file_name": "6d2761e3b6284c1d9b5a1fb26832d5a6.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997068047523499,
+    "path": "data/carinthia/extracted/data/images/6d2761e3b6284c1d9b5a1fb26832d5a6.jpg"
+  },
+  {
+    "file_name": "87fd611deb5a42b9a85187e9ce807706.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998996257781982,
+    "path": "data/carinthia/extracted/data/images/87fd611deb5a42b9a85187e9ce807706.jpg"
+  },
+  {
+    "file_name": "bb377fb5166447f59ebc50ef98a746ba.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999293327331543,
+    "path": "data/carinthia/extracted/data/images/bb377fb5166447f59ebc50ef98a746ba.jpg"
+  },
+  {
+    "file_name": "c88fe700da9b401a9b8aa58c73884a0e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999783039093018,
+    "path": "data/carinthia/extracted/data/images/c88fe700da9b401a9b8aa58c73884a0e.jpg"
+  },
+  {
+    "file_name": "61bdf8f43f714beab2bd6222bebb207b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.99998939037323,
+    "path": "data/carinthia/extracted/data/images/61bdf8f43f714beab2bd6222bebb207b.jpg"
+  },
+  {
+    "file_name": "3a15d69fd0964e60a74bc672f73d1a2c.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999958872795105,
+    "path": "data/carinthia/extracted/data/images/3a15d69fd0964e60a74bc672f73d1a2c.jpg"
+  },
+  {
+    "file_name": "c3556e78d38b472a96293e40fe82e457.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998225569725037,
+    "path": "data/carinthia/extracted/data/images/c3556e78d38b472a96293e40fe82e457.jpg"
+  },
+  {
+    "file_name": "d7b3ce37868a48e3ac80f793e69f66e0.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998677968978882,
+    "path": "data/carinthia/extracted/data/images/d7b3ce37868a48e3ac80f793e69f66e0.jpg"
+  },
+  {
+    "file_name": "aa295a759d4041909cdf0ce7bdf30c3d.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997547268867493,
+    "path": "data/carinthia/extracted/data/images/aa295a759d4041909cdf0ce7bdf30c3d.jpg"
+  },
+  {
+    "file_name": "f09c9662e21845abb526f925ababf282.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999158382415771,
+    "path": "data/carinthia/extracted/data/images/f09c9662e21845abb526f925ababf282.jpg"
+  },
+  {
+    "file_name": "edbb23275c6941b691857d5e4e96a48c.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994893074035645,
+    "path": "data/carinthia/extracted/data/images/edbb23275c6941b691857d5e4e96a48c.jpg"
+  },
+  {
+    "file_name": "c1bcbc0a35fc411b8de645d74a32d9fd.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9943406581878662,
+    "path": "data/carinthia/extracted/data/images/c1bcbc0a35fc411b8de645d74a32d9fd.jpg"
+  },
+  {
+    "file_name": "e2890ee6d80d48868c3122e098852a69.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994385838508606,
+    "path": "data/carinthia/extracted/data/images/e2890ee6d80d48868c3122e098852a69.jpg"
+  },
+  {
+    "file_name": "556dc832c4234cddb7e0f601a684f8be.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997803568840027,
+    "path": "data/carinthia/extracted/data/images/556dc832c4234cddb7e0f601a684f8be.jpg"
+  },
+  {
+    "file_name": "256bc5fab58f4019893143fa702e6118.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999657154083252,
+    "path": "data/carinthia/extracted/data/images/256bc5fab58f4019893143fa702e6118.jpg"
+  },
+  {
+    "file_name": "fd58c1a62a3844deb2bee8622a4b8a95.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9990324974060059,
+    "path": "data/carinthia/extracted/data/images/fd58c1a62a3844deb2bee8622a4b8a95.jpg"
+  },
+  {
+    "file_name": "7ed86c617e034c14b8cb854d2d7485a4.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9855335354804993,
+    "path": "data/carinthia/extracted/data/images/7ed86c617e034c14b8cb854d2d7485a4.jpg"
+  },
+  {
+    "file_name": "dc99446ee70a497a85a290ade8fca734.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997358918190002,
+    "path": "data/carinthia/extracted/data/images/dc99446ee70a497a85a290ade8fca734.jpg"
+  },
+  {
+    "file_name": "32bd8348450b41e093c7d625ebf71038.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997609257698059,
+    "path": "data/carinthia/extracted/data/images/32bd8348450b41e093c7d625ebf71038.jpg"
+  },
+  {
+    "file_name": "1562a5e7562d43088bf2ead668120cfc.jpg",
+    "true_class": 3,
+    "predicted_class": 1,
+    "score": 0.9206246733665466,
+    "path": "data/carinthia/extracted/data/images/1562a5e7562d43088bf2ead668120cfc.jpg"
+  },
+  {
+    "file_name": "9f537b51e31b41f29335196d0007445e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994557499885559,
+    "path": "data/carinthia/extracted/data/images/9f537b51e31b41f29335196d0007445e.jpg"
+  },
+  {
+    "file_name": "3d6820f1586440d3a6394320817968f3.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999520778656006,
+    "path": "data/carinthia/extracted/data/images/3d6820f1586440d3a6394320817968f3.jpg"
+  },
+  {
+    "file_name": "0869d6657d134ecf89bb7b41cd6d75f6.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9993100166320801,
+    "path": "data/carinthia/extracted/data/images/0869d6657d134ecf89bb7b41cd6d75f6.jpg"
+  },
+  {
+    "file_name": "e7feaa19b9f244a99d0156798fe66c36.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999748468399048,
+    "path": "data/carinthia/extracted/data/images/e7feaa19b9f244a99d0156798fe66c36.jpg"
+  },
+  {
+    "file_name": "6b323a8b119340f3a504a808d14b080e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998944997787476,
+    "path": "data/carinthia/extracted/data/images/6b323a8b119340f3a504a808d14b080e.jpg"
+  },
+  {
+    "file_name": "af1bc822ed5143928732a6d8ba65b48f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999698400497437,
+    "path": "data/carinthia/extracted/data/images/af1bc822ed5143928732a6d8ba65b48f.jpg"
+  },
+  {
+    "file_name": "e0efd249f90343ae8053645d36a8e00b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9991351962089539,
+    "path": "data/carinthia/extracted/data/images/e0efd249f90343ae8053645d36a8e00b.jpg"
+  },
+  {
+    "file_name": "5f47dcf46c2b43fc9df3fbcd054b59ad.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999758005142212,
+    "path": "data/carinthia/extracted/data/images/5f47dcf46c2b43fc9df3fbcd054b59ad.jpg"
+  },
+  {
+    "file_name": "919fe07befd4455fa39d481befc7191f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.998335063457489,
+    "path": "data/carinthia/extracted/data/images/919fe07befd4455fa39d481befc7191f.jpg"
+  },
+  {
+    "file_name": "40922b76706a4c5ebb9bbfab88362a9a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996750354766846,
+    "path": "data/carinthia/extracted/data/images/40922b76706a4c5ebb9bbfab88362a9a.jpg"
+  },
+  {
+    "file_name": "62f0bfa2d2ae4bdaaa6f29571754c8d2.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996030926704407,
+    "path": "data/carinthia/extracted/data/images/62f0bfa2d2ae4bdaaa6f29571754c8d2.jpg"
+  },
+  {
+    "file_name": "82ce30767deb454287c5ba198241cfc8.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999198913574219,
+    "path": "data/carinthia/extracted/data/images/82ce30767deb454287c5ba198241cfc8.jpg"
+  },
+  {
+    "file_name": "e73b70544adb471e9f8d9661a425cbfc.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9660914540290833,
+    "path": "data/carinthia/extracted/data/images/e73b70544adb471e9f8d9661a425cbfc.jpg"
+  },
+  {
+    "file_name": "4b34e067850d49efad3711b3acbada41.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999059438705444,
+    "path": "data/carinthia/extracted/data/images/4b34e067850d49efad3711b3acbada41.jpg"
+  },
+  {
+    "file_name": "43fe9a25d6824ad88d1831e48db1fdab.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999440908432007,
+    "path": "data/carinthia/extracted/data/images/43fe9a25d6824ad88d1831e48db1fdab.jpg"
+  },
+  {
+    "file_name": "0f321a8301d4490ca6d9a5f0893cd0f9.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999133348464966,
+    "path": "data/carinthia/extracted/data/images/0f321a8301d4490ca6d9a5f0893cd0f9.jpg"
+  },
+  {
+    "file_name": "7ca903c730ad474bb64ed35b6d24a5d4.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999794065952301,
+    "path": "data/carinthia/extracted/data/images/7ca903c730ad474bb64ed35b6d24a5d4.jpg"
+  },
+  {
+    "file_name": "ac2de8a36a814d8d8c5b8f37aba8ae47.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9915243983268738,
+    "path": "data/carinthia/extracted/data/images/ac2de8a36a814d8d8c5b8f37aba8ae47.jpg"
+  },
+  {
+    "file_name": "b3aafc12a55e4addac3a43c3cb071f64.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998910427093506,
+    "path": "data/carinthia/extracted/data/images/b3aafc12a55e4addac3a43c3cb071f64.jpg"
+  },
+  {
+    "file_name": "f232fea13cef4a32843eec28647dff2f.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999301433563232,
+    "path": "data/carinthia/extracted/data/images/f232fea13cef4a32843eec28647dff2f.jpg"
+  },
+  {
+    "file_name": "a8d1cffcc326404e8299598c9c208002.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9040309190750122,
+    "path": "data/carinthia/extracted/data/images/a8d1cffcc326404e8299598c9c208002.jpg"
+  },
+  {
+    "file_name": "397a6bffa3ac482aa1641a8dd0f0f38a.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9984425902366638,
+    "path": "data/carinthia/extracted/data/images/397a6bffa3ac482aa1641a8dd0f0f38a.jpg"
+  },
+  {
+    "file_name": "406a64e82876410fa6dbed6a72a4ce67.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994331002235413,
+    "path": "data/carinthia/extracted/data/images/406a64e82876410fa6dbed6a72a4ce67.jpg"
+  },
+  {
+    "file_name": "a7e7b1c725a442fe8c38bd00fbe1dc66.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994890689849854,
+    "path": "data/carinthia/extracted/data/images/a7e7b1c725a442fe8c38bd00fbe1dc66.jpg"
+  },
+  {
+    "file_name": "7b0ded98339c49d084738ffb62502ba0.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9992770552635193,
+    "path": "data/carinthia/extracted/data/images/7b0ded98339c49d084738ffb62502ba0.jpg"
+  },
+  {
+    "file_name": "ea89502eddaa4e95ad34867fc870392e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999690055847168,
+    "path": "data/carinthia/extracted/data/images/ea89502eddaa4e95ad34867fc870392e.jpg"
+  },
+  {
+    "file_name": "3f204fce8dc54772b27af682fbaefb95.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999673366546631,
+    "path": "data/carinthia/extracted/data/images/3f204fce8dc54772b27af682fbaefb95.jpg"
+  },
+  {
+    "file_name": "40993791956f4bc1b841026fd80b2145.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9954944849014282,
+    "path": "data/carinthia/extracted/data/images/40993791956f4bc1b841026fd80b2145.jpg"
+  },
+  {
+    "file_name": "7e898c973d314884988ea29667256aa4.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994375109672546,
+    "path": "data/carinthia/extracted/data/images/7e898c973d314884988ea29667256aa4.jpg"
+  },
+  {
+    "file_name": "eab83ea215084af69d33ecb1da2cfa69.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995119571685791,
+    "path": "data/carinthia/extracted/data/images/eab83ea215084af69d33ecb1da2cfa69.jpg"
+  },
+  {
+    "file_name": "2346255ea6804025bd0dfc15e0663b07.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997768998146057,
+    "path": "data/carinthia/extracted/data/images/2346255ea6804025bd0dfc15e0663b07.jpg"
+  },
+  {
+    "file_name": "163580685c604ddebe1d9aaf88498014.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9997438788414001,
+    "path": "data/carinthia/extracted/data/images/163580685c604ddebe1d9aaf88498014.jpg"
+  },
+  {
+    "file_name": "5acb6e52310d43daacf50fb3dc7453c7.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9992358684539795,
+    "path": "data/carinthia/extracted/data/images/5acb6e52310d43daacf50fb3dc7453c7.jpg"
+  },
+  {
+    "file_name": "192eef2439e64e0a8d8ea3af68401101.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999567270278931,
+    "path": "data/carinthia/extracted/data/images/192eef2439e64e0a8d8ea3af68401101.jpg"
+  },
+  {
+    "file_name": "1a9c1c1c1ca14292943a3edd0d9d9da1.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9989521503448486,
+    "path": "data/carinthia/extracted/data/images/1a9c1c1c1ca14292943a3edd0d9d9da1.jpg"
+  },
+  {
+    "file_name": "fd68c06480c8439083905562353b6456.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999035596847534,
+    "path": "data/carinthia/extracted/data/images/fd68c06480c8439083905562353b6456.jpg"
+  },
+  {
+    "file_name": "87d057fa11044e99891a06c788c0c8f8.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9220064282417297,
+    "path": "data/carinthia/extracted/data/images/87d057fa11044e99891a06c788c0c8f8.jpg"
+  },
+  {
+    "file_name": "50f46ae5ed21447ca5f99aab942f8a98.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999853253364563,
+    "path": "data/carinthia/extracted/data/images/50f46ae5ed21447ca5f99aab942f8a98.jpg"
+  },
+  {
+    "file_name": "5aeba6cfeab6461a8abd29a51398b251.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9994219541549683,
+    "path": "data/carinthia/extracted/data/images/5aeba6cfeab6461a8abd29a51398b251.jpg"
+  },
+  {
+    "file_name": "4c8d01dab4734593a6cd399066a1bdc7.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9973969459533691,
+    "path": "data/carinthia/extracted/data/images/4c8d01dab4734593a6cd399066a1bdc7.jpg"
+  },
+  {
+    "file_name": "1c11bf6481c04df7925a3d5e463b4047.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999353885650635,
+    "path": "data/carinthia/extracted/data/images/1c11bf6481c04df7925a3d5e463b4047.jpg"
+  },
+  {
+    "file_name": "6c7fa5188e734c40bf2cc644db5d0fdb.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9998772144317627,
+    "path": "data/carinthia/extracted/data/images/6c7fa5188e734c40bf2cc644db5d0fdb.jpg"
+  },
+  {
+    "file_name": "e14b43cb9d114ac2b6daccf3da366e5e.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.999931812286377,
+    "path": "data/carinthia/extracted/data/images/e14b43cb9d114ac2b6daccf3da366e5e.jpg"
+  },
+  {
+    "file_name": "99b646dfd2be40a594f74b1f1e6bc92b.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9999798536300659,
+    "path": "data/carinthia/extracted/data/images/99b646dfd2be40a594f74b1f1e6bc92b.jpg"
+  },
+  {
+    "file_name": "a3b336e6dbb4409dbcc3d7ad99720ae7.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9996654987335205,
+    "path": "data/carinthia/extracted/data/images/a3b336e6dbb4409dbcc3d7ad99720ae7.jpg"
+  },
+  {
+    "file_name": "81dc73469ee74f9e8b08137dc352e959.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9995436072349548,
+    "path": "data/carinthia/extracted/data/images/81dc73469ee74f9e8b08137dc352e959.jpg"
+  },
+  {
+    "file_name": "1bd2867ccbbc419aa261e457e3c14c05.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9984880685806274,
+    "path": "data/carinthia/extracted/data/images/1bd2867ccbbc419aa261e457e3c14c05.jpg"
+  },
+  {
+    "file_name": "014709f9f9324bb98d1b6665ee5cbc69.jpg",
+    "true_class": 3,
+    "predicted_class": 3,
+    "score": 0.9525134563446045,
+    "path": "data/carinthia/extracted/data/images/014709f9f9324bb98d1b6665ee5cbc69.jpg"
+  },
+  {
+    "file_name": "43f01fcfed684b458c2d9e99b83f2e70.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 1.0,
+    "path": "data/carinthia/extracted/data/images/43f01fcfed684b458c2d9e99b83f2e70.jpg"
+  },
+  {
+    "file_name": "0585fe823ff048978f56a00b4383fd1f.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.999998927116394,
+    "path": "data/carinthia/extracted/data/images/0585fe823ff048978f56a00b4383fd1f.jpg"
+  },
+  {
+    "file_name": "6e619eb421a04956a760923bd0aa5a52.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9933755993843079,
+    "path": "data/carinthia/extracted/data/images/6e619eb421a04956a760923bd0aa5a52.jpg"
+  },
+  {
+    "file_name": "315ead33c75b403b9abcf3e547e0aebc.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9244758486747742,
+    "path": "data/carinthia/extracted/data/images/315ead33c75b403b9abcf3e547e0aebc.jpg"
+  },
+  {
+    "file_name": "cb2456f7cc044d238f723fa1a1c67e0c.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.999998927116394,
+    "path": "data/carinthia/extracted/data/images/cb2456f7cc044d238f723fa1a1c67e0c.jpg"
+  },
+  {
+    "file_name": "33ab2240d739475986f364e3751ae956.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999998807907104,
+    "path": "data/carinthia/extracted/data/images/33ab2240d739475986f364e3751ae956.jpg"
+  },
+  {
+    "file_name": "dd5bd2d3cdab4169a686e850f5f307a7.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999998807907104,
+    "path": "data/carinthia/extracted/data/images/dd5bd2d3cdab4169a686e850f5f307a7.jpg"
+  },
+  {
+    "file_name": "7aa89dd1607b4a0091c686fb7912d0ba.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9830921292304993,
+    "path": "data/carinthia/extracted/data/images/7aa89dd1607b4a0091c686fb7912d0ba.jpg"
+  },
+  {
+    "file_name": "44b4b61853254538ae3bce421d869ae3.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999986886978149,
+    "path": "data/carinthia/extracted/data/images/44b4b61853254538ae3bce421d869ae3.jpg"
+  },
+  {
+    "file_name": "516adca4733e4d1ead1fb70abea8e172.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 1.0,
+    "path": "data/carinthia/extracted/data/images/516adca4733e4d1ead1fb70abea8e172.jpg"
+  },
+  {
+    "file_name": "d49c7095cc2e4ab9a6ad4ef0581fe11f.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9990940093994141,
+    "path": "data/carinthia/extracted/data/images/d49c7095cc2e4ab9a6ad4ef0581fe11f.jpg"
+  },
+  {
+    "file_name": "153ff670a57e44d480d53461804c57ea.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 1.0,
+    "path": "data/carinthia/extracted/data/images/153ff670a57e44d480d53461804c57ea.jpg"
+  },
+  {
+    "file_name": "221778c5db6d443581cf9b75c684f2df.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.7282832264900208,
+    "path": "data/carinthia/extracted/data/images/221778c5db6d443581cf9b75c684f2df.jpg"
+  },
+  {
+    "file_name": "3c3462423db94ad7b57a5d8b7e35e0c4.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.999977707862854,
+    "path": "data/carinthia/extracted/data/images/3c3462423db94ad7b57a5d8b7e35e0c4.jpg"
+  },
+  {
+    "file_name": "5ad29b9b04fe4b75b2a7c2b9c292ea0b.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999996423721313,
+    "path": "data/carinthia/extracted/data/images/5ad29b9b04fe4b75b2a7c2b9c292ea0b.jpg"
+  },
+  {
+    "file_name": "d7d89e6b038342d7a3550bfbb6498ea2.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999240636825562,
+    "path": "data/carinthia/extracted/data/images/d7d89e6b038342d7a3550bfbb6498ea2.jpg"
+  },
+  {
+    "file_name": "e4ee05e67e65460b831e6ae5df5076d4.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999929666519165,
+    "path": "data/carinthia/extracted/data/images/e4ee05e67e65460b831e6ae5df5076d4.jpg"
+  },
+  {
+    "file_name": "f8b23ed9b1814787b8d56bd4c8c7b99f.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999932050704956,
+    "path": "data/carinthia/extracted/data/images/f8b23ed9b1814787b8d56bd4c8c7b99f.jpg"
+  },
+  {
+    "file_name": "f2360dc4f5524e818d74725be6306d35.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9965254664421082,
+    "path": "data/carinthia/extracted/data/images/f2360dc4f5524e818d74725be6306d35.jpg"
+  },
+  {
+    "file_name": "23fe35684d09482abe733a50e40045b8.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.999998927116394,
+    "path": "data/carinthia/extracted/data/images/23fe35684d09482abe733a50e40045b8.jpg"
+  },
+  {
+    "file_name": "2438380d7ff245b6b0c9a59b06736364.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999971389770508,
+    "path": "data/carinthia/extracted/data/images/2438380d7ff245b6b0c9a59b06736364.jpg"
+  },
+  {
+    "file_name": "f9d266c9944d40f0b5938be59abdfee1.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 1.0,
+    "path": "data/carinthia/extracted/data/images/f9d266c9944d40f0b5938be59abdfee1.jpg"
+  },
+  {
+    "file_name": "f7b2f4c336cc41ddaeb284c4fc9e8780.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999542236328125,
+    "path": "data/carinthia/extracted/data/images/f7b2f4c336cc41ddaeb284c4fc9e8780.jpg"
+  },
+  {
+    "file_name": "bfe42a82beb946ed8462b2b28b81957b.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999864101409912,
+    "path": "data/carinthia/extracted/data/images/bfe42a82beb946ed8462b2b28b81957b.jpg"
+  },
+  {
+    "file_name": "171eff67647543c7a4fa40ea325c8325.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999865293502808,
+    "path": "data/carinthia/extracted/data/images/171eff67647543c7a4fa40ea325c8325.jpg"
+  },
+  {
+    "file_name": "b76d4358973643b383a9ed741dc75eef.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999932050704956,
+    "path": "data/carinthia/extracted/data/images/b76d4358973643b383a9ed741dc75eef.jpg"
+  },
+  {
+    "file_name": "7942c97593e94a7d908d957001060b4f.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999721050262451,
+    "path": "data/carinthia/extracted/data/images/7942c97593e94a7d908d957001060b4f.jpg"
+  },
+  {
+    "file_name": "ab60f1db263341bc9d031552506b1b9e.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999690055847168,
+    "path": "data/carinthia/extracted/data/images/ab60f1db263341bc9d031552506b1b9e.jpg"
+  },
+  {
+    "file_name": "43fc47fc44fd40a6a480ad7409f9e174.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.991614818572998,
+    "path": "data/carinthia/extracted/data/images/43fc47fc44fd40a6a480ad7409f9e174.jpg"
+  },
+  {
+    "file_name": "d043de8528f247ca836771fe08f503c8.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999960660934448,
+    "path": "data/carinthia/extracted/data/images/d043de8528f247ca836771fe08f503c8.jpg"
+  },
+  {
+    "file_name": "cbc805ec59fa447aa99c81b95979dbc2.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 1.0,
+    "path": "data/carinthia/extracted/data/images/cbc805ec59fa447aa99c81b95979dbc2.jpg"
+  },
+  {
+    "file_name": "57db8c9e51a74d85a75b81c8bb7f3e28.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999934434890747,
+    "path": "data/carinthia/extracted/data/images/57db8c9e51a74d85a75b81c8bb7f3e28.jpg"
+  },
+  {
+    "file_name": "e118742e3db34c2bb30a9e78e4021329.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9992239475250244,
+    "path": "data/carinthia/extracted/data/images/e118742e3db34c2bb30a9e78e4021329.jpg"
+  },
+  {
+    "file_name": "b7cb30ce31f34ac586d682469756c1f4.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9966645836830139,
+    "path": "data/carinthia/extracted/data/images/b7cb30ce31f34ac586d682469756c1f4.jpg"
+  },
+  {
+    "file_name": "5a16593cb588468cb4c7425c89dc283a.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9995887875556946,
+    "path": "data/carinthia/extracted/data/images/5a16593cb588468cb4c7425c89dc283a.jpg"
+  },
+  {
+    "file_name": "cee2ee40f6ed4aa6aa5219ae8e030bcd.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.6546265482902527,
+    "path": "data/carinthia/extracted/data/images/cee2ee40f6ed4aa6aa5219ae8e030bcd.jpg"
+  },
+  {
+    "file_name": "b0c7fce5e8b242c1878b03e008a7d7b9.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999855756759644,
+    "path": "data/carinthia/extracted/data/images/b0c7fce5e8b242c1878b03e008a7d7b9.jpg"
+  },
+  {
+    "file_name": "94e2bf1ba215430b80caadfad0e69207.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999892711639404,
+    "path": "data/carinthia/extracted/data/images/94e2bf1ba215430b80caadfad0e69207.jpg"
+  },
+  {
+    "file_name": "18f1deb1155640f2b7aaa064610feeae.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999988079071045,
+    "path": "data/carinthia/extracted/data/images/18f1deb1155640f2b7aaa064610feeae.jpg"
+  },
+  {
+    "file_name": "c298966a88024867964d6df232f3aeea.jpg",
+    "true_class": 4,
+    "predicted_class": 3,
+    "score": 0.9986795783042908,
+    "path": "data/carinthia/extracted/data/images/c298966a88024867964d6df232f3aeea.jpg"
+  },
+  {
+    "file_name": "ea388bebcabc406b868f99057988f4a0.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999954700469971,
+    "path": "data/carinthia/extracted/data/images/ea388bebcabc406b868f99057988f4a0.jpg"
+  },
+  {
+    "file_name": "9756f4cb10b14a3b942f7ab2ccf8f4d3.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999998807907104,
+    "path": "data/carinthia/extracted/data/images/9756f4cb10b14a3b942f7ab2ccf8f4d3.jpg"
+  },
+  {
+    "file_name": "f214a29403e041ddbf227a0147bd2d63.jpg",
+    "true_class": 4,
+    "predicted_class": 4,
+    "score": 0.9999996423721313,
+    "path": "data/carinthia/extracted/data/images/f214a29403e041ddbf227a0147bd2d63.jpg"
+  },
+  {
+    "file_name": "e9cca73be4e742c4848e54622a87907a.jpg",
+    "true_class": 5,
+    "predicted_class": 3,
+    "score": 0.4796968102455139,
+    "path": "data/carinthia/extracted/data/images/e9cca73be4e742c4848e54622a87907a.jpg"
+  },
+  {
+    "file_name": "04f7c30c807f4dee841e3d7dca0f3f71.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999822378158569,
+    "path": "data/carinthia/extracted/data/images/04f7c30c807f4dee841e3d7dca0f3f71.jpg"
+  },
+  {
+    "file_name": "ef54ca31c7814ce590cd16bee1e9bc73.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.999988317489624,
+    "path": "data/carinthia/extracted/data/images/ef54ca31c7814ce590cd16bee1e9bc73.jpg"
+  },
+  {
+    "file_name": "0c8af9b8e62f4cb498392e806236e5e0.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999798536300659,
+    "path": "data/carinthia/extracted/data/images/0c8af9b8e62f4cb498392e806236e5e0.jpg"
+  },
+  {
+    "file_name": "266a8e0227a943d3beb7b68d5153a452.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999850988388062,
+    "path": "data/carinthia/extracted/data/images/266a8e0227a943d3beb7b68d5153a452.jpg"
+  },
+  {
+    "file_name": "7d38d4502e47416d95aecce6fd2e8df3.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999802112579346,
+    "path": "data/carinthia/extracted/data/images/7d38d4502e47416d95aecce6fd2e8df3.jpg"
+  },
+  {
+    "file_name": "f03e3a11bf744bf192bd6e9382dbb450.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999804496765137,
+    "path": "data/carinthia/extracted/data/images/f03e3a11bf744bf192bd6e9382dbb450.jpg"
+  },
+  {
+    "file_name": "a3ee280613e14c5a9b154f4d5e4eb529.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999865293502808,
+    "path": "data/carinthia/extracted/data/images/a3ee280613e14c5a9b154f4d5e4eb529.jpg"
+  },
+  {
+    "file_name": "12359f9dbf1347f6bf42e2eb6e9823d1.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999836683273315,
+    "path": "data/carinthia/extracted/data/images/12359f9dbf1347f6bf42e2eb6e9823d1.jpg"
+  },
+  {
+    "file_name": "1400ca17a643423eaa706c16f1799881.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999810457229614,
+    "path": "data/carinthia/extracted/data/images/1400ca17a643423eaa706c16f1799881.jpg"
+  },
+  {
+    "file_name": "0037f2474b034ca384a3d3ef1911fe1d.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999802112579346,
+    "path": "data/carinthia/extracted/data/images/0037f2474b034ca384a3d3ef1911fe1d.jpg"
+  },
+  {
+    "file_name": "80128a65381d4febb98b434b8c2da852.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.999984622001648,
+    "path": "data/carinthia/extracted/data/images/80128a65381d4febb98b434b8c2da852.jpg"
+  },
+  {
+    "file_name": "054a778d210c41e09ce8c9a8822ddb3d.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.999985933303833,
+    "path": "data/carinthia/extracted/data/images/054a778d210c41e09ce8c9a8822ddb3d.jpg"
+  },
+  {
+    "file_name": "48c1abd802f440e0b1d0d5f2181bf79a.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9970793724060059,
+    "path": "data/carinthia/extracted/data/images/48c1abd802f440e0b1d0d5f2181bf79a.jpg"
+  },
+  {
+    "file_name": "26746d4b3e3f4a16acaab2a8d010d320.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999845027923584,
+    "path": "data/carinthia/extracted/data/images/26746d4b3e3f4a16acaab2a8d010d320.jpg"
+  },
+  {
+    "file_name": "e8c7ced090e540499dc0774cfa183424.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999822378158569,
+    "path": "data/carinthia/extracted/data/images/e8c7ced090e540499dc0774cfa183424.jpg"
+  },
+  {
+    "file_name": "6099031a01c74cbbb015ecc88831d9f9.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999804496765137,
+    "path": "data/carinthia/extracted/data/images/6099031a01c74cbbb015ecc88831d9f9.jpg"
+  },
+  {
+    "file_name": "94b8ee5684b94756ad18bf07f1015da8.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999853372573853,
+    "path": "data/carinthia/extracted/data/images/94b8ee5684b94756ad18bf07f1015da8.jpg"
+  },
+  {
+    "file_name": "c1a4b65364a44ed7be3e722f373d87e0.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999769926071167,
+    "path": "data/carinthia/extracted/data/images/c1a4b65364a44ed7be3e722f373d87e0.jpg"
+  },
+  {
+    "file_name": "ff0a4bc786734c419e75350ddde023ae.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999715089797974,
+    "path": "data/carinthia/extracted/data/images/ff0a4bc786734c419e75350ddde023ae.jpg"
+  },
+  {
+    "file_name": "1635499b793145a2a6e494824ce0055a.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.999982476234436,
+    "path": "data/carinthia/extracted/data/images/1635499b793145a2a6e494824ce0055a.jpg"
+  },
+  {
+    "file_name": "9e01e4ad99534ed9b781071c04511489.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999794960021973,
+    "path": "data/carinthia/extracted/data/images/9e01e4ad99534ed9b781071c04511489.jpg"
+  },
+  {
+    "file_name": "9e0b20d337d448f98d59edc25e849d44.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.999984860420227,
+    "path": "data/carinthia/extracted/data/images/9e0b20d337d448f98d59edc25e849d44.jpg"
+  },
+  {
+    "file_name": "fa116888c4574c1db72ea0a08a74bb91.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999852180480957,
+    "path": "data/carinthia/extracted/data/images/fa116888c4574c1db72ea0a08a74bb91.jpg"
+  },
+  {
+    "file_name": "97d9007f618b4df8ab0f55148ecc44d1.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999841451644897,
+    "path": "data/carinthia/extracted/data/images/97d9007f618b4df8ab0f55148ecc44d1.jpg"
+  },
+  {
+    "file_name": "3ab1f1301e0f41d8b4633b15bfd0c5e4.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999792575836182,
+    "path": "data/carinthia/extracted/data/images/3ab1f1301e0f41d8b4633b15bfd0c5e4.jpg"
+  },
+  {
+    "file_name": "c3ad636657c341e0bf1dc79329a2f37f.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999872446060181,
+    "path": "data/carinthia/extracted/data/images/c3ad636657c341e0bf1dc79329a2f37f.jpg"
+  },
+  {
+    "file_name": "551b3bc1694c44699da642f0f6a97e2b.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999815225601196,
+    "path": "data/carinthia/extracted/data/images/551b3bc1694c44699da642f0f6a97e2b.jpg"
+  },
+  {
+    "file_name": "8631b03f1c824be2918c370deff952e3.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999213218688965,
+    "path": "data/carinthia/extracted/data/images/8631b03f1c824be2918c370deff952e3.jpg"
+  },
+  {
+    "file_name": "1ff80466c4bf487c83deca973d4a8f87.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999843835830688,
+    "path": "data/carinthia/extracted/data/images/1ff80466c4bf487c83deca973d4a8f87.jpg"
+  },
+  {
+    "file_name": "404e77708f1649dcb94ce4e692741ed4.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999756813049316,
+    "path": "data/carinthia/extracted/data/images/404e77708f1649dcb94ce4e692741ed4.jpg"
+  },
+  {
+    "file_name": "d3c4d79ded4a4092a6498c91da64fc7f.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999785423278809,
+    "path": "data/carinthia/extracted/data/images/d3c4d79ded4a4092a6498c91da64fc7f.jpg"
+  },
+  {
+    "file_name": "b7ade80d4706456baec44a68e9af55ee.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999853372573853,
+    "path": "data/carinthia/extracted/data/images/b7ade80d4706456baec44a68e9af55ee.jpg"
+  },
+  {
+    "file_name": "61b90b63dcb9479c9a7064c07a4d6645.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.999984860420227,
+    "path": "data/carinthia/extracted/data/images/61b90b63dcb9479c9a7064c07a4d6645.jpg"
+  },
+  {
+    "file_name": "e3d00816a3e84d42b856960191747347.jpg",
+    "true_class": 6,
+    "predicted_class": 6,
+    "score": 0.9999809265136719,
+    "path": "data/carinthia/extracted/data/images/e3d00816a3e84d42b856960191747347.jpg"
+  }
+]

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" fill="none">
+  <!-- Original decorative wafer blueprint; no sample coordinates or results. -->
+  <defs>
+    <pattern id="wafer-die-grid" width="36" height="38" patternUnits="userSpaceOnUse"><rect x="3" y="3" width="30" height="32" rx="2" stroke="#80d6d0" stroke-width=".8" opacity=".35"/></pattern>
+    <clipPath id="wafer-mask"><circle cx="744" cy="310" r="234"/></clipPath>
+  </defs>
+  <g stroke="#72d1c7" opacity=".55">
+    <circle cx="744" cy="310" r="280" stroke-width="1" stroke-dasharray="2 10"/>
+    <circle cx="744" cy="310" r="254" stroke-width="1"/>
+    <circle cx="744" cy="310" r="237" stroke-width="1.5"/>
+    <path d="M438 310H1048M744 8V612" stroke-dasharray="5 12" stroke-width=".7"/>
+    <path d="M494 100H586L614 72H680M950 505H868L838 535H790M446 452H536L568 420H610" stroke-width="1.6"/>
+  </g>
+  <rect x="480" y="44" width="530" height="532" fill="url(#wafer-die-grid)" clip-path="url(#wafer-mask)"/>
+  <g stroke="#94c6ec" opacity=".5"><path d="M160 130H342L376 164H470M58 482H282L322 442H440M930 75L966 39H1010" stroke-width="1.2"/><circle cx="160" cy="130" r="5"/><circle cx="58" cy="482" r="5"/></g>
+  <g fill="#7aead3"><circle cx="494" cy="100" r="3"/><circle cx="610" cy="420" r="3"/><circle cx="950" cy="505" r="3"/></g>
+</svg>

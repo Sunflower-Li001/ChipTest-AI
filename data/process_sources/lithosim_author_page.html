@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+
+    
+    
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async
+              src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+    <meta charset="UTF-8">
+
+
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>LithoSim: A Large, Holistic Lithography Simulation Benchmark for AI-Driven Semiconductor Manufacturing | DO NOT PANIC</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="LithoSim: A Large, Holistic Lithography Simulation Benchmark for AI-Driven Semiconductor Manufacturing" />
+<meta property="og:locale" content="en_US" />
+<link rel="canonical" href="https://dw-hongquan.github.io/LithoSim/" />
+<meta property="og:url" content="https://dw-hongquan.github.io/LithoSim/" />
+<meta property="og:site_name" content="DO NOT PANIC" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="LithoSim: A Large, Holistic Lithography Simulation Benchmark for AI-Driven Semiconductor Manufacturing" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","headline":"LithoSim: A Large, Holistic Lithography Simulation Benchmark for AI-Driven Semiconductor Manufacturing","url":"https://dw-hongquan.github.io/LithoSim/"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link rel="preload" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&display=swap" as="style" type="text/css" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#157878">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="stylesheet" href="/assets/css/style.css?v=90bc6e981c87592d438b5dafd9908a639493e978">
+  </head>
+  <body>
+
+    <header class="page-header" role="banner">
+      <h1 class="project-name">LithoSim: A Large, Holistic Lithography Simulation Benchmark for AI-Driven Semiconductor Manufacturing</h1>
+      <h2 class="project-tagline"></h2>
+      <h2 class="project-tagline"> <b>NeurIPS 2025 Dataset and Benchmark (Poster)</b> </h2>
+      <h2 class="project-tagline"><a href="https://openreview.net/profile?id=~Hongquan_He1" >Hongquan He</a> &nbsp;&nbsp; <a href="https://openreview.net/profile?id=~Zhen_Wang44">Zhen Wang</a> &nbsp;&nbsp;  <a href="https://faculty.sist.shanghaitech.edu.cn/faculty/wangjingya/">Jingya Wang</a> &nbsp;&nbsp;  <a href="https://sist.shanghaitech.edu.cn/wutao/list.htm">Tao Wu</a> &nbsp;&nbsp;  <a href="https://faculty.sist.shanghaitech.edu.cn/faculty/hexm/index.html">Xuming He</a> &nbsp;&nbsp;  <a href="https://www.cse.cuhk.edu.hk/~byu/">Bei Yu</a> &nbsp;&nbsp;  <a href="https://faculty.sist.shanghaitech.edu.cn/yujingyi/">Jingyi Yu</a> &nbsp;&nbsp;  <a href="https://sist.shanghaitech.edu.cn/genghao_en/main.htm">Hao Geng</a></h2>
+      <h2 class="project-tagline"> ShanghaiTech University & The Chinese University of Hong Kong</h2>
+      <a href="https://dw-hongquan.github.io/LithoSim/" class="btn">Project Homepage</a>
+      <a href="https://github.com/dw-hongquan/LithoSim" class="btn">Code</a>
+      <a href="https://huggingface.co/datasets/grandiflorum/LithoSim" class="btn">Dataset</a>
+      <!--  -->
+      
+    </header>
+
+    <main id="content" class="main-content" role="main">
+      <blockquote>
+  <p>[NOTE]
+Plan to release <em>LithoSim 2.0</em>, a benchmark considering Zernike abberations and vector imaging in DUV litho.</p>
+
+</blockquote>
+
+<h2 id="overview"><strong>Overview</strong></h2>
+
+<div>
+    <img width="900" src="../assets/img/lithosim/overview.png" class="center" /> 
+</div>
+
+<p><strong>Figure 1</strong>: (a). Lithography simulation tools by combining source and defocus on a fixed projector to create an optical model (a.k.a TCC), then using mask and dose inputs to generate resist. (b). Physical process for advanced optical lithography, resist imaging performance depends on source and mask quality, as well as dose and defocus fluctuations. (c). Previous benchmark (LithoBench, NIPS’23) at 45nm node ignored source, dose, and defocus effects, using DNNs for mask-to-resist generation. (d). Our benchmark at sub-28nm node considers simulation across wider mask ranges with source and process variations, using data-driven or physics-informed generative models for complete simulation.</p>
+
+<h2 id="getting-started"><strong>Getting Started</strong></h2>
+
+<ul>
+  <li><a href="https://dw-hongquan.github.io/LithoSim/quickstart.html">Quickstart</a></li>
+  <li><a href="https://dw-hongquan.github.io/LithoSim/data-info.html">Dataset Information</a></li>
+</ul>
+
+<!-- # **Models and Evaluation**
+
+* [Baseline Models](https://dw-hongquan.github.io/LithoSim/baseline-models.html)
+* [Evaluation](https://dw-hongquan.github.io/LithoSim/evalation.html) -->
+
+<h2 id="project-structure"><strong>Project Structure</strong></h2>
+
+<ul>
+  <li><a href="https://dw-hongquan.github.io/LithoSim/structure.html">GitHub Repository Structure</a></li>
+</ul>
+
+<h2 id="legal"><strong>Legal</strong></h2>
+
+<p>LithoSim uses the Apache 2.0 license for code found on the associated <a href="https://github.com/dw-hongquan/LithoSim">GitHub repo</a> and the CC BY-NC 4.0 license for data hosted on <a href="https://huggingface.co/datasets/grandiflorum/LithoSim">HuggingFace</a>. The LICENSE file for the repo can be found in the top-level directory.</p>
+
+
+      <footer class="site-footer">
+        <span class="site-footer-credits">This page was generated by <a href="https://pages.github.com">GitHub Pages</a>.</span>
+      </footer>
+    </main>
+  </body>
+</html>

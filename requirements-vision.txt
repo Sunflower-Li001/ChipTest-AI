@@ -1,0 +1,4 @@
+# Windows/Linux CPU 推理与冻结骨干迁移学习；原数值模型依赖保持原实验版本。
+# uv pip install --python <项目虚拟环境python> -r requirements-vision.txt --index-url https://download.pytorch.org/whl/cpu
+torch==2.8.0
+torchvision==0.23.0

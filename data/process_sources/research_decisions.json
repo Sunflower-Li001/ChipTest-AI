@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-15",
+  "purpose": "优先公开真实具名过程与终测；缺失的同片三工序干预反馈由明确标识的可复现模拟补齐。",
+  "observed_discrepancies": "BOSCH发布网页描述31个过程参数，但实际Process_data.nc各组feature数组为44个设备通道。本项目保留原44通道与其名称，聚合176特征，不删改原文件或把44改成31；网页文案与实际文件差异在此公开。",
+  "search_themes": ["wafer lithography exposure dose focus CD public dataset", "semiconductor plasma etching process parameters etch depth dataset", "ALD CVD deposition temperature flow thickness open data", "semiconductor multi stage wafer paired process control dataset"],
+  "reviewed": [
+    {"source":"https://zenodo.org/records/17122442","name":"BOSCH process/OES/metrology","kind":"real","decision":"采用七个过程/终测/说明文件，发布方MD5全部一致。96条过程轨迹，75片可直接配对九点测量，9行无ID隔离；OES约GB级文件未采用，89点含插值仅归档不训练。"},
+    {"source":"https://dw-hongquan.github.io/LithoSim/","name":"LithoSim author project","kind":"simulation","decision":"作者明确光刻仿真基准，作为公开仿真方法资料，不声称真实生产数据；当前未下载训练该基准。"},
+    {"source":"https://zenodo.org/records/16413856","name":"ALD process schema","kind":"schema","decision":"字段结构/Schema-Miner不是连续机台参数与终测配对，保留公开元数据，不充作真实闭环实验。"},
+    {"source":"https://zenodo.org/records/23027494","name":"ALD literature-extracted process information","kind":"literature extraction","decision":"文献抽取条目不能自动视为同一实验完整recipe与结果，更不是同片三工序；不直接用于当前监督学习或反馈。"},
+    {"source":"https://pmc.ncbi.nlm.nih.gov/articles/PMC5241579/","name":"Al2O3 ALD / PERC data article","kind":"real study figures/tables","decision":"可参考沉积温度/生长/器件研究，但未取得当前任务所需连续且同口径recipe-feedback数据；不从图像曲线补造精确记录。文章文件下载403，保留失败，不记已下载。"},
+    {"source":"https://pure.york.ac.uk/portal/en/datasets/psst2016-data-used-in-paper-on-photoresist-removal-using-an-appj/","name":"APPJ photoresist removal","kind":"independent etching study","decision":"独立去胶/刻蚀研究，不与本项目光刻、沉积同片配对；本轮未下载训练，不计数据覆盖数。"}
+  ],
+  "unresolved_real_data": "尚未找到可直接采用的同片光刻-刻蚀-沉积配方干预、新计量反馈及对应显微图像整链公开数据。未声称穷尽互联网上全部数据。",
+  "synthetic_fill": "process_twin.py公开范围、单位、响应公式、上下游依赖、漂移与噪声；train_process_twin.py用固定种子、批次隔离生成每工序2880条。在线实验另生成新测量，不把真实SEM随机贴给模拟晶圆。",
+  "licenses": "BOSCH CC BY 4.0；其他未采用来源不在已训练数据计数中。项目原ST-AWFD/SECOM/Carinthia许可分别保留。"
+}

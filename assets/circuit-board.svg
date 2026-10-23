@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460" fill="none">
+  <!-- Original decorative circuit pattern. Not a device schematic or detection map. -->
+  <defs><pattern id="circuit-dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".8" fill="#80a9bc" opacity=".2"/></pattern></defs>
+  <rect width="720" height="460" fill="url(#circuit-dots)"/>
+  <g stroke="#65d8c7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".65">
+    <path d="M-12 76H94L130 112H240L280 72H492L544 124H732"/>
+    <path d="M-12 98H82L120 136H250L286 100H484L530 146H732"/>
+    <path d="M54-12V28L84 58H214L246 26V-12M612-12V52L570 94"/>
+    <path d="M732 246H614L574 206H452L416 170H360"/>
+    <path d="M732 268H606L566 228H460L428 196H416"/>
+    <path d="M-12 352H122L172 302H288L326 264H362"/>
+    <path d="M-12 376H130L182 324H302L346 280H482L528 326H732"/>
+    <path d="M246 472V386L284 348H388L426 386V472M580 472V384L622 342"/>
+    <path d="M36 230H124L160 194H240L274 228H318"/>
+    <rect x="318" y="170" width="98" height="98" rx="9"/>
+    <rect x="342" y="194" width="50" height="50" rx="4"/>
+    <path d="M338 158V170M354 158V170M370 158V170M386 158V170M402 158V170M338 268V280M354 268V280M370 268V280M386 268V280M402 268V280M306 190H318M306 206H318M306 222H318M306 238H318M306 254H318M416 190H428M416 206H428M416 222H428M416 238H428M416 254H428"/>
+  </g>
+  <g stroke="#8bb9ec" stroke-width="1.2" opacity=".5">
+    <path d="M-12 420H170L214 376H238M470-12V20L430 60H318L286 28H154M732 34H666L640 60V156L606 190H534"/>
+    <path d="M-12 24H44M676 472V418L644 386H500L468 354H394M18 472V428"/>
+    <circle cx="238" cy="376" r="5"/><circle cx="534" cy="190" r="5"/>
+  </g>
+  <g fill="#0e2634" stroke="#87ecd8" stroke-width="1.5">
+    <circle cx="84" cy="58" r="4"/><circle cx="570" cy="94" r="4"/><circle cx="36" cy="230" r="4"/>
+    <circle cx="360" cy="170" r="4"/><circle cx="622" cy="342" r="4"/><circle cx="54" cy="28" r="4"/>
+    <circle cx="172" cy="302" r="4"/><circle cx="528" cy="326" r="4"/>
+  </g>
+</svg>

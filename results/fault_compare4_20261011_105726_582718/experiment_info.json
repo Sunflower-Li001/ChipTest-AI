@@ -1,0 +1,166 @@
+{
+  "status": "completed",
+  "data_source": "synthetic",
+  "created_at_utc": "2026-10-11T02:57:27.427690+00:00",
+  "source_directory": "/home/ubuntu/chiptest-ai/results/fault_sim_20261009_121416_683121",
+  "features": [
+    "output_voltage",
+    "active_current_ma",
+    "leakage_current_ua",
+    "clock_frequency_mhz",
+    "propagation_delay_ns",
+    "power_mw",
+    "temperature_c"
+  ],
+  "classes": [
+    "正常",
+    "低压异常",
+    "漏电异常",
+    "时序异常"
+  ],
+  "source_sha256": {
+    "train": "9d57a6e8991ffdf91fefedff620a4ece71dea8a4b851540370e329287790a05f",
+    "validation": "afd01e997de334cfc2872093ae1e62dfb6a6aaa34292440463bdff50a4f68e7a",
+    "test": "0f054db47b080f3ebf34d5ead2bbf5ca807bf0adb3bcacc2293452302a447b8d"
+  },
+  "split_batch_ids": {
+    "train": [
+      "SIM_BATCH_02",
+      "SIM_BATCH_03",
+      "SIM_BATCH_08",
+      "SIM_BATCH_09",
+      "SIM_BATCH_11",
+      "SIM_BATCH_13",
+      "SIM_BATCH_14",
+      "SIM_BATCH_15",
+      "SIM_BATCH_16",
+      "SIM_BATCH_17",
+      "SIM_BATCH_19",
+      "SIM_BATCH_20",
+      "SIM_BATCH_21",
+      "SIM_BATCH_22",
+      "SIM_BATCH_23",
+      "SIM_BATCH_24",
+      "SIM_BATCH_25",
+      "SIM_BATCH_26",
+      "SIM_BATCH_28",
+      "SIM_BATCH_30"
+    ],
+    "validation": [
+      "SIM_BATCH_04",
+      "SIM_BATCH_07",
+      "SIM_BATCH_10",
+      "SIM_BATCH_12",
+      "SIM_BATCH_18"
+    ],
+    "test": [
+      "SIM_BATCH_01",
+      "SIM_BATCH_05",
+      "SIM_BATCH_06",
+      "SIM_BATCH_27",
+      "SIM_BATCH_29"
+    ]
+  },
+  "record_counts": {
+    "train": 800,
+    "validation": 200,
+    "test": 200
+  },
+  "script_sha256": "9f1daf3d2220e95dc7241310b436c86d639ab014a6f3ca8bc77da384edd041a9",
+  "algorithms": {
+    "DecisionTree": {
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": 6,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 3,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "random_state": 42,
+      "splitter": "best"
+    },
+    "RandomForest": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 3,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 100,
+      "n_jobs": 1,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "SVC": {
+      "C": 1.0,
+      "break_ties": false,
+      "cache_size": 200,
+      "class_weight": null,
+      "coef0": 0.0,
+      "decision_function_shape": "ovr",
+      "degree": 3,
+      "gamma": "scale",
+      "kernel": "rbf",
+      "max_iter": -1,
+      "probability": "deprecated",
+      "random_state": null,
+      "shrinking": true,
+      "tol": 0.001,
+      "verbose": false,
+      "preprocessing": "StandardScaler fitted on training data only"
+    },
+    "HistGradientBoosting": {
+      "categorical_features": "from_dtype",
+      "class_weight": null,
+      "early_stopping": false,
+      "interaction_cst": null,
+      "l2_regularization": 0.0,
+      "learning_rate": 0.1,
+      "loss": "log_loss",
+      "max_bins": 255,
+      "max_depth": null,
+      "max_features": 1.0,
+      "max_iter": 100,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 10,
+      "monotonic_cst": null,
+      "n_iter_no_change": 10,
+      "random_state": 42,
+      "scoring": "loss",
+      "tol": 1e-07,
+      "validation_fraction": 0.1,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "selected_model_by_validation": "SVC",
+  "selection_method": "Highest validation macro-F1; accuracy and then model name break ties",
+  "parameter_search_performed": false,
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.1"
+  },
+  "notes": [
+    "复用原实验的三个数据文件，不重新生成数据或划分。",
+    "macro 指每一故障类别先单独计算指标，再取等权平均。",
+    "仅训练集拟合模型；验证集选择候选；测试标签不参与调参和选择。",
+    "此前已查看过 RandomForest 测试结果，本次扩展比较不是新的盲测。",
+    "人为模拟故障机制，不代表真实芯片规格或工业准确率。",
+    "模型选择结果保存为候选，网页尚未切换。"
+  ]
+}

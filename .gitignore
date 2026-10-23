@@ -1,0 +1,34 @@
+# Personal state and environments
+/runtime/
+/cloud_state/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+.pytest_cache/
+
+# Credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+secrets.toml
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Interrupted downloads (complete archives are kept)
+*.part
+*.partial*
+*.segment

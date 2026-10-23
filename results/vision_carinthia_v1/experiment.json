@@ -1,0 +1,295 @@
+{
+  "selected_model": "MobileNetV3Small",
+  "selection_basis": "validation_macro_f1 only; held-out test not used for selection",
+  "models": [
+    {
+      "model_name": "ResNet18",
+      "train_count": 3215,
+      "validation_count": 688,
+      "test_count": 688,
+      "accuracy": 0.9912790697674418,
+      "balanced_accuracy": 0.9911387996749603,
+      "macro_f1": 0.9728962101636519,
+      "validation_macro_f1": 0.9859911854650116,
+      "classifier_C": 1.0,
+      "candidates": [
+        {
+          "C": 0.01,
+          "validation_macro_f1": 0.7935459020705723
+        },
+        {
+          "C": 0.1,
+          "validation_macro_f1": 0.8106099218484539
+        },
+        {
+          "C": 1.0,
+          "validation_macro_f1": 0.9859911854650116
+        },
+        {
+          "C": 10.0,
+          "validation_macro_f1": 0.9673806010622665
+        }
+      ],
+      "classification_report": {
+        "1": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1-score": 0.8888888888888888,
+          "support": 8.0
+        },
+        "2": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1.0
+        },
+        "3": {
+          "precision": 0.996661101836394,
+          "recall": 0.9933444259567388,
+          "f1-score": 0.995,
+          "support": 601.0
+        },
+        "4": {
+          "precision": 0.9534883720930233,
+          "recall": 0.9534883720930233,
+          "f1-score": 0.9534883720930233,
+          "support": 43.0
+        },
+        "5": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1.0
+        },
+        "6": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 34.0
+        },
+        "accuracy": 0.9912790697674418,
+        "macro avg": {
+          "precision": 0.9583582456549028,
+          "recall": 0.9911387996749603,
+          "f1-score": 0.9728962101636519,
+          "support": 688.0
+        },
+        "weighted avg": {
+          "precision": 0.9918507590169663,
+          "recall": 0.9912790697674418,
+          "f1-score": 0.9914333010335917,
+          "support": 688.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          597,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          41,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          34
+        ]
+      ],
+      "training_method": "ImageNet pretrained backbone frozen; train-only StandardScaler and balanced multinomial logistic head; C selected on validation macro-F1",
+      "versions": {
+        "torch": "2.8.0+cpu",
+        "torchvision": "0.23.0+cpu",
+        "scikit-learn": "1.9.1",
+        "Pillow": "12.3.0"
+      },
+      "elapsed_seconds": 135.55,
+      "model_hash": "f56984824d7fe23a3c1461d07a6900d879cbe1bf435f4239db66670918718af2",
+      "median_model_inference_ms_cpu": 42.45034999985364
+    },
+    {
+      "model_name": "MobileNetV3Small",
+      "train_count": 3215,
+      "validation_count": 688,
+      "test_count": 688,
+      "accuracy": 0.9956395348837209,
+      "balanced_accuracy": 0.8291800487559494,
+      "macro_f1": 0.8211529998533079,
+      "validation_macro_f1": 1.0,
+      "classifier_C": 1.0,
+      "candidates": [
+        {
+          "C": 0.01,
+          "validation_macro_f1": 0.8232520961795701
+        },
+        {
+          "C": 0.1,
+          "validation_macro_f1": 0.8331947908007757
+        },
+        {
+          "C": 1.0,
+          "validation_macro_f1": 1.0
+        },
+        {
+          "C": 10.0,
+          "validation_macro_f1": 0.7757232957209986
+        }
+      ],
+      "classification_report": {
+        "1": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "2": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1.0
+        },
+        "3": {
+          "precision": 0.9966777408637874,
+          "recall": 0.9983361064891847,
+          "f1-score": 0.9975062344139651,
+          "support": 601.0
+        },
+        "4": {
+          "precision": 1.0,
+          "recall": 0.9767441860465116,
+          "f1-score": 0.9882352941176471,
+          "support": 43.0
+        },
+        "5": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1.0
+        },
+        "6": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 34.0
+        },
+        "accuracy": 0.9956395348837209,
+        "macro avg": {
+          "precision": 0.8142611049587792,
+          "recall": 0.8291800487559494,
+          "f1-score": 0.8211529998533079,
+          "support": 688.0
+        },
+        "weighted avg": {
+          "precision": 0.9943523740846618,
+          "recall": 0.9956395348837209,
+          "f1-score": 0.9949488027537176,
+          "support": 688.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          600,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          42,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          34
+        ]
+      ],
+      "training_method": "ImageNet pretrained backbone frozen; train-only StandardScaler and balanced multinomial logistic head; C selected on validation macro-F1",
+      "versions": {
+        "torch": "2.8.0+cpu",
+        "torchvision": "0.23.0+cpu",
+        "scikit-learn": "1.9.1",
+        "Pillow": "12.3.0"
+      },
+      "elapsed_seconds": 35.62,
+      "model_hash": "1344b89c788245e70d1322fe4e35827d1ea98777233a377dc3d7e6169112be0e",
+      "median_model_inference_ms_cpu": 11.92035000008218
+    }
+  ],
+  "class_labels": {
+    "1": "类别 1",
+    "2": "类别 2",
+    "3": "类别 3",
+    "4": "类别 4",
+    "5": "类别 5",
+    "6": "类别 6"
+  },
+  "class_6_note": "图内无可见缺陷；可能存在采集位置偏移，不能判定整片晶圆合格。"
+}

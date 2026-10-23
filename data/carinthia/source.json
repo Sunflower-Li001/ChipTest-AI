@@ -1,0 +1,18 @@
+{
+  "title": "Carinthia dataset v2",
+  "url": "https://zenodo.org/records/10715190",
+  "doi": "10.5281/zenodo.10715190",
+  "license": "CC-BY-4.0",
+  "authors": "Kofler et al.",
+  "files": {
+    "carinthia_dataset.html": [
+      2603942,
+      "7ac95f3ef725c5fb03823f6e53f020b6"
+    ],
+    "data.zip": [
+      133840870,
+      "457011cf9063e5a49751f33ea468309d"
+    ]
+  },
+  "scope": "SEM images from one production layer of unstructured semiconductor wafers"
+}

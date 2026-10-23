@@ -1,0 +1,17 @@
+/* 独立导航修订；作品与教学注册但不占主导航位置。 */
+.st-key-ct_brand_row .ct-brand{border-bottom:0;padding:0}.st-key-ct_brand_row{border-bottom:1px solid #20334b;margin-bottom:12px;padding-bottom:16px;gap:9px!important}
+.st-key-ct_brand_row .ct-brand-line{gap:9px;white-space:normal;min-width:0}.st-key-ct_brand_row .ct-brand-line strong{font-size:clamp(17px,2vw,21px);overflow-wrap:anywhere}
+.ct-brand-subtitle{font-size:11px;color:#8ca7bd!important;line-height:1.7;overflow-wrap:anywhere}
+.st-key-ct_brand_aux [data-testid="stHorizontalBlock"]{gap:8px;flex-wrap:nowrap!important;align-items:center}
+.st-key-ct_brand_aux [data-testid="stColumn"]:first-child{min-width:0!important;flex:1 1 0!important;width:auto!important}
+.st-key-ct_brand_aux [data-testid="stColumn"]:last-child{min-width:32px!important;flex:0 0 32px!important;width:32px!important}
+.st-key-ct_brand_aux [data-testid="stPopover"] button{position:relative;width:30px;height:30px;min-width:30px;min-height:30px;padding:0;border:0;border-radius:6px;color:#8ea9c7;background:transparent;box-shadow:none;line-height:1;margin:0}
+.st-key-ct_brand_aux [data-testid="stPopover"] button::before{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:23px;height:23px;pointer-events:none;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%238ea9c7' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3'/%3E%3Cpath d='M12 17h.01'/%3E%3C/svg%3E")}
+.st-key-ct_brand_aux [data-testid="stPopover"] button:hover{background:#17283d66}
+.st-key-ct_brand_aux [data-testid="stPopover"] button svg,.st-key-ct_brand_aux [data-testid="stPopover"] button [data-testid="stIconMaterial"]{display:none}
+.st-key-ct_brand_aux [data-testid="stPopover"] button p{font-size:0;line-height:0}
+.st-key-ct_business_nav{gap:9px!important}.st-key-ct_business_nav [data-testid="stPageLink"]{background:transparent;border:1px solid transparent;border-radius:8px}
+.st-key-ct_business_nav [data-testid="stPageLink"]:hover{background:#152c32;border-color:#31594f}
+.st-key-ct_business_nav [data-testid="stPageLink"] a{padding:9px 10px!important;color:#afc5d8!important}
+.st-key-ct_business_nav [data-testid="stPageLink"] a[aria-current="page"]{background:linear-gradient(90deg,#174337,#152639);box-shadow:inset 3px 0 #4ee1c4;color:#a8ffe9!important;border-radius:7px}
+.st-key-ct_business_nav [data-testid="stCaptionContainer"]{margin:15px 0 4px}

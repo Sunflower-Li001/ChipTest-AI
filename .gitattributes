@@ -1,0 +1,13 @@
+* -text
+/data/carinthia/data.zip filter=lfs diff=lfs merge=lfs -text
+/data/carinthia_s/data.zip filter=lfs diff=lfs merge=lfs -text
+/data/pretrained/hub/checkpoints/resnet18-f37072fd.pth filter=lfs diff=lfs merge=lfs -text
+/data/st_awfd/D2_full.csv filter=lfs diff=lfs merge=lfs -text
+/data/st_awfd/source_evidence/D1.zip filter=lfs diff=lfs merge=lfs -text
+/data/st_awfd/source_evidence/D1/D1.csv filter=lfs diff=lfs merge=lfs -text
+/data/st_awfd/source_evidence/D2/D2.csv filter=lfs diff=lfs merge=lfs -text
+/results/process_twin_v1/deposition.joblib filter=lfs diff=lfs merge=lfs -text
+/results/process_twin_v1/etching.joblib filter=lfs diff=lfs merge=lfs -text
+/results/process_twin_v1/lithography.joblib filter=lfs diff=lfs merge=lfs -text
+/results/vision_carinthia_v1/MobileNetV3Small/features.npy filter=lfs diff=lfs merge=lfs -text
+/results/vision_carinthia_v1/ResNet18/model.pt filter=lfs diff=lfs merge=lfs -text

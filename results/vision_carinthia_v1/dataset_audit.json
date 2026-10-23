@@ -1,0 +1,70 @@
+{
+  "original_count": 4591,
+  "usable_unique_count": 4591,
+  "duplicate_extra_images": 0,
+  "conflicting_groups_excluded": 0,
+  "dimensions": {
+    "(480, 480)": 4591
+  },
+  "original_class_counts": {
+    "6": 227,
+    "1": 55,
+    "2": 8,
+    "5": 4,
+    "4": 289,
+    "3": 4008
+  },
+  "split_counts": {
+    "train": {
+      "1": 39,
+      "2": 6,
+      "3": 2806,
+      "4": 203,
+      "5": 2,
+      "6": 159
+    },
+    "validation": {
+      "1": 8,
+      "2": 1,
+      "3": 601,
+      "4": 43,
+      "5": 1,
+      "6": 34
+    },
+    "test": {
+      "1": 8,
+      "2": 1,
+      "3": 601,
+      "4": 43,
+      "5": 1,
+      "6": 34
+    }
+  },
+  "seed": 42,
+  "crop_border_pixels": 5,
+  "split_policy": "stratified image-level split after cropped RGB pixel deduplication; conflicting groups excluded",
+  "limitations": [
+    "没有晶圆/批次分组字段，不能证明跨晶圆或跨工厂泛化",
+    "类别2和5样本极少，测试表现不稳定",
+    "类别6表示图内无可见缺陷，不等于晶圆合格",
+    "没有将可解释热图视为缺陷分割结果"
+  ],
+  "source": {
+    "title": "Carinthia dataset v2",
+    "url": "https://zenodo.org/records/10715190",
+    "doi": "10.5281/zenodo.10715190",
+    "license": "CC-BY-4.0",
+    "authors": "Kofler et al.",
+    "files": {
+      "carinthia_dataset.html": [
+        2603942,
+        "7ac95f3ef725c5fb03823f6e53f020b6"
+      ],
+      "data.zip": [
+        133840870,
+        "457011cf9063e5a49751f33ea468309d"
+      ]
+    },
+    "scope": "SEM images from one production layer of unstructured semiconductor wafers"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "version": "three-stage-twin-v1",
+  "identity": "synthetic",
+  "seed": 20261015,
+  "samples_per_stage": 2880,
+  "split_batches": {
+    "train": 80,
+    "validation": 20,
+    "test": 20
+  },
+  "samples_per_batch": 24,
+  "protocol": "固定超参，不用测试集选择配置；批次不跨分区；机台反馈另取新噪声。数据来自同一假设模型，未证明真实工艺。",
+  "models": [
+    {
+      "stage": "lithography",
+      "name": "光刻质量预测",
+      "algorithm": "ExtraTreesRegressor",
+      "model_sha256": "50cd24642b348e6768117e3a5358cbe37d97e6116a9b2a97aba6cfd0dfb44de5",
+      "dataset_sha256": "92d0b17666d4bca79df50daf4985bd14f40d904f7c7d5b0f062a4e1bbe0da471",
+      "train_count": 1920,
+      "validation": {
+        "count": 480,
+        "mae_nm": 0.9343473281275839,
+        "r2": 0.9835407128871956,
+        "mean_baseline_mae_nm": 8.066143909025497
+      },
+      "test": {
+        "count": 480,
+        "mae_nm": 0.9638363143024501,
+        "r2": 0.9802974425580305,
+        "mean_baseline_mae_nm": 7.44215636810129
+      }
+    },
+    {
+      "stage": "etching",
+      "name": "刻蚀质量预测",
+      "algorithm": "ExtraTreesRegressor",
+      "model_sha256": "0d756b656b79180d693fa52dd146d24f9cb96463abb7970ac902319a39568678",
+      "dataset_sha256": "ba2aff68d66429729bc37011c51dfb9c31a919edf78d4ffcf72b6b8986df909f",
+      "train_count": 1920,
+      "validation": {
+        "count": 480,
+        "mae_nm": 5.23213369629211,
+        "r2": 0.9914088690930912,
+        "mean_baseline_mae_nm": 61.10996492378003
+      },
+      "test": {
+        "count": 480,
+        "mae_nm": 5.613298665137811,
+        "r2": 0.9896969135719212,
+        "mean_baseline_mae_nm": 59.63481988162336
+      }
+    },
+    {
+      "stage": "deposition",
+      "name": "沉积质量预测",
+      "algorithm": "ExtraTreesRegressor",
+      "model_sha256": "f35fc56d7d8933246c39a396a424bdea8ab901ee65a9e5286d240e6b66351d3b",
+      "dataset_sha256": "14df90cbcd3a59ab85b4fe2631d96784e3b051ebaf7e4028bfaaf2f32805cd02",
+      "train_count": 1920,
+      "validation": {
+        "count": 480,
+        "mae_nm": 0.7375144147483528,
+        "r2": 0.9763536439026305,
+        "mean_baseline_mae_nm": 5.213977180909154
+      },
+      "test": {
+        "count": 480,
+        "mae_nm": 0.7869343875275071,
+        "r2": 0.9781959613471786,
+        "mean_baseline_mae_nm": 5.592727578363015
+      }
+    }
+  ],
+  "plant_source_sha256": "7f4be2222b419115ee5116c94f3e54e53820131bf46b71f0d84d444c4d97ae09",
+  "training_script_sha256": "0c423be80f65e53562a5cf98db5075503a68ec4a1cf0dd030dc7b32718b6ac7a",
+  "python": "3.12.14",
+  "numpy": "2.5.4"
+}

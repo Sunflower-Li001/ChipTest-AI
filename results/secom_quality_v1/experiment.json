@@ -1,0 +1,150 @@
+{
+  "split": "chronological 60/20/20, timestamp ties do not cross boundaries; no timestamp/id/label as model input",
+  "selection": "predefined models; threshold maximizing validation balanced accuracy; test never used for selection",
+  "raw_sha256": {
+    "secom.data": "20f0e7ee434f7dcbae0eea9ffff009a2b57f42d6b0dc9a5bd4f00782c0a3374c",
+    "secom_labels.data": "126884cf453705c9e61a903fe906f0665a3b45ce3639e621edc5c93c89627e03"
+  },
+  "script_sha256": "730f823ae5a06bb353b511949db416ea53a126292e28cffc7a483aabf0ab95f3",
+  "source": {
+    "url": "https://archive.ics.uci.edu/dataset/179/secom",
+    "doi": "10.24432/C54305",
+    "license": "CC-BY-4.0",
+    "authors": [
+      "Michael McCann",
+      "Adrian Johnston"
+    ],
+    "archive_sha256_local": "eea568baf3c2229096d7d294cf0b096b5502bd96d92c0b80a65b84714059be8e",
+    "checksum_note": "本机下载完整性标识，不冒充发布者提供的校验值。",
+    "identity": "真实制造测量与产线 pass/fail 标签；不提供七项电气指标或四类故障标签。"
+  },
+  "counts": {
+    "train": {
+      "total": 940,
+      "fail": 76,
+      "pass": 864,
+      "start": "2008-07-19T11:55:00",
+      "end": "2008-09-20T05:34:00"
+    },
+    "validation": {
+      "total": 313,
+      "fail": 11,
+      "pass": 302,
+      "start": "2008-09-20T06:08:00",
+      "end": "2008-10-02T19:25:00"
+    },
+    "test": {
+      "total": 314,
+      "fail": 17,
+      "pass": 297,
+      "start": "2008-10-02T20:54:00",
+      "end": "2008-10-17T06:07:00"
+    }
+  },
+  "features_original": 590,
+  "features_retained_train_only": 468,
+  "missing_cells": 41951,
+  "exact_duplicate_rows": 0,
+  "note": "Official description says 591 features; raw file actually has 590 measurement columns. No invented extra variable.",
+  "models": [
+    {
+      "name": "LogisticRegression",
+      "threshold": 0.42000000000000004,
+      "validation": {
+        "accuracy": 0.8849840255591054,
+        "balanced_accuracy": 0.5024081878386514,
+        "failure_precision": 0.037037037037037035,
+        "failure_recall": 0.09090909090909091,
+        "failure_f1": 0.05263157894736842,
+        "macro_f1": 0.4957035445757251,
+        "average_precision": 0.028770642788244986,
+        "confusion_matrix_pass_fail": [
+          [
+            276,
+            26
+          ],
+          [
+            10,
+            1
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.9331210191082803,
+        "balanced_accuracy": 0.49326599326599324,
+        "failure_precision": 0.0,
+        "failure_recall": 0.0,
+        "failure_f1": 0.0,
+        "macro_f1": 0.4827018121911038,
+        "average_precision": 0.09285658426923325,
+        "confusion_matrix_pass_fail": [
+          [
+            293,
+            4
+          ],
+          [
+            17,
+            0
+          ]
+        ]
+      },
+      "sha256": "1dab8f196631f16834dac942a4e0f4462109770b62b0538ea62a79d1fdc0df0e"
+    },
+    {
+      "name": "RandomForest",
+      "threshold": 0.09999999999999999,
+      "validation": {
+        "accuracy": 0.3961661341853035,
+        "balanced_accuracy": 0.5994882600842866,
+        "failure_precision": 0.04591836734693878,
+        "failure_recall": 0.8181818181818182,
+        "failure_f1": 0.08695652173913043,
+        "macro_f1": 0.31794126802946976,
+        "average_precision": 0.08615824494141663,
+        "confusion_matrix_pass_fail": [
+          [
+            115,
+            187
+          ],
+          [
+            2,
+            9
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.30254777070063693,
+        "balanced_accuracy": 0.5481283422459893,
+        "failure_precision": 0.06086956521739131,
+        "failure_recall": 0.8235294117647058,
+        "failure_f1": 0.11336032388663968,
+        "macro_f1": 0.2692785871401702,
+        "average_precision": 0.05653351841702009,
+        "confusion_matrix_pass_fail": [
+          [
+            81,
+            216
+          ],
+          [
+            3,
+            14
+          ]
+        ]
+      },
+      "sha256": "c61ae1e47b356a16ec9c203eb041744dc3aaac2d54851da0533c8b4336554d69"
+    }
+  ],
+  "selected_model": "RandomForest",
+  "majority_pass_test_accuracy": 0.945859872611465,
+  "versions": {
+    "python": "3.12.14",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.4"
+  },
+  "limitations": [
+    "少数失败样本很少，尤其验证集仅十余例；阈值稳定性有限",
+    "独立SECOM质量任务，不证明跨数据集直接泛化",
+    "匿名测量不可命名为电压或温度；不是四类电气故障真值",
+    "模型得分未做概率校准；仅辅助复核，不自动放行或报废"
+  ]
+}
